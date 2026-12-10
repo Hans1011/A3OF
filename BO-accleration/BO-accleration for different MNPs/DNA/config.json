@@ -1,0 +1,76 @@
+{
+  "task": "DNA",
+  "keys": [
+    "ROil",
+    "Oil",
+    "SO"
+  ],
+  "levels": {
+    "ROil": [
+      0,
+      0.002,
+      0.1,
+      0.5
+    ],
+    "Oil": [
+      "PMX-10",
+      "PMX-20",
+      "PMX-50",
+      "PMX-100",
+      "PMX-200",
+      "PMX-500",
+      "PMX-1000",
+      "PMX-30000",
+      "PMX-60000",
+      "7500",
+      "FC-40",
+      "PFPE",
+      "Mineral oil",
+      "PMX-350"
+    ],
+    "SO": [
+      "AEO-5",
+      "Pico-surf",
+      "Perfluoro",
+      "TEGO-410"
+    ]
+  },
+  "categorical": [
+    "Oil",
+    "SO"
+  ],
+  "versions": {
+    "bofire": "0.0.15",
+    "botorch": "0.10.0",
+    "gpytorch": "1.11",
+    "torch": "2.10.0",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pydantic": "2.12.5"
+  },
+  "fixed_conditions": {
+    "Rwater": 0,
+    "SW": "none",
+    "Ion": 0
+  },
+  "beta": 2.0,
+  "seed": 1,
+  "n_initial": 3,
+  "formula": "qLogEI + (beta / (n_observed - n_initial + 1)^2) * log(G)",
+  "algorithm_version": "three_input_DNA_real192_groupSHAP_logadd_t_squared_v1",
+  "tie_policy": "精确相同最高分时，按冻结候选顺序选择第一个；不按目标油选择",
+  "mc_seed": 1,
+  "mc_samples": 512,
+  "tau": 0.05,
+  "budget": 30,
+  "score_chunk_size": 512,
+  "prior_exponent_power": 2,
+  "n_physical": 182,
+  "prior_spec": {
+    "file": "shap_192_real_group_values.json",
+    "measurements": 192,
+    "synthetic_augmentation": false,
+    "schema": "a3of_real192_signed_group_shap_v1"
+  },
+  "llm_seed": 4
+}

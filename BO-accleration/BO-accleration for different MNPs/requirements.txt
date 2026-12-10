@@ -1,0 +1,9 @@
+bofire==0.0.15
+botorch==0.10.0
+gpytorch==1.11
+torch==2.10.0
+numpy==2.2.6
+scipy==1.15.3
+pydantic==2.12.5
+# pandas and other exact installed versions: see per-task archived dependency inventories.
+pandas==2.3.3

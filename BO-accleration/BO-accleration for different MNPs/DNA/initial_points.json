@@ -1,0 +1,28 @@
+{
+  "points": [
+    {
+      "ROil": 0.0,
+      "Oil": "7500",
+      "SO": "AEO-5",
+      "step": 1,
+      "phase": "initial",
+      "llm_request_seed": 4
+    },
+    {
+      "ROil": 0.002,
+      "Oil": "7500",
+      "SO": "AEO-5",
+      "step": 2,
+      "phase": "initial",
+      "llm_request_seed": 4
+    },
+    {
+      "ROil": 0.002,
+      "Oil": "FC-40",
+      "SO": "Perfluoro",
+      "step": 3,
+      "phase": "initial",
+      "llm_request_seed": 4
+    }
+  ]
+}
