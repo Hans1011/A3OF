@@ -1,0 +1,1528 @@
+{
+  "facts": [
+    {
+      "id": "F0001",
+      "claim": "Below the optimal salinity threshold, Mg2+ ions enhance interfacial adsorption without inducing aggregation.",
+      "conditions": "Below this threshold",
+      "entity": "Mg2+ ions",
+      "process": "enhance interfacial adsorption without inducing aggregation",
+      "source_outcome": "enhanced interfacial adsorption",
+      "evidence_ids": [
+        "R45b29a16d7f0a0a75d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R45b29a16d7f0a0a75d",
+          "quote": "Below this threshold, $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ ions enhance interfacial adsorption without inducing aggregation"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0002",
+      "claim": "At salinities exceeding 25,000 ppm, further ion accumulation leads to NPs aggregation and reduced interfacial availability.",
+      "conditions": "At salinities exceeding 25,000 ppm",
+      "entity": "further ion accumulation",
+      "process": "leads to destabilizing effects",
+      "source_outcome": "NPs aggregation and reduced interfacial availability",
+      "evidence_ids": [
+        "R45b29a16d7f0a0a75d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R45b29a16d7f0a0a75d",
+          "quote": "At salinities exceeding 25,000 ppm; however, further ion accumulation leads to destabilizing effects, such as NPs aggregation and reduced interfacial availability"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0003",
+      "claim": "IFT exhibits a progressive increase at higher salt concentrations.",
+      "conditions": "at higher salt concentrations",
+      "entity": "IFT",
+      "process": "exhibits a progressive increase",
+      "source_outcome": "progressive increase at higher salt concentrations",
+      "evidence_ids": [
+        "R572aad9d3eda619d9b"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R572aad9d3eda619d9b",
+          "quote": "rogressive increase at higher salt concentrations"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0004",
+      "claim": "Electrostatic repulsion prevents aggregation in the bulk phase for positively charged SiO2 and Al2O3.",
+      "conditions": "When both species carry similar charges",
+      "entity": "positively charged SiO2 and Al2O3",
+      "process": "experience electrostatic repulsion",
+      "source_outcome": "prevents aggregation in the bulk phase",
+      "evidence_ids": [
+        "R643e77e84b95f132e9"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R643e77e84b95f132e9",
+          "quote": "re 9), namely 1 mM for CTAB and Triton X-100, and 5 mM for SDS. This observation is indicative of an optimal salinity threshold at which the combined effects of ion–NPs electrostatic interaction and surface availability are balanced. Below this threshold, $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ ions enhance interfacial adsorption without inducing aggregation, while $\\mathrm { C l ^ { - } }$ ions play a negligible role due to their lower hydration energy and limited interfacial activity.\nF I G U R E 1 1 Schematic representation of the synergistic interfacial adsorption of modified nanoparticles (MNPs) and MgCl ions at the oil–water interface.\nAt salinities exceeding 25,000 ppm; however, further ion accumulation leads to destabilizing effects, such as NPs aggregation and reduced interfacial availability, likely driven by charge screening and possible salting-out phenomena. This interpretation is consistent with previous reports showing that increased ionic strength compresses the electrical double layer and promotes aggregation of nanoparticles, thereby reducing their dispersion stability.<sup>[91]</sup>\nThe nature of the electrostatic interaction between $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ and the MNPs strongly dictates their interfacial performance. When both species carry similar charges, as in the case of positively charged CTAB-modified $\\mathrm { S i O } _ { 2 }$ and $\\mathrm { A l } _ { 2 } \\mathrm { O } _ { 3 } ,$ electrostatic repulsion prevents aggregation in the bulk phase and permits independent migration toward the interface. Their co-localization results in a synergistic effect, enhancing interfacial coverage and yielding the most notable IFT reductions. Conversely, for negatively charged SDS-modified NPs, the electrostatic attraction between $\\mathbf { "
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0005",
+      "claim": "25,000 ppm MgCl2 represents a threshold that enhances adsorption while preventing aggregation.",
+      "conditions": "in the presence of NPs and surfactants",
+      "entity": "25,000 ppm MgCl2",
+      "process": "representing a threshold",
+      "source_outcome": "enhances adsorption while preventing aggregation",
+      "evidence_ids": [
+        "R6cfb506071e4cef81f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6cfb506071e4cef81f",
+          "quote": "with 25,000 ppm $\\mathbf { M g C l } _ { 2 }$ representing a threshold that enhances adsorption while preventing aggregation"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0006",
+      "claim": "Beyond 25,000 ppm MgCl2, charge screening and salting-out effects reduce the interfacial availability of both species.",
+      "conditions": "Beyond this concentration",
+      "entity": "charge screening and salting-out effects",
+      "process": "reduce interfacial availability",
+      "source_outcome": "reduced interfacial availability of both species",
+      "evidence_ids": [
+        "R6cfb506071e4cef81f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6cfb506071e4cef81f",
+          "quote": "Beyond this concentration, charge screening and salting-out effects reduce the interfacial availability of both species"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0007",
+      "claim": "For SDS-modified systems in the presence of Mg2+, electrostatic attraction promotes aggregation and diminishes IFT reduction efficiency.",
+      "conditions": "As salinity increases",
+      "entity": "SDS-modified systems in the presence of Mg2+",
+      "process": "electrostatic attraction promotes aggregation",
+      "source_outcome": "diminished IFT reduction efficiency",
+      "evidence_ids": [
+        "R6cfb506071e4cef81f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6cfb506071e4cef81f",
+          "quote": "This trend was particularly evident for SDS-modified systems in the presence of $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ , where electrostatic attraction promoted aggregation and diminished IFT reduction efficiency"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0008",
+      "claim": "CTAB-modified NPs maintain better stability due to electrostatic repulsion.",
+      "conditions": "As salinity increases",
+      "entity": "CTAB-modified NPs",
+      "process": "maintained better stability",
+      "source_outcome": "better stability",
+      "evidence_ids": [
+        "R6cfb506071e4cef81f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6cfb506071e4cef81f",
+          "quote": "In contrast, CTAB-modified NPs maintained better stability due to electrostatic repulsion"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0009",
+      "claim": "Triton X-100 provides intermediate stabilization through steric hindrance.",
+      "conditions": "As salinity increases",
+      "entity": "Triton X-100",
+      "process": "provided intermediate stabilization",
+      "source_outcome": "intermediate stabilization",
+      "evidence_ids": [
+        "R6cfb506071e4cef81f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6cfb506071e4cef81f",
+          "quote": "while Triton X-100 provided intermediate stabilization through steric hindrance"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0010",
+      "claim": "A clear minimum in equilibrium IFT was observed at 25,000 ppm MgCl for all NPs-surfactant systems tested.",
+      "conditions": "at 25,000 ppm MgCl",
+      "entity": "equilibrium IFT",
+      "process": "exhibited a clear minimum",
+      "source_outcome": "minimum in equilibrium IFT",
+      "evidence_ids": [
+        "R71c32e29c8f83e9279"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R71c32e29c8f83e9279",
+          "quote": "a clear minimum in equilibrium IFT was observed at 25,000 ppm MgCl for all NPs– surfactant systems tested"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0011",
+      "claim": "Increased ionic strength compresses the electrical double layer and promotes aggregation of nanoparticles, reducing dispersion stability.",
+      "conditions": "increased ionic strength",
+      "entity": "increased ionic strength",
+      "process": "compresses the electrical double layer and promotes aggregation",
+      "source_outcome": "reducing dispersion stability",
+      "evidence_ids": [
+        "Rb5c838e7e1ec1491a6"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rb5c838e7e1ec1491a6",
+          "quote": "onic strength compresses the electrical double layer and promotes aggregation of nanoparticles, thereby reducing their dispersion stability.<sup>[91]</sup>\nThe nature of the electrostatic interaction between $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ and the MNPs strongly"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0012",
+      "claim": "1 mM CTAB-SiO2 is an optimized concentration for the NPs-surfactant systems.",
+      "conditions": "at their optimized concentrations",
+      "entity": "1 mM CTAB-SiO2",
+      "process": "tested at optimized concentrations",
+      "source_outcome": "optimized concentration",
+      "evidence_ids": [
+        "Rbd9b209558119c60c2"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rbd9b209558119c60c2",
+          "quote": "at their optimized concentrations: 1 mM $\\mathrm { C T A B - S i O } _ { 2 }"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0013",
+      "claim": "Co-localization results in a synergistic effect, enhancing interfacial coverage and yielding notable IFT reductions.",
+      "conditions": "when electrostatic compatibility exists",
+      "entity": "co-localization",
+      "process": "results in a synergistic effect",
+      "source_outcome": "enhancing interfacial coverage and yielding notable IFT reductions",
+      "evidence_ids": [
+        "Rc0ec5f10508e3ce26d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rc0ec5f10508e3ce26d",
+          "quote": "Their co-localization results in a synergistic effect, enhancing interfacial coverage and yielding the most notable IFT reductions"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0014",
+      "claim": "Mg2+ exhibits a stronger influence on IFT reduction than Cl.",
+      "conditions": "Among the studied ions",
+      "entity": "Mg2+",
+      "process": "exhibited a stronger influence",
+      "source_outcome": "stronger influence on IFT reduction than Cl",
+      "evidence_ids": [
+        "Rfc15184b48e1e058d0"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rfc15184b48e1e058d0",
+          "quote": "Among the studied ions, $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ exhibited a stronger influence on IFT reduction than Cl"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0015",
+      "claim": "Mg2+ tends to accumulate at the oil-water interface and interact with polar crude oil components.",
+      "conditions": "with its high charge density and strong hydration shell",
+      "entity": "Mg2+",
+      "process": "tends to accumulate at the oil-water interface",
+      "source_outcome": "accumulation at the oil-water interface",
+      "evidence_ids": [
+        "Rfc15184b48e1e058d0"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rfc15184b48e1e058d0",
+          "quote": "$\\mathbf { M } \\mathbf { g } ^ { 2 + }$ with its high charge density and strong hydration shell, tends to accumulate at the oil–water interface and interact with polar crude oil components"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0016",
+      "claim": "Dual presence of Mg2+ and MNPs at the interface leads to more compact interfacial packing and a pronounced IFT decrease.",
+      "conditions": "In systems where electrostatic compatibility exists",
+      "entity": "dual presence at the interface",
+      "process": "leads to more compact interfacial packing",
+      "source_outcome": "pronounced IFT decrease",
+      "evidence_ids": [
+        "Rfc15184b48e1e058d0"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rfc15184b48e1e058d0",
+          "quote": "this dual presence at the interface leads to more compact interfacial packing and a pronounced IFT decrease"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0017",
+      "claim": "Below the optimal salinity threshold, Mg2+ ions enhance interfacial adsorption without inducing aggregation.",
+      "conditions": "Below this threshold",
+      "entity": "Mg2+ ions",
+      "process": "enhance interfacial adsorption without inducing aggregation",
+      "source_outcome": "enhanced interfacial adsorption",
+      "evidence_ids": [
+        "R56cd7d77963ec22678"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R56cd7d77963ec22678",
+          "quote": "Below this threshold, $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ ions enhance interfacial adsorption without inducing aggregation"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0018",
+      "claim": "Strong interaction between hydroxyl and water molecules occurs at the interface in the presence of ions.",
+      "conditions": "kerosene on water, with ions",
+      "entity": "hydroxyl and water molecules",
+      "process": "strong interaction",
+      "source_outcome": "visible difference between conditions",
+      "evidence_ids": [
+        "R14742ed12ab903fba8"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R14742ed12ab903fba8",
+          "quote": "there is strong interaction between hydroxyl and water molecules at the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0019",
+      "claim": "The interfacial tension relation with ionic strength is linear, with IFT increasing with salt concentration.",
+      "conditions": "systems with added ions, T=393 K, Pz=100 bar",
+      "entity": "ionic strength, interfacial tension",
+      "process": "linear relation, IFT increasing",
+      "source_outcome": "slope values match between two oil types",
+      "evidence_ids": [
+        "R383cac8048399c3dde"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R383cac8048399c3dde",
+          "quote": "The ionic stren thinterfacial tension relation is linear with the IFT increasin with salt concentration."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0020",
+      "claim": "Coalescence did not occur significantly at ion concentrations < 0.03 M, but increased and was significant at concentrations > 0.1 M.",
+      "conditions": "droplet area evaluation",
+      "entity": "ion concentration, coalescence",
+      "process": "coalescence did not occur significantly, increased",
+      "source_outcome": "coalescence significant above 0.1 M",
+      "evidence_ids": [
+        "R4ec5bd8f2c5ab46671"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R4ec5bd8f2c5ab46671",
+          "quote": "Coalescence did not occur significantly when the ion concentration was $< 0 . 0 3 \\mathrm { M }$ . Conversely, it increased in ion concentrations > 0.1 M."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0021",
+      "claim": "The magnitude of electrophoretic mobility decreases with an increase in NaCl concentration, explained by the shrinkage of the electrical double layer.",
+      "conditions": "xylene droplets, variable pH and NaCl concentration",
+      "entity": "electrophoretic mobility, NaCl concentration, electrical double layer",
+      "process": "decrease in magnitude of UE",
+      "source_outcome": "shrinkage of electrical double layer",
+      "evidence_ids": [
+        "R994e01d76cf7b9ba2b"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R994e01d76cf7b9ba2b",
+          "quote": "The observed decrease in the magnitude of U<sub>E</sub> with the increase of the NaCl concentration (Figure 2) is usuallyexplained with the shrinkage ofthe electrical double layer at high ionic strength."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0022",
+      "claim": "The interfacial tension decreases with an increase in cation valence.",
+      "conditions": "water-kerosene phase",
+      "entity": "IFT, cation valence",
+      "process": "IFT decreased",
+      "source_outcome": "IFT equilibration",
+      "evidence_ids": [
+        "Ra56b8db5e5cdc42f55"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Ra56b8db5e5cdc42f55",
+          "quote": "the IFT decreased with increase of the cation valence."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0023",
+      "claim": "The interface tension is affected more by ions with a higher heat of hydration, with the order of heat of hydration being Al3+ > Mg2+ > Na+.",
+      "conditions": "oil-water interface",
+      "entity": "heat of hydration, interface tension, aluminum ion, magnesium ion, sodium ion",
+      "process": "interface tension affected more by ions with higher heat of hydration",
+      "source_outcome": "heat of hydration order Al3+ > Mg2+ > Na+",
+      "evidence_ids": [
+        "Rbb46b9acb5222b32dc"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rbb46b9acb5222b32dc",
+          "quote": "It has been reported that the heat of hydration of aluminum ion, magnesium ion, and sodium ion is in the order ${ \\sf A l } ^ { 3 + } >$ $ { \\mathbf { M } }  { \\mathbf { g } } ^ { 2 + } >  { \\mathbf { N } }  { \\mathbf { a } } ^ { + } \\ [ 3 9 ]$ ."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0024",
+      "claim": "For small surface area ratios, nanoparticles are loosely packed at the interface resulting in a low modulus.",
+      "conditions": "interfacial assemblies, high compression ratios",
+      "entity": "NPSs, interface, modulus",
+      "process": "NPSs loosely packed",
+      "source_outcome": "modulus is low",
+      "evidence_ids": [
+        "Rc4c75854c49e9a894d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rc4c75854c49e9a894d",
+          "quote": "For small $\\mathsf { S A } _ { \\mathsf { w } } / \\mathsf { S A } _ { \\iota }$ , the NPSs are loosely packed at the interface and the modulus is low (15 mN/m)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0025",
+      "claim": "High ionic strength enhances the adsorption of nanoparticles to the interface, resulting in dense packing.",
+      "conditions": "nanoparticle surfactants, high salt concentrations",
+      "entity": "ionic strength, NPs, interface",
+      "process": "enhance adsorption of NPs",
+      "source_outcome": "dense packing of NPs",
+      "evidence_ids": [
+        "Re9361d05e034264141"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Re9361d05e034264141",
+          "quote": "a high ionic strength can significantly enhance the adsorption of NPs to the interface and result in a dense packing of NPsurfactants at the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0026",
+      "claim": "The critical radius (R_*) is estimated for magnetic motors to penetrate a liquid-liquid interface, derived from balancing magnetic driving force against capillary and interfacial energy barriers.",
+      "conditions": "oil-water interface",
+      "entity": "magnetic motors",
+      "process": "penetrate a liquid-liquid interface",
+      "source_outcome": "critical radius (R_*)",
+      "evidence_ids": [
+        "R5d53a9b219e3d85b9d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R5d53a9b219e3d85b9d",
+          "quote": "estimates the critical radius ($R_*$) for magnetic motors (paramagnetic particles or clusters) to penetrate a liquid-liquid interface, such as oil-water."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0027",
+      "claim": "If the actual radius of the magnetic cluster exceeds the calculated critical radius, the magnetic force dominates over capillary resistance, allowing penetration.",
+      "conditions": "actual radius > R_*",
+      "entity": "magnetic cluster",
+      "process": "exceed critical radius",
+      "source_outcome": "magnetic force dominates over capillary resistance, allowing penetration",
+      "evidence_ids": [
+        "R5d53a9b219e3d85b9d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R5d53a9b219e3d85b9d",
+          "quote": "If the actual radius of the magnetic cluster exceeds this calculated $R_*$, the magnetic force dominates over the capillary resistance, allowing penetration"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0028",
+      "claim": "Coalescence did not occur significantly when the ion concentration was less than 0.03 M.",
+      "conditions": "ion concentration < 0.03 M",
+      "entity": "coalescence",
+      "process": "occur",
+      "source_outcome": "did not occur significantly",
+      "evidence_ids": [
+        "R8de0b1437a02d27334"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R8de0b1437a02d27334",
+          "quote": "Coalescence did not occur significantly when the ion concentration was $< 0 . 0 3 \\mathrm { M }$"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0029",
+      "claim": "Adsorption of hydroxyl ions at the oil-water interface is the most probable mechanism for negative interfacial charging, suggested by strong pH dependence of zeta-potential.",
+      "conditions": "oil-water interface",
+      "entity": "hydroxyl ions",
+      "process": "adsorption at the oil-water interface",
+      "source_outcome": "negative interfacial charging",
+      "evidence_ids": [
+        "R9282d3485e809614b4"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R9282d3485e809614b4",
+          "quote": "the adsorption of hydroxyl ions at the oil-water interface is the most probable mechanism for the negative interfacial charging."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0030",
+      "claim": "Interfacial water molecules are preferentially oriented with the oxygen atoms toward the hydrophobic phase.",
+      "conditions": "boundary between water and nonpolar fluid",
+      "entity": "interfacial water molecules",
+      "process": "oriented",
+      "source_outcome": "oxygen atoms toward the hydrophobic phase",
+      "evidence_ids": [
+        "R9c6adb8cf68b100d97"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R9c6adb8cf68b100d97",
+          "quote": "the interfacial water molecules are preferentially oriented with the oxygen atoms toward the hydrophobic phase."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0031",
+      "claim": "Small magnetic motors (9 nm nanoparticles) are not able to move through the oil-water interface because the magnetic force is less than necessary to overcome the energy barrier.",
+      "conditions": "9 nm nanoparticles, oleic acid stabilizer",
+      "entity": "small magnetic motors (9 nm nanoparticles)",
+      "process": "move through the oil-water interface",
+      "source_outcome": "not able to move through",
+      "evidence_ids": [
+        "Rd073cc56d7782b59c8"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd073cc56d7782b59c8",
+          "quote": "The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0032",
+      "claim": "Nanoparticles with a size of 75 nm form clusters in a magnetic field, and subcritical clusters stop at the interface and agglomerate.",
+      "conditions": "75 nm nanoparticles, no stabilizer",
+      "entity": "75 nm nanoparticles",
+      "process": "form clusters in a magnetic field",
+      "source_outcome": "subcritical clusters stop at the interface and agglomerate",
+      "evidence_ids": [
+        "Rd073cc56d7782b59c8"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd073cc56d7782b59c8",
+          "quote": "In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field. Subcritical clusters stop at the interface and agglomerate with each o"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0033",
+      "claim": "Coalesced oil droplets were ellipsoidal or gourd-like due to arrested coalescence, where particles adsorbed on oil-water interfaces formed a solid layer.",
+      "conditions": "high ion concentrations",
+      "entity": "oil droplets",
+      "process": "coalesce",
+      "source_outcome": "arrested coalescence (ellipsoidal or gourd-like shapes)",
+      "evidence_ids": [
+        "Rd2809433a4751dae0f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd2809433a4751dae0f",
+          "quote": "Coalesced oil droplets were not spherical but were ellipsoidal or gourd-like, as shown in Figs. 2(e and f) and 3(d). This was arrested coalescence [16–18], where particles adsorbed on oil-water interfaces formed a solid layer"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0034",
+      "claim": "Adsorbed particles on oil droplets form solid-like oil-water interfaces at high ion concentrations, which is necessary to restrict relaxation.",
+      "conditions": "high ion concentrations",
+      "entity": "adsorbed particles",
+      "process": "form solid-like oil-water interfaces",
+      "source_outcome": "restrict relaxation of oil-water interfaces",
+      "evidence_ids": [
+        "Rd2809433a4751dae0f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd2809433a4751dae0f",
+          "quote": "Adsorbed particles on oil droplets form solid-like oil-water interfaces at high ion concentrations."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0035",
+      "claim": "Dilution of the formation brine to ~5000 mg/L Ca2+ would approximately double the interfacial tension.",
+      "conditions": "dilution from ~20,000 mg/L Ca2+ to ~5000 mg/L Ca2+",
+      "entity": "formation brine",
+      "process": "dilution to ~5000 mg/L Ca2+",
+      "source_outcome": "approximately double the interfacial tension",
+      "evidence_ids": [
+        "Rf5ac84b806c1932881"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rf5ac84b806c1932881",
+          "quote": "dilution of the formation brine to \\~5000 mg/L $\\mathrm { C a } ^ { 2 + }$ would approximately double the interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0036",
+      "claim": "Carboniferous (Mississippian) formation waters have average metal ion concentrations of 41,500 mg/L Na+ and 8900 mg/L Ca2+.",
+      "conditions": "Geologic period",
+      "entity": "Carboniferous (Mississippian) formation waters",
+      "process": "contain Metal Ion Concentration",
+      "source_outcome": "41,500 mg/L Na+ (average), 8900 mg/L Ca2+ (average)",
+      "evidence_ids": [
+        "R496d03e6bef1597a8d"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R496d03e6bef1597a8d",
+          "quote": "Carboniferous (Mississippian)</td><td>41,500 (115,800)</td><td>8900 (37,800)"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0037",
+      "claim": "The equation estimates the critical radius for magnetic motors to penetrate a liquid-liquid interface.",
+      "conditions": "oil-water interface",
+      "entity": "magnetic motors",
+      "process": "penetrate a liquid-liquid interface",
+      "source_outcome": "critical radius (R_*)",
+      "evidence_ids": [
+        "Rcd6b5e66889005c65c"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rcd6b5e66889005c65c",
+          "quote": "estimates the critical radius ($R_*$) for magnetic motors (paramagnetic particles or clusters) to penetrate a liquid-liquid interface, such as oil-water."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0038",
+      "claim": "The close approach of an ion to the boundary between water and another phase of low dielectric constant is an energetically unfavorable process from an electrostatic viewpoint.",
+      "conditions": "electrostatic viewpoint",
+      "entity": "anion",
+      "process": "close approach to the boundary between water and another phase of low dielectric constant",
+      "source_outcome": "energetically unfavorable process",
+      "evidence_ids": [
+        "R9282d3485e809614b4"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R9282d3485e809614b4",
+          "quote": "otential. We tried to reveal the origin of the negative ú-potential at the oilwater interface by checking five alternative hypotheses: (i) adsorption of hydroxyl ions at the interface; (ii) adsorption ofother negative ions (e.g., Cl<sup>-</sup> or HCO <sup>-</sup> ions); (iii) negative adsorption (depletion) ofpositively charged ions (e.g., hydrogen ions); (iv) orientation of the water molecules in thevicinityoftheoil phase; and(v) adsorption of ionic surfactant molecules, due to contamination, initially dissolved either in the oil or in the water phase. All these possibilities are critically discussed below.\n(i) Adsorption of Hydroxyl Ions. The measured strong pH dependence of the ú-potential suggests that the adsorption of hydroxyl ions at the oil-water interface is the most probable mechanism for the negative interfacial charging. Conversely, it is known that thecloseapproach ofaniontotheboundarybetweenwater andanother phase of low dielectric constant is an energetically unfavorable process from an electrostatic viewpoint.<sup>25,26</sup> This means that ion adsorption can take place only if it is strongly favored by some specific (not long-ranged electrostatic) interaction of the ion with the interface. This could be created by either the particular structure of the water molecules at the interface or the specific interaction of the ions with the hydrocarbon molecules. The first hypothesis is supported by the already established fact that the boundary water molecules are highly ordered at the interface with hydrocarbon phases.<sup>3,27</sup> By considering theoretically the boundary between water and nonpolar fluid, it has been shown<sup>28-30</sup> that the interfacial water molecules are preferentially oriented with the oxygen atoms toward the hydrophobic phase. I"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0039",
+      "claim": "The motor is adsorbed on the interface if the condition 0 <= z* <= 2R is satisfied.",
+      "conditions": "0 <= z* <= 2R",
+      "entity": "motor",
+      "process": "adsorbed on the interface",
+      "source_outcome": "condition 0 <= z* <= 2R is satisfied",
+      "evidence_ids": [
+        "Rd073cc56d7782b59c8"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd073cc56d7782b59c8",
+          "quote": "The motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0040",
+      "claim": "Formation waters are generally more saline than sea water.",
+      "conditions": "general comparison",
+      "entity": "formation waters",
+      "process": "are",
+      "source_outcome": "more saline than sea water",
+      "evidence_ids": [
+        "Rf5ac84b806c1932881"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rf5ac84b806c1932881",
+          "quote": "formation waters are generally more saline than sea water"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0041",
+      "claim": "Boundary water molecules are highly ordered at the interface with hydrocarbon phases.",
+      "conditions": "interface with hydrocarbon phases",
+      "entity": "boundary water molecules",
+      "process": "are highly ordered",
+      "source_outcome": "at the interface with hydrocarbon phases",
+      "evidence_ids": [
+        "R9282d3485e809614b4"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R9282d3485e809614b4",
+          "quote": "the boundary water molecules are highly ordered at the interface with hydrocarbon phases."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0042",
+      "claim": "SDS coated particles cross into the water phase without carrying a visible droplet of oil.",
+      "conditions": "t=6.6s",
+      "entity": "SDS coated particles",
+      "process": "cross into water phase",
+      "source_outcome": "without carrying a visible droplet of oil",
+      "evidence_ids": [
+        "R35a6c94e153ce882db"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R35a6c94e153ce882db",
+          "quote": "By t=6.6s, the particles have crossed into the water phase without carrying a visible droplet of oil."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0043",
+      "claim": "Tween 20 coated particles move through the oil phase dragging a significant amount of fluid.",
+      "conditions": "t=14.7s",
+      "entity": "Tween 20 coated particles",
+      "process": "move through oil phase",
+      "source_outcome": "dragging a significant amount of fluid",
+      "evidence_ids": [
+        "R35a6c94e153ce882db"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R35a6c94e153ce882db",
+          "quote": "At t=14.7s, the particles appear to move through the oil phase, dragging a significant amount of fluid."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0044",
+      "claim": "Tween 80 coated particles cross into the water phase appearing as a blurry dark spot.",
+      "conditions": "t=10.2s",
+      "entity": "Tween 80 coated particles",
+      "process": "cross into water phase",
+      "source_outcome": "appearing as a blurry dark spot",
+      "evidence_ids": [
+        "R35a6c94e153ce882db"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R35a6c94e153ce882db",
+          "quote": "At t=10.2s, they cross into the water phase, appearing as a blurry dark spot."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0045",
+      "claim": "Span 60 coated particle cluster causes a massive protrusion of the oil phase that persists as a large stable oil droplet.",
+      "conditions": "t=7s to t=34s, particles do not cross interface",
+      "entity": "Span 60 coated particle cluster",
+      "process": "causes massive protrusion of oil phase",
+      "source_outcome": "deformation persists as large stable oil droplet",
+      "evidence_ids": [
+        "R35a6c94e153ce882db"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R35a6c94e153ce882db",
+          "quote": "surfactants on the motion of magnetic nanoparticles across an oil-water interface. The layout consists of four horizontal rows labeled (a) through (d), with a vertical gradient arrow on the far left labeled \"Decreasing HLB,\" indicating that the Hydrophilic-Lipophilic Balance decreases from top to bottom.\n\nEach row contains three sequential snapshots showing the interaction between the aqueous phase ($H_2O$, light blue background) and the oil phase (tridecane, $C_{13}H_{28}$, dark region). A red vector symbol $\\vec{\\nabla}B$ in the upper-left corner of each panel indicates the direction of the magnetic field gradient.\n\n- **Row (a):** Labeled \"SDS, HLB = 40.0.\" At t=6.1s, a cluster of black particles approaches the interface, causing a sharp indentation. By t=6.6s, the particles have crossed into the water phase without carrying a visible droplet of oil.\n- **Row (b):** Labeled \"Tween 20, HLB = 16.7.\" At t=14.3s, the particle cluster creates a large deformation at the interface. At t=14.7s, the particles appear to move through the oil phase, dragging a significant amount of fluid.\n- **Row (c):** Labeled \"Tween 80, HLB = 15.0.\" At t=9.8s, the particles deform the interface. At t=10.2s, they cross into the water phase, appearing as a blurry dark spot.\n- **Row (d):** Labeled \"Span 60, HLB = 4.7.\" This row shows a distinct behavior where the particles do not cross the interface. Instead, at t=7s, the particle cluster causes a massive protrusion of the oil phase into the water phase. At t=34s, this deformation persists as a large, stable oil droplet connected to the bulk oil, demonstrating that the motor only deforms the interface rather than pen"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0046",
+      "claim": "75 nm nanoparticles without stabilizer form clusters in a magnetic field.",
+      "conditions": "no stabilizer was used",
+      "entity": "75 nm nanoparticles",
+      "process": "formed clusters",
+      "source_outcome": "in a magnetic field",
+      "evidence_ids": [
+        "R3e82396bb820019310"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R3e82396bb820019310",
+          "quote": "with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0047",
+      "claim": "Subcritical clusters stop at the interface and agglomerate.",
+      "conditions": "unknown",
+      "entity": "Subcritical clusters",
+      "process": "stop at the interface",
+      "source_outcome": "and agglomerate",
+      "evidence_ids": [
+        "R3e82396bb820019310"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R3e82396bb820019310",
+          "quote": "Subcritical clusters stop at the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0048",
+      "claim": "The position of the three-phase contact line varies almost linearly with the protrusion depth.",
+      "conditions": "slope of approximately 1/10",
+      "entity": "three-phase contact line",
+      "process": "varies almost linearly",
+      "source_outcome": "with protrusion depth",
+      "evidence_ids": [
+        "R6c4a180e99434e0612"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6c4a180e99434e0612",
+          "quote": "The position of the three-phase contact line varies almost linearly with the protrusion depth for most of the range of particle penetration"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0049",
+      "claim": "The protrusion range and the energy barrier for cross-over increase with increasing contact angle.",
+      "conditions": "unknown",
+      "entity": "protrusion range and energy barrier",
+      "process": "increase",
+      "source_outcome": "with increasing contact angle",
+      "evidence_ids": [
+        "R6c4a180e99434e0612"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6c4a180e99434e0612",
+          "quote": "Both the protrusion range and the energy barrier for cross-over increase with increasing contact angle."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0050",
+      "claim": "The interface snaps back into a flat shape and the particle completely crosses over into the second liquid.",
+      "conditions": "for a certain protrusion depth",
+      "entity": "interface",
+      "process": "snaps back into flat shape",
+      "source_outcome": "particle completely crossed over",
+      "evidence_ids": [
+        "R6c4a180e99434e0612"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R6c4a180e99434e0612",
+          "quote": "At that point the interface will snap back into a flat shape and the particle will have completely crossed over into the second liquid."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0051",
+      "claim": "The barrier height and the maximum protrusion depth increase monotonically with the increase of the contact angle.",
+      "conditions": "unknown",
+      "entity": "barrier height and maximum protrusion depth",
+      "process": "increase monotonically",
+      "source_outcome": "with increase of contact angle",
+      "evidence_ids": [
+        "R7f6d3654d0e0b08c31"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R7f6d3654d0e0b08c31",
+          "quote": "The barrier height and the maximum protrusion depth increase monotonically with the increase of the contact angle"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0052",
+      "claim": "The dependence on the cosine of the contact angle is well described as a quadratic form.",
+      "conditions": "f(theta_cnt) = a0 + a1 cos(theta_cnt) + a2 (cos(theta_cnt))^2",
+      "entity": "dependence on cos(theta_cnt)",
+      "process": "well described",
+      "source_outcome": "as quadratic form",
+      "evidence_ids": [
+        "R7f6d3654d0e0b08c31"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R7f6d3654d0e0b08c31",
+          "quote": "s in Fig. 4 are virtually independent of the size of the particle.\nThe position of the three-phase contact line varies almost linearly with the protrusion depth for most of the range of particle penetration, with a slope of approximately 1/10. Both the protrusion range and the energy barrier for cross-over increase with increasing contact angle. Eventually, for a certain protrusion depth the solution of the Laplace equation will cease to exist, which physically corresponds to an instability of the interface. At that point the interface will snap back into a flat shape and the particle will have completely crossed over into the second liquid.\nThe barrier height and the maximum protrusion depth increase monotonically with the increase of the contact angle $\\theta _ { \\mathrm { c n t } }$ as seen in Figs. 4c and 4d. Our results on the barrier height are consistent with experimental findings on adsorption isotherms for clay particles at the oil–water interface [33]. For the quantities in Figs. 4c and 4d we found the dependence on cos $\\theta _ { \\mathrm { c n t } }$ to be well described as a quadratic form\n<equation id=\"eq-5bb12266c0f80b0989957066a180c201-0014\" format=\"latex\">$$\nf (\\theta_ {\\mathrm{cnt}}) = a _ {0} + a _ {1} \\cos \\theta_ {\\mathrm{cnt}} + a _ {2} (\\cos \\theta_ {\\mathrm{cnt}}) ^ {2}\\tag{14}\n$$</equation>\nwith the coefficients $a _ { 0 } = 3 . 1 1 1 , a _ { 1 } = - 3 . 9 5 9 , a _ { 2 } = 2 . 2 7 9$ for the free energy height and $a _ { 0 } = 4 . 4 7 8$ ), $a _ { 1 } = - 3 . 3 1 4$ $a _ { 2 } =$ $- 0 . 0 5 7$ for the maximum protrusion depth. Note that aside a proportionality constant the latter set of coefficients also describes the previously defined function $Z _ { 0 } ( \\theta _ { \\mathrm { c n t } } )$"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0053",
+      "claim": "White scale bars are present in the top-right corner of each individual snapshot.",
+      "conditions": "each individual snapshot",
+      "entity": "White scale bars",
+      "process": "are present",
+      "source_outcome": "in top-right corner",
+      "evidence_ids": [
+        "R986e89a3c57712b994"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R986e89a3c57712b994",
+          "quote": "White scale bars are present in the top-right corner of each individual snapshot."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0054",
+      "claim": "SDS particles approach the interface causing a sharp indentation.",
+      "conditions": "t=6.1s",
+      "entity": "SDS particles",
+      "process": "approaches interface",
+      "source_outcome": "causing sharp indentation",
+      "evidence_ids": [
+        "Ra18da069b9ca5d624e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Ra18da069b9ca5d624e",
+          "quote": "At t=6.1s, a cluster of black particles approaches the interface, causing a sharp indentation."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0055",
+      "claim": "The latter set of coefficients describes the previously defined function.",
+      "conditions": "aside a proportionality constant",
+      "entity": "latter set of coefficients",
+      "process": "describes",
+      "source_outcome": "previously defined function",
+      "evidence_ids": [
+        "Ra3e223dcb428bfd886"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Ra3e223dcb428bfd886",
+          "quote": "the latter set of coefficients also describes the previously defined function"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0056",
+      "claim": "The motor deforms the interface rather than penetrating it.",
+      "conditions": "Span 60, HLB = 4.7",
+      "entity": "motor",
+      "process": "deforms interface",
+      "source_outcome": "rather than penetrating it",
+      "evidence_ids": [
+        "Rc5f865c4f668391f6f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rc5f865c4f668391f6f",
+          "quote": "demonstrating that the motor only deforms the interface rather than penetrating it."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0057",
+      "claim": "The motor deforms the interface rather than penetrating it.",
+      "conditions": "Span 60, HLB = 4.7",
+      "entity": "motor",
+      "process": "deforms interface",
+      "source_outcome": "rather than penetrating",
+      "evidence_ids": [
+        "Rd5a5fe8332b348308f"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rd5a5fe8332b348308f",
+          "quote": "demonstrating that the motor only deforms the interface rather than pen"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0058",
+      "claim": "The process of motion of magnetic motors through the water-oil interface is associated with overcoming some energy barrier.",
+      "conditions": "water-oil interface",
+      "entity": "magnetic motors",
+      "process": "motion through water-oil interface",
+      "source_outcome": "overcoming energy barrier",
+      "evidence_ids": [
+        "R24dccf7a412dc7fd23"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R24dccf7a412dc7fd23",
+          "quote": "facts indicate that the process of motion of magnetic motors through the water–oil interface is associated with overcoming some energy barrier."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0059",
+      "claim": "Paramagnetic particles Fe3O4 are affected by a magnetic force, under the action of which they move from one liquid phase to another.",
+      "conditions": "inhomogeneous magnetic field",
+      "entity": "Fe3O4 nanoparticles",
+      "process": "affected by magnetic force",
+      "source_outcome": "move from one liquid phase to another",
+      "evidence_ids": [
+        "R49012faf773aaa1219"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R49012faf773aaa1219",
+          "quote": "3 } O _ { 4 }$ are affected by a magnetic force, under the action of which they move from one liquid phase to another. By changing the magnetic field gradient, it is possible to change the speed of motion of individual magnetic nanoparticles or nanoparticle clusters; therefore, such moving objects will be referred to as magnetic motors in the future [1]. When colliding with the oil–water interface, movable motors, under certain circumstances, may not get through it, but only lead to its deformation. For example, mobile paramagnetic particles $F e _ { 3 } O _ { 4 }$ with a diameter of 9 nm, stabilized in an aqueous suspension with oleic acid, do not penetrate through the water-tridecane interface at a magnetic field gradient of 10 T/m, but only deform it (Fig. 2a, Video S1, Supplementary material). For a more detailed study of this problem, we also considered the motion of hydrophilic nanoparticles $F e _ { 3 } O _ { 4 }$ with an average diameter of 75 nm through the tridecane-water interface. Due to the dipole–dipole interaction, the particles formed agglomerates in the form of filaments with a characteristic length of about $1 2 0 \\pm 2 0 ~ \\mu m .$ Mobile agglomerates do not immediately penetrate through the tridecane-water interface but stop at it (Fig. 2d). Further, the agglom erates coalesce with each other during a certain period of time, and only when the linear size of the magnetic cluster reaches a certain critical value, it penetrates into the neighboring phase (Video S2, Supplementary material). Such experimental facts indicate that the process of motion of magnetic motors through the water–oil interface is associated with overcoming some energy barrier.\nLet us con"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0060",
+      "claim": "By changing the magnetic field gradient, it is possible to change the speed of motion of individual magnetic nanoparticles or nanoparticle clusters.",
+      "conditions": "magnetic field gradient",
+      "entity": "magnetic field gradient",
+      "process": "changing",
+      "source_outcome": "change speed of motion of magnetic nanoparticles or clusters",
+      "evidence_ids": [
+        "R74e9b872ffb621944e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R74e9b872ffb621944e",
+          "quote": "By changing the magnetic field gradient, it is possible to change the speed of motion of individual magnetic nanoparticles or nanoparticle clusters"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0061",
+      "claim": "When colliding with the oil–water interface, movable motors, under certain circumstances, may not get through it, but only lead to its deformation.",
+      "conditions": "oil-water interface",
+      "entity": "movable motors",
+      "process": "colliding with oil-water interface",
+      "source_outcome": "lead to interface deformation without penetrating",
+      "evidence_ids": [
+        "R74e9b872ffb621944e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R74e9b872ffb621944e",
+          "quote": "When colliding with the oil–water interface, movable motors, under certain circumstances, may not get through it, but only lead to its deformation."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0062",
+      "claim": "Mobile paramagnetic particles Fe3O4 with a diameter of 9 nm, stabilized in an aqueous suspension with oleic acid, do not penetrate through the water-tridecane interface at a magnetic field gradient of 10 T/m, but only deform it.",
+      "conditions": "10 T/m magnetic field gradient, water-tridecane interface",
+      "entity": "9 nm Fe3O4 particles stabilized with oleic acid",
+      "process": "motion at 10 T/m magnetic field gradient",
+      "source_outcome": "do not penetrate water-tridecane interface but deform it",
+      "evidence_ids": [
+        "R74e9b872ffb621944e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R74e9b872ffb621944e",
+          "quote": "mobile paramagnetic particles $F e _ { 3 } O _ { 4 }$ with a diameter of 9 nm, stabilized in an aqueous suspension with oleic acid, do not penetrate through the water-tridecane interface at a magnetic field gradient of 10 T/m, but only deform it"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0063",
+      "claim": "Hydrophilic nanoparticles Fe3O4 with an average diameter of 75 nm formed agglomerates in the form of filaments with a characteristic length of about 120 +/- 20 um due to dipole-dipole interaction.",
+      "conditions": "tridecane-water interface",
+      "entity": "75 nm hydrophilic Fe3O4 nanoparticles",
+      "process": "dipole-dipole interaction",
+      "source_outcome": "form agglomerates in the form of filaments with characteristic length of about 120 +/- 20 um",
+      "evidence_ids": [
+        "R74e9b872ffb621944e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R74e9b872ffb621944e",
+          "quote": "hydrophilic nanoparticles $F e _ { 3 } O _ { 4 }$ with an average diameter of 75 nm through the tridecane-water interface. Due to the dipole–dipole interaction, the particles formed agglomerates in the form of filaments with a characteristic length of about $1 2 0 \\pm 2 0 ~ \\mu m .$"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0064",
+      "claim": "Mobile agglomerates do not immediately penetrate through the tridecane-water interface but stop at it.",
+      "conditions": "tridecane-water interface",
+      "entity": "mobile agglomerates",
+      "process": "motion through tridecane-water interface",
+      "source_outcome": "stop at interface and do not immediately penetrate",
+      "evidence_ids": [
+        "R74e9b872ffb621944e"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R74e9b872ffb621944e",
+          "quote": "Mobile agglomerates do not immediately penetrate through the tridecane-water interface but stop at it"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0065",
+      "claim": "Agglomerates coalesce with each other and only when the linear size of the magnetic cluster reaches a certain critical value, it penetrates into the neighboring phase.",
+      "conditions": "tridecane-water interface",
+      "entity": "agglomerates",
+      "process": "coalesce",
+      "source_outcome": "penetrate into neighboring phase when linear size reaches critical value",
+      "evidence_ids": [
+        "R53bf5a65334641c5bb"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R53bf5a65334641c5bb",
+          "quote": "r reaches a certain critical value, it penetrates into the neighboring phase (Video S2, Supplementary material). Such experimenta"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0066",
+      "claim": "The motor is adsorbed on the interface if the condition 0 <= z* <= 2R is satisfied.",
+      "conditions": "interface",
+      "entity": "motor",
+      "process": "adsorption on interface",
+      "source_outcome": "adsorbed if 0 <= z* <= 2R",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "The motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0067",
+      "claim": "If the radius of the motor turns out to be greater than the critical value R > R* then under the magnetic force it penetrates through the interface.",
+      "conditions": "magnetic force",
+      "entity": "motor",
+      "process": "penetration through interface",
+      "source_outcome": "penetrates if radius R > R*",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0068",
+      "claim": "Small magnetic motors are not able to move through the oil–water interface because the magnetic force affecting them is less than the value necessary to overcome the energy barrier.",
+      "conditions": "oil-water interface",
+      "entity": "small magnetic motors",
+      "process": "motion through oil-water interface",
+      "source_outcome": "not able to move through because magnetic force is less than needed to overcome energy barrier",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0069",
+      "claim": "Nanoparticles with a size of 9 nm stabilized with oleic acid did not form clusters in a magnetic field due to steric repulsion.",
+      "conditions": "magnetic field",
+      "entity": "9 nm nanoparticles stabilized with oleic acid",
+      "process": "cluster formation in magnetic field",
+      "source_outcome": "do not form clusters due to steric repulsion",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0070",
+      "claim": "Nanoparticles with a size of 75 nm formed clusters in a magnetic field because no stabilizer was used.",
+      "conditions": "magnetic field",
+      "entity": "75 nm nanoparticles",
+      "process": "cluster formation in magnetic field",
+      "source_outcome": "form clusters because no stabilizer was used",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0071",
+      "claim": "Subcritical clusters stop at the interface and agglomerate with each other for a certain period of time.",
+      "conditions": "interface",
+      "entity": "subcritical clusters",
+      "process": "motion to interface",
+      "source_outcome": "stop at interface and agglomerate",
+      "evidence_ids": [
+        "Rce8d3714dbef8af3b5"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Rce8d3714dbef8af3b5",
+          "quote": "Subcritical clusters stop at the interface and agglomerate with each other for a certain period of time."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0072",
+      "claim": "Individual nanoparticles are not able to cross the interface because their size is less than the critical value.",
+      "conditions": "interface",
+      "entity": "individual nanoparticles",
+      "process": "crossing interface",
+      "source_outcome": "not able to cross because size is less than critical value",
+      "evidence_ids": [
+        "Ra8b8a170f0fe05daba"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "Ra8b8a170f0fe05daba",
+          "quote": "Individual nanoparticles are not able to cross the interface because their size is less th"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0073",
+      "claim": "high ionic strength helps the adsorption of NPSs to the water-oil interface leading to a denser packing of NPSs at the interface.",
+      "conditions": "general observation regarding high ionic strength; specific ion species and concentration ranges are not specified in the abstract; reference basis: direct",
+      "entity": "Nanoparticle-surfactants (NPSs)",
+      "process": "packing density at water-oil interface",
+      "source_outcome": "denser packing",
+      "evidence_ids": [
+        "WEB_63590d27a14f549b"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "WEB_63590d27a14f549b",
+          "quote": "high ionic strength helps the adsorption of NPSs to the water-oil interface leading to a denser packing of NPSs at the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "autonomous_reference_candidate_not_independent_validation"
+    }
+  ],
+  "branches": {
+    "branches": [
+      {
+        "id": "B1",
+        "label": "Salinity and Ionic Strength Modulation of Nanoparticle-Surfactant Interfacial Adsorption and Aggregation",
+        "fact_ids": [
+          "F0001",
+          "F0002",
+          "F0003",
+          "F0005",
+          "F0006",
+          "F0007",
+          "F0008",
+          "F0009",
+          "F0010",
+          "F0011",
+          "F0012",
+          "F0013",
+          "F0014",
+          "F0015",
+          "F0016",
+          "F0017",
+          "F0019",
+          "F0022",
+          "F0023",
+          "F0025",
+          "F0035",
+          "F0036",
+          "F0040",
+          "F0073"
+        ],
+        "source_scope": "Aqueous phase salinity (Mg2+, NaCl, Ca2+), nanoparticle-surfactant systems (CTAB, SDS, Triton X-100, SiO2, Al2O3), and oil-water interfaces.",
+        "potential_connection": "Ionic strength modulates the electrical double layer and electrostatic interactions, dictating the balance between enhanced interfacial adsorption (lowering IFT) and bulk aggregation (reducing interfacial availability).",
+        "missing_links": [
+          "The exact threshold mechanisms for specific surfactant-nanoparticle combinations beyond the generalized 25,000 ppm MgCl2 observation.",
+          "The precise comparative role of Ca2+ versus Mg2+ in the specific formation brine dilution context."
+        ]
+      },
+      {
+        "id": "B2",
+        "label": "Magnetic Motor Translocation and Interface Deformation across the Oil-Water Boundary",
+        "fact_ids": [
+          "F0026",
+          "F0027",
+          "F0031",
+          "F0032",
+          "F0037",
+          "F0039",
+          "F0042",
+          "F0043",
+          "F0044",
+          "F0045",
+          "F0046",
+          "F0047",
+          "F0048",
+          "F0049",
+          "F0050",
+          "F0051",
+          "F0052",
+          "F0054",
+          "F0056",
+          "F0057",
+          "F0058",
+          "F0059",
+          "F0060",
+          "F0061",
+          "F0062",
+          "F0063",
+          "F0064",
+          "F0065",
+          "F0066",
+          "F0067",
+          "F0068",
+          "F0069",
+          "F0070",
+          "F0071",
+          "F0072"
+        ],
+        "source_scope": "Magnetic nanoparticles (Fe3O4), surfactant coatings (SDS, Tween 20, Tween 80, Span 60, oleic acid), magnetic field gradients, and liquid-liquid interface mechanics.",
+        "potential_connection": "The ability of magnetic motors to cross the interface depends on the balance between magnetic driving force and the capillary/interfacial energy barrier, which is determined by cluster size, contact angle, and surfactant-induced interface deformation.",
+        "missing_links": [
+          "The exact mathematical relationship between specific surfactant HLB values and the resulting contact angle or energy barrier.",
+          "The dynamic transition mechanics from interface deformation to penetration for intermediate cluster sizes."
+        ]
+      },
+      {
+        "id": "B3",
+        "label": "Interfacial Charging, Water Molecule Orientation, and Ion-Driven Droplet Coalescence",
+        "fact_ids": [
+          "F0004",
+          "F0018",
+          "F0020",
+          "F0021",
+          "F0024",
+          "F0028",
+          "F0029",
+          "F0030",
+          "F0033",
+          "F0034",
+          "F0038",
+          "F0041"
+        ],
+        "source_scope": "Oil-water interfaces, hydroxyl ions, boundary water molecules, electrophoretic mobility, droplet coalescence, and nanoparticle packing mechanics.",
+        "potential_connection": "The fundamental structure of the oil-water interface, including water molecule orientation and hydroxyl ion adsorption, dictates baseline interfacial charging and electrical double layer properties, which in turn influence nanoparticle adsorption, droplet coalescence, and the formation of solid-like interfacial layers at high ion concentrations.",
+        "missing_links": [
+          "The direct quantitative link between the molecular orientation of boundary water and the macroscopic coalescence behavior or arrested coalescence of oil droplets.",
+          "The exact mechanism by which hydroxyl ion adsorption interacts with added salt ions to compress the electrical double layer."
+        ]
+      }
+    ],
+    "background": [
+      {
+        "fact_id": "F0053",
+        "reason": "Descriptive detail of an image snapshot scale bar, not a mechanistic or explanatory fact."
+      },
+      {
+        "fact_id": "F0055",
+        "reason": "Mathematical reference to figure coefficients describing a previously defined function, serving as context rather than an independent branch premise."
+      }
+    ],
+    "hypothesis_dispositions": []
+  },
+  "condition_task_key": "target_context",
+  "condition_context": {
+    "status": "Source-derived hypotheses; no branch is established as the target cause merely by inclusion."
+  },
+  "hypothesis_lead_ids": [
+    "S77bd5b8b44535defc2"
+  ],
+  "premise_scope": "All registered premises retained; generated synthesis is hypothesis context, not original-source fact.",
+  "reader_opposition_and_limits": [],
+  "researcher_validation_context": [
+    {
+      "scope": "test_input_coverage",
+      "note": "Only supplied observations/context are available. Missing validation input does not establish that measurements were never performed."
+    }
+  ]
+}

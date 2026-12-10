@@ -1,0 +1,686 @@
+{
+  "task": {
+    "id": "surfactant_in_water",
+    "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+    "observation": "- surfactant_in_water (categorical)\n  - Pattern: The effect is highly category-specific. Using LDEA in water improves performance, whereas CEDA, ODEA, or having no water-phase surfactant reduces performance. This indicates a non-uniform response to surfactant identity rather than a generic benefit from any water-phase surfactant.",
+    "details": {
+      "reward_definition": null,
+      "association_method": null,
+      "ratio_definition": null,
+      "ion_species_and_units": null,
+      "materials": {},
+      "provided_material_identities": [
+        {
+          "label": "LDEA",
+          "full_name": "Lauric acid diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        },
+        {
+          "label": "CDEA",
+          "full_name": "Coconut oil diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        },
+        {
+          "label": "ODEA",
+          "full_name": "Oleic acid diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "OBS": {
+      "id": "OBS",
+      "text": "{\"background\": \"This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.\", \"details\": {\"association_method\": null, \"ion_species_and_units\": null, \"materials\": {}, \"provided_material_identities\": [{\"full_name\": \"Lauric acid diethanolamide\", \"label\": \"LDEA\", \"surfactant_class\": \"Nonionic surfactant\"}, {\"full_name\": \"Coconut oil diethanolamide\", \"label\": \"CDEA\", \"surfactant_class\": \"Nonionic surfactant\"}, {\"full_name\": \"Oleic acid diethanolamide\", \"label\": \"ODEA\", \"surfactant_class\": \"Nonionic surfactant\"}], \"ratio_definition\": null, \"reward_definition\": null}, \"id\": \"surfactant_in_water\", \"observation\": \"- surfactant_in_water (categorical)\\n  - Pattern: The effect is highly category-specific. Using LDEA in water improves performance, whereas CEDA, ODEA, or having no water-phase surfactant reduces performance. This indicates a non-uniform response to surfactant identity rather than a generic benefit from any water-phase surfactant.\"}",
+      "scope": "researcher_observation",
+      "title": "Original experimental observation"
+    },
+    "Kb0e0e595f5ef6bf7": {
+      "id": "Kb0e0e595f5ef6bf7",
+      "text": "{\"full_name\": \"Lauric acid diethanolamide\", \"label\": \"LDEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K0bd72e0fdc5667fc": {
+      "id": "K0bd72e0fdc5667fc",
+      "text": "{\"full_name\": \"Coconut oil diethanolamide\", \"label\": \"CDEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "Kb54d403046de50f4": {
+      "id": "Kb54d403046de50f4",
+      "text": "{\"full_name\": \"Oleic acid diethanolamide\", \"label\": \"ODEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "Kcbf1f1da49aa33dc": {
+      "id": "Kcbf1f1da49aa33dc",
+      "text": "{\"oil_phase_families\": [\"Fluorinated oils\", \"Silicone oils\", \"Mineral oils\"]}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K90267c5447d67307": {
+      "id": "K90267c5447d67307",
+      "text": "{\"oil_properties\": {\"measurement_conditions\": \"Temperature and measurement conditions were not specified.\", \"provenance\": \"Values supplied by the researcher; not independently verified against the linked websites.\", \"records\": [{\"oil_air_surface_tension_mN_m\": 18, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"Perfluoropolyether\", \"oil_type\": \"PFPE\", \"relative_permittivity\": 2, \"viscosity_cSt\": 20}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-1000\", \"relative_permittivity\": 2.74, \"viscosity_cSt\": 1000}, {\"oil_air_surface_tension_mN_m\": 16.2, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"7500 hydrofluoroether electronic fluid\", \"oil_type\": \"7500\", \"relative_permittivity\": 5.8, \"viscosity_cSt\": 0.77}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-60000\", \"relative_permittivity\": 2.76, \"viscosity_cSt\": 60000}, {\"oil_air_surface_tension_mN_m\": 32, \"oil_family\": \"Mineral oil\", \"oil_name\": \"Mineral oil\", \"oil_type\": \"mineral\", \"relative_permittivity\": 2.1, \"viscosity_cSt\": 500}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-200\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 200}, {\"oil_air_surface_tension_mN_m\": 16, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"3M Fluorinert FC-40 electronic fluid\", \"oil_type\": \"FC-40\", \"relative_permittivity\": 1.9, \"viscosity_cSt\": 2.2}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-20\", \"relative_permittivity\": 2.68, \"viscosity_cSt\": 20}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-350\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 350}, {\"oil_air_surface_tension_mN_m\": 20.1, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-10\", \"relative_permittivity\": 2.63, \"viscosity_cSt\": 10}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-100\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 100}, {\"oil_air_surface_tension_mN_m\": 21.5, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-30000\", \"relative_permittivity\": 2.76, \"viscosity_cSt\": 30000}, {\"oil_air_surface_tension_mN_m\": 20.8, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-50\", \"relative_permittivity\": 2.71, \"viscosity_cSt\": 50}, {\"oil_air_surface_tension_mN_m\": 21.2, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-500\", \"relative_permittivity\": 2.74, \"viscosity_cSt\": 500}], \"relative_permittivity_quantity\": \"Dimensionless relative permittivity\", \"surface_tension_quantity\": \"Oil-air surface tension in mN/m, not water-oil interfacial tension\", \"viscosity_quantity\": \"Kinematic viscosity in centistokes (cSt)\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K6b4fb4e23eaa129b": {
+      "id": "K6b4fb4e23eaa129b",
+      "text": "{\"oil_phase_surfactants\": [{\"description\": \"Biocompatible fluorinated surfactant for microfluidic applications\", \"label\": \"Pico-Surf\", \"product_name\": \"Pico-Surf®\", \"researcher_supplied_reference_domain\": \"spherebio.com\"}, {\"description\": \"Fatty alcohol polyoxyethylene ether-5\", \"label\": \"AEO-5\", \"researcher_supplied_reference_domain\": \"sigmaaldrich.com\"}, {\"description\": \"Polyether-siloxane copolymer leveling agent\", \"label\": \"TEGO-410\", \"product_name\": \"TEGO® Glide 410\", \"researcher_supplied_reference_domain\": \"coatino.com\"}, {\"description\": \"Perfluorinated surfactant class\", \"exact_product_identity\": \"Not specified\", \"label\": \"Perfluoro\", \"researcher_supplied_reference_domain\": \"nih.gov\"}]}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K04fa9fda6c2a5a27": {
+      "id": "K04fa9fda6c2a5a27",
+      "text": "{\"aqueous_phase_surfactant_loading\": {\"mass_fraction_values\": [0, 0.0002, 0.001, 0.005], \"mass_percent_values\": [0, 0.02, 0.1, 0.5], \"quantity\": \"Mass fraction\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K72facdb7df4632ff": {
+      "id": "K72facdb7df4632ff",
+      "text": "{\"oil_phase_surfactant_loading\": {\"mass_fraction_values\": [0, 0.0002, 0.001, 0.005], \"mass_percent_values\": [0, 0.02, 0.1, 0.5], \"quantity\": \"Mass fraction\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K2c54b8bbb4ef471b": {
+      "id": "K2c54b8bbb4ef471b",
+      "text": "{\"aqueous_phase_salt_concentration\": {\"added_salt\": \"Sodium chloride (NaCl)\", \"concentration_percent_values\": [0, 0.5, 1, 1.5, 2, 2.5, 3], \"mass_fraction_values\": [0, 0.005, 0.01, 0.015, 0.02, 0.025, 0.03], \"mass_percent_values\": [0, 0.5, 1, 1.5, 2, 2.5, 3], \"percentage_basis\": \"Mass percent (w/w)\", \"quantity\": \"Mass fraction of sodium chloride (NaCl) in the aqueous phase\", \"quantity_note\": \"NaCl mass-fraction levels, not measured molar ionic strengths.\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "R0001": {
+      "id": "R0001",
+      "text": " than $\\mathrm { N a ^ { + } }$ on the interfacial behavior of ionic or non-ionic surfactants [182].",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rfad1a53d0106926ad4"
+    },
+    "R0002": {
+      "id": "R0002",
+      "text": "ehavior has been considered from various viewpoints. This study has listed all successful works that helped create a knowledge base to predict the interfacial behavior in water/oil/surfactant systems. The challenges and limita tions of each work have been stated. This study facilitates understanding of all applications of DPD simulations in the oil and gas industry, especially for chemical flooding during enhanced oil recovery.\nBefore reaching saturation of ionic or non-ionic surfactant molecules at a water/oil interface, increasing surfactant concentration leads to a remarkable decrease in IFT [102,108,117,171–174,179,180,182,184 –186,228]. When the ionic or non-ionic surfactant concentration is high (near the CMC), excessive surfactant molecules form swollen micelles rather than becoming part of the interface [171–174,182,185]. The IFT is lowest when the length of hydrophobic chains of the anionic surfactant and oil molecules are the same [174]. IFT in water/oil/surfactant systems decreases in the following order Zwitterionic>anionic>cationic [182].\nThe adsorption capacity of the ionic or non-ionic surfactant mole cules to the oil-water interface depends on their polar head groups and tail structure [81, 88, 96, 97, 119–122, 127, 128, 130. Well-ordered configuration at the water/oil interface forms when the surfactant has strong hydrophilic head groups [118,182,186]. The volume ratio of the hydrophilic head to the hydrophobic tail of an emulsifier dictates the interfacial curvature [187]. The distribution of ionic surfactants at the water/oil interface is more uniform and packed than non-ionic surfac tants [179].\nAs surfactant type can significantly affect the interfacial properties at an oil-water interface since interfacial properties in water-surfactant-oil systems",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R34f8687b0b396345ab"
+    },
+    "R0003": {
+      "id": "R0003",
+      "text": "ications of DPD simulations in the oil and gas industry, especially for chemical flooding during enhanced oil recovery.\nBefore reaching saturation of ionic or non-ionic surfactant molecules at a water/oil interface, increasing surfactant concentration leads to a remarkable decrease in IFT [102,108,117,171–174,179,180,182,184 –186,228]. When the ionic or non-ionic surfactant concentration is high (near the CMC), excessive surfactant molecules form swollen micelles rather than becoming part of the interface [171–174,182,185]. The IFT is lowest when the length of hydrophobic chains of the anionic surfactant and oil molecules are the same [174]. IFT in water/oil/surfactant systems decreases in the following order Zwitterionic>anionic>cationic [182].\nThe adsorption capacity of the ionic or non-ionic surfactant mole cules to the oil-water interface depends on their polar head groups and tail structure [81, 88, 96, 97, 119–122, 127, 128, 130. Well-ordered configuration at the water/oil interface forms when the surfactant has strong hydrophilic head groups [118,182,186]. The volume ratio of the hydrophilic head to the hydrophobic tail of an emulsifier dictates the interfacial curvature [187]. The distribution of ionic surfactants at the water/oil interface is more uniform and packed than non-ionic surfac tants [179].\nAs surfactant type can significantly affect the interfacial properties at an oil-water interface since interfacial properties in water-surfactant-oil systems depend on various parameters, including a surfactant head group size and polarity, micelle formation, and the hydrophobic chain length of a surfactant. In the case of surfactants with similar hydrophobic chain lengths, one with a higher polarity and larger he",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Re74318b307ede0e580"
+    },
+    "R0004": {
+      "id": "R0004",
+      "text": "nts at the water/oil interface is more uniform and packed than non-ionic surfac tants [179].\nAs surfactant type can significantly affect the interfacial properties at an oil-water interface since interfacial properties in water-surfactant-oil systems depend on various par",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R24ffd15b2b9f633ad9"
+    },
+    "R0005": {
+      "id": "R0005",
+      "text": "roplets or deform into rod structure [303–306].\nSurfactants desorbed to the interface when the shear rate exceeded the threshold. In Poiseuille flow, the shear caused an unstable oil-water interfacial, resulting in local surfactant concentration increases followed by surfactant desorption into the aqueous phase. For immiscible fluids, plane Couette flow remained steady. Because of the emergence of waves and the accompanying rise in local surfactant concentration, micelle production below CMC only happened in the situation of Poiseuille flow [297].\nAn increase in temperature decreases IFT with and without surfactant [110,117,170,176,179–183]. Between cationic and anionic surfactants, the latter is more resistant to high temperatures [180]. The performance of non-ionic surfactants is less sensitive to temperature than ionic surfactants [179].\nIncorporating inorganic salts improves the arrangements of ionic or non-ionic surfactant molecules at a water/oil interface, which decreases the IFT values [102,179,182,186]. Introducing salt content for water/oil systems can increase the IFT values [176]. In other words, there is a point where incorporating more salt can result in an increased IFT in water/oil/ionic surfactant systems [174,179]. For non-ionic surfactants, after reaching maximum adsorption at a water/oil interface, adding more salts does not affect the IFT. Ions with opposite charges are more effective at improving the adsorption of ionic surfactants [102,174,180]. $\\mathsf { C a } ^ { 2 + }$ has a more significant effect than $\\mathrm { N a ^ { + } }$ on the interfacial behavior of ionic or non-ionic surfactants [182].",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R3a48c0c1e34e685cc0"
+    },
+    "R0006": {
+      "id": "R0006",
+      "text": "up size and polarity, micelle formation, and the hydrophobic chain length of a surfactant. In the case of surfactants with similar hydrophobic chain lengths, one with a higher polarity and larger he",
+      "source_id": "E171cb51afa4282e6",
+      "title": "001_10.1016_j.cis.2022.102774.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R648ef758e4e47c5196"
+    },
+    "R0007": {
+      "id": "R0007",
+      "text": " contact angle. Surfactant adsorption to fluid interfaces is driven by the hydrophobic interactions with the oil phase and the free energy of adsorption, which depend upon the interfacial free energy. Hence, at interfaces of polar oils, the hydrophobic interactions are reduced and the interfacial free energy is lower. The adsorption to the a/w interface does not follow this correlation, and it results in lower interfacial energy reductions as a result of the lack of hydrophobic interactions of hydrophobic surfactant tails with the air phase. The minimal surface area covered by a surfactant molecule is the lowest at the air and nonpolar oils. With increasing oil polarity, the polar oil molecules compete with the surfactants at the interfaces, resulting in a larger area per molecule following a power law. Finally, we found that the cmc was constant for non-ionic Brij 35 at all interfaces, whereas for ionic surfactants, the cmc decreased with increased oil solubility in water. The solved oil molecules in water act as co-solvents and co-surfactants and, thereby, reduce the energetic barrier to form micelles. Hence, these findings underline the impact of the polarity and chemistry of the hydrophobic phase on the adsorption and assembly of surface-active compounds at fluid interfaces, as previously shown for proteins and charged anisotropic nanoparticles.<sup>25,29−31</sup> Furthermore, it gives an indication on the interaction of surfactant solutions with solid surfaces and polymers with diferent hydrophobicities. These results pave the way to a more comprehensive understanding of adsorption phenomena at fluid interfaces.\nLangmuir\npubs.acs.org/Langmui\nArticle\nhttps://doi,org/10.1021/acs.langmuir,1c00668 L i 2021, 37, 6722−6727\n\n## ■ ASSOCIATED CONTENT\n\n## \\*sı Suppo",
+      "source_id": "E54f24e6b523f8d1e",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R4a31a401eb0bb68b53"
+    },
+    "R0008": {
+      "id": "R0008",
+      "text": "ave the way to a more comprehensive understanding of adsorption phenomena at fluid interfaces.\nLangmuir\npubs.acs.org/Langmui\nArticle\nhttps://doi,org/10.1021/acs.langmuir,1c00668 L i 2021, 37, 6722−6727\n\n## ■ ASSOCIATED CONTENT\n\n## \\*sı Suppo",
+      "source_id": "E54f24e6b523f8d1e",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R524932587b107e923a"
+    },
+    "R0009": {
+      "id": "R0009",
+      "text": "iferent interfaces. We used as hydrophobic phases: air, nonpolar n-alkanes (n-hexadecane and n-dodecane), and polar oils (1-chlorooctane, medium-chain triglyceride (MCT), octanal, and 1-octanol). All polar oils consist of the same hydrophobic line",
+      "source_id": "Eb2e5b53a123c38af",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rfd833e0c61316bd143"
+    },
+    "R0010": {
+      "id": "R0010",
+      "text": "xperimental results of over 30 studies from the literature. The higher interfacial competition of surfactant and polar\nArticle Recommendations\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0004\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/45f643a75c462056c5594622d0ba9f7c2be98bfbd8af4a1b26a442fde32a36cc.jpg\" src=\"\" />\n\\*sı Supporting Information\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0005\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/4c0e031312193ffb581abcb7a11bce01fcf0785736ff9abcfde282106a72e991.jpg\" src=\"\" />\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0006\" format=\"jpg\" caption=\"oil molecules caused the number of adsorbed molecules at the interface to drop. Further, we found that the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water. Hence, the nature of the oil afects the adsorption behavior and equilibrium state of the surfactant at fluid interfaces. These results broaden our understanding and enable better predictability of the interactions of surfactants with hydrophobic phases, which is essential for emulsion, foam, and capsule formation, pharmaceutical commodities, cosmetics, and many food products.\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/0893205931c11f88e0ac0eee9227822ad40e75843e6cd175424f20fec4f4f218.jpg\" src=\"\" />",
+      "source_id": "E70473a9fffd9ff15",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R0c92cb8e6ab3a16956"
+    },
+    "R0011": {
+      "id": "R0011",
+      "text": "{ o w } }$ of the clean o/w interface emerges ultimately from the uneven polar and nonpolar interactions between the oil and the water phase.<sup>28</sup> Therefore, $\\gamma _ { \\mathrm { o w } }$ is a capable parameter to describe the oil polarity for interfacial applications, which was confirmed by our recent research on the adsorption of proteins and particles to diferent fluid interfaces.<sup>25,29−32</sup>\nThe adsorption of surfactants to fluid interfaces is governed by the surfactant concentration in the bulk. The interfacial tension decreases with an increasing surfactant concentration down to the critical micelle concentration (cmc). At the cmc, the interfacial tension remains constant, despite an increase in the surfactant concentration and the molecular assembly into micelles.<sup>1</sup> At concentrations below the cmc, the surfactant adsorption is commonly described by adsorption isotherms, allowing for estimation of the interfacial excess concentration. There is a wide range of isotherm models based typically on molecular arguments, for instance, the Frumkin, reorientation, and Langmuir isotherms.<sup>33,34</sup> However, according to Martinez et al.,<sup>34</sup> it is suficient to use the standard Gibbs adsorption isotherm to accurately analyze surfactant adsorption curves.\nIn this study, we systematically investigated the adsorption behavior of anionic sodium dodecyl sulfate (SDS), cationic dodecyltrimethylammonium bromide (DTAB), and non-ionic polyoxyethylene-(23)-monododecyl ether (Brij 35) surfactants at diferent interfaces. We used as hydrophobic phases: air, nonpolar n-alkanes (n-hexadecane and n-dodecane), and polar oils (1-chlorooctane, medium-chain triglyceride (MCT), octanal, and 1-octanol). All polar oils consist of the same hydrophobic line",
+      "source_id": "Eb2e5b53a123c38af",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R38c8cfddaf95d33025"
+    },
+    "R0012": {
+      "id": "R0012",
+      "text": " to the spontaneous production of micelles from the interfacial surfactant layer into the bulk. This behaviour, together with our parametrisation scheme, enables quantitative prediction of interfacial tension as a function of surface concentration in excellent agreement with experiment. In addition, the model provides access to other interfacial properties such as maximum surface coverage and interfacial monolaver thickness. Moreover, we show that the model can be used to investigate synergistic effects in mixed surfactant systems, where combinations of surfactants yield lower interfacial tensions than either component alone. In particular, simulations of DDAO and SDS systems demonstrate a lower interfacial tension than the corresponding pure surfactants. Utilising these results, we propose that these synergistic effects result from a balance between the intrinsic ability of a surfactant molecule to lower the IFT and its achievable maximum packing at the interface.\n\n## 1 Introduction\nSurfactants are amphiphilic molecules that serve as primary components of cleaning detergents, as well as playing key roles in industries such as cosmetics,<sup>1</sup> food,<sup>2,3</sup> and medicine.<sup>4,5</sup> Their widespread industrial uses mean that surfactants have been the focus of numerous computational<sup>6–17</sup> and experimental<sup>18–29</sup> studies across the literature. This work includes phase diagram mapping;<sup>21,27,29</sup> characterising micellar properties<sup>11–14</sup> (e.g., size, shape and aggregation number); calculating the critical micelle concentration (CMC);<sup>11,12</sup> and rheological studies of surfactant solutions under different conditions.<sup>22,23,28</sup>\nThe amphiphilic structure of surfactants drives ",
+      "source_id": "Ecd7a32c6047544ca",
+      "title": "020_10.1039_d6sm00083e.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rc5f4128ae2ef111ba6"
+    },
+    "R0013": {
+      "id": "R0013",
+      "text": "; calculating the critical micelle concentration (CMC);<sup>11,12</sup> and rheological studies of surfactant solutions under different conditions.<sup>22,23,28</sup>\nThe amphiphilic structure of surfactants drives ",
+      "source_id": "Ecd7a32c6047544ca",
+      "title": "020_10.1039_d6sm00083e.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R3997f313c8583971a1"
+    },
+    "R0014": {
+      "id": "R0014",
+      "text": " at di<sup>f</sup>erent temperatures. Comparing with Fig. 11, because of the di<sup>f</sup>erent sensitivity of polar head groups to temperature and tail structure, the interfacial adsorption capacity of SDBS is higher than that of CTAB. For CTAB system, when the temperature increases from 328 to 343 K, the increment in interfacial adsorption capacity has already come out, while the interfacial adsorption capacity in the SDBS system shows an obvious increase until 358 K. It can be evident that the interface at temperatures of 328 and 343 K is bend, but it becomes plane at 358 K, on the conditions, the surfactant concentration is high enough. It also reveals that SDBS has an advantage over CTAB at a high temperature in improving interfacial\nproperties.\nFig. 13 presents mean surfactant head group density of CTAB and SDBS at the interface as a function of temperature. Comparing CATB and SDBS, both their mean surfactant head group densities are increased with an increase of temperature, and the interfacial density of SDBS is higher than CTAB. It indicates that the formation of micelles is a spontaneous exothermic process, and the increment in temperature holds up this exothermic process. Meanwhile, the increment in tem perature stimulates molecular thermal motion and reduces Van der Waals' potential energy. Eventually the solubilities of both CTAB and SDBS increase as the temperature rises. Interfacial density is a key parameter to measure adsorption capacity. From the point of interfacial density, the adsorption capacity of SDBS increases signi<sup>fi</sup>cantly at the temperature from 343 to 358 K. It's also a good evidence that SDBS is more resistant to heat.\nRMS end-to-end distance, the statistical average length of su",
+      "source_id": "Ef908abd0e94151fa",
+      "title": "045_10.1016_j.petrol.2018.05.036.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R0293e792d27c3d9b29"
+    },
+    "R0015": {
+      "id": "R0015",
+      "text": "S increases signi<sup>fi</sup>cantly at the temperature from 343 to 358 K. It's also a good evidence that SDBS is more resistant to heat.\nRMS end-to-end distance, the statistical average length of su",
+      "source_id": "Ef908abd0e94151fa",
+      "title": "045_10.1016_j.petrol.2018.05.036.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rcb218062bcb63948e2"
+    },
+    "R0016": {
+      "id": "R0016",
+      "text": "ncrease as the temperature rises. Interfacial density is a key parameter to measure adsorption capacity. From the point of interfacial density, the adsorption capacity of SDBS increases signi<sup>fi</sup>cant",
+      "source_id": "Ef908abd0e94151fa",
+      "title": "045_10.1016_j.petrol.2018.05.036.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R9c76b4b8337b34ef1e"
+    },
+    "R0017": {
+      "id": "R0017",
+      "text": "roup and the oil phase, resulting in the increase of miscibility.\nFig. 12 shows the equilibrated morphology of oil-water system with SDBS bead concentration from 0.06 to 0.26 at di<sup>f</sup>erent temperatures. Comparing with Fig. 11, because of the di<sup>f</sup>erent sensitivity of polar head groups to temperature and tail structure, the interfacial adsorption capacity of SDBS is higher than that of CTAB. For CTAB system, when the temperature increases from 328 to 343 K, the increment in interfacial adsorption capacity has already come out, while the interfacial adsorption capacity in the SDBS system shows an obvious increase until 358 K. It can be evident that the interface at temperatures of 328 and 343 K is bend, but it becomes plane at 358 K, on the conditions, the surfactant concentration is high enough. It also reveals that SDBS has an advantage over CTAB at a high temperature in improving interfacial\nproperties.\nFig. 13 presents mean surfactant head group density of CTAB and SDBS at the interface as a function of temperature. Comparing CATB and SDBS, both their mean surfactant head group densities are increased with an increase of temperature, and the interfacial density of SDBS is higher than CTAB. It indicates that the formation of micelles is a spontaneous exothermic process, and the increment in temperature holds up this exothermic process. Meanwhile, the increment in tem perature stimulates molecular thermal motion and reduces Van der Waals' potential energy. Eventually the solubilities of both CTAB and SDBS increase as the temperature rises. Interfacial density is a key parameter to measure adsorption capacity. From the point of interfacial density, the adsorption capacity of SDBS increases signi<sup>fi</sup>cant",
+      "source_id": "Ef908abd0e94151fa",
+      "title": "045_10.1016_j.petrol.2018.05.036.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rc3c41bffd9c6b2ff66"
+    },
+    "R0018": {
+      "id": "R0018",
+      "text": "T with the crude oil. This developed\nmethod can signiﬁcantly reduce the cost and time required for\nthe selection of surfactant formulations with ultralow IFT.\n2. EXPERIMENTAL SECTION\n2.1. Experimental Materials. The crude oil and the\nformation water used in this study were obtained from the\nZhuangxi (ZX) oil reservoir in the Shengli oilﬁeld in China. The\nproperties of the ZX crude oil are listed in Table 1. The ZX crude\noil has a density of 0.92 g/mL and a viscosity of 208 mPa·s at the\nZX reservoir temperature of 55 °C. The simulate formation\nwater was prepared with the salinity of 5149 mg/L according to\nTable 2. There were four kinds of surfactants used in this study.\nA nonionic surfactant coconut diethanolamide (CDEA, with a\npurity of 98%) was obtained from Jiangsu Jintan Organic\nChemical Co., Ltd. An amphoteric surfactant lauramidopropyl\nhydroxysultaine (LHSB, with a purity of 35%) and an anionic\nsurfactant sodium dodecyl benzene sulfonate (SDBS, with a\npurity of 90%) were both obtained from Linyi Green sense Co.,\nLtd. The cationic surfactant dodecyl trimethyl ammonium\nbromide (DTAB, with a purity of 98%) was obtained from\nSinopharm Chemical Reagent Co., Ltd.\n2.2. Measurement of IFT. The IFTs between crude oil and\nsurfactant systems were measured at the ZX reservoir temper-\nature of 55 °C by a Texas-500C spinning drop tensiometer\n(CNG, USA). Before the determination, the densities of crude\noil and chemical solution were measured by a petroleum\ndensimeter, and the refractive index of the chemical solution was\nmeasured by a WZS-1 Abbe refractometer. This spinning drop\ntensiometer equipped with image-acquisition software could\nautomatically capture and measure the dynamic IFT value. The\ndynami",
+      "title": "053_10.1021_acsomega.1c02930.pdf",
+      "scope": "local_pdf_literal_passage",
+      "library": "A",
+      "source_method": "local_old_corpus_identity_search_lead_NOT_verified_alias",
+      "page": 2,
+      "source_start": 2475,
+      "source_end": 4197,
+      "canonical_source_id": "RPc4af69b81dc2fd81"
+    },
+    "R0019": {
+      "id": "R0019",
+      "text": " dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m } ,$ suggesting a more a",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R9922ad14f603aab909"
+    },
+    "R0020": {
+      "id": "R0020",
+      "text": "d Interface Science 274 (2004) 625–630\n\n## 3. Results and discussion\nAs a baseline, the interfacial tension of the hexade cane/water system was measured to be 49 mN/m, as shown by the dashed short line in Fig. 2. This value corresponded well with those reported in the literature [10]. Fig. 2 also shows that at the natural aqueous phase pH without surfactant addition, adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension (open squares). The addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension. In this case, a slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase (solid circles). This observation suggests that the presence of neg atively charged kaolinite particles near the oil/water interface in suspension imposes a repulsive force on the anionic surfactant near the interface in organic phase and therefore hinders surfactant migration toward the interface. As pro posed by Brian and Chen [2], depletion of the surfactant due to its adsorption on the kaolinite surface may also con tribute to the observed slight increase in interfacial tension. However, the adsorption of the anionic surfactant onto neg atively charged kaolinite particles can be considered neg ligible. In contrast, the addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m } ,$ suggesting a more active role of cationic dodecylamine in tuning interfacial behavior. In this case, the measured interfacial tension decreased with increasing kaolinite content in the aqueous phase (solid t",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R8cc9c8c19e7769c818"
+    },
+    "R0021": {
+      "id": "R0021",
+      "text": "g atively charged kaolinite particles were attracted toward a positively charged interface due to the DDA adsorption. It was reported recently [11] that kaolinite clays exhibited a high affinity fo",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R23693a164509cffc51"
+    },
+    "R0022": {
+      "id": "R0022",
+      "text": "l tension decreased with increasing kaolinite content in the aqueous phase (solid trian gles). Clearly, the adsorption mechanism proposed by Brian and Chen [2] cannot account for this opposite trend. As well, the “skin” hypothesis proposed by Taylor and Howlett [8] cannot be applied here either, as the formation of a persistent kaolinite skin would increase, not decrease, the interfacial tension. It appears that negatively charged kaolinite, acting as a negatively charged cloud near the interface, had a significant impact on cationic surfactant adsorption at the oil– water interface. It is conceivable that the long-range electric field of the negatively charged kaolinite particles in the aqueous phase attracted positively charged surfactant ions toward the interface, thereby enhancing their adsorption at the interface. Alternatively, it is also possible that the neg atively charged kaolinite particles were attracted toward a positively charged interface due to the DDA adsorption. It was reported recently [11] that kaolinite clays exhibited a high affinity for the air/water interface and concentrated near the interface at pH < 7. Because of the similar properties of oil/water and air/water interfaces, the accumulation of the negatively charged kaolinite clay near a positively charged oil/water interface is anticipated. The resultant neutralization of interfacial charge minimizes electrostatic repulsion among the adsorbed surfactant head groups, contributing to an increased adsorption of surfactant molecules at the interface and hence a further reduction in the interfacial tension. The positively charged surfactant molecules at the interface would be adsorbed on ",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R9bb817f09d7722e164"
+    },
+    "R0023": {
+      "id": "R0023",
+      "text": "linite content in the aqueous phase (solid circles). This observation suggests that the presence of neg atively charged kaolinite particles near the oil/water interface in suspension imposes a repulsive force on the anionic surfactant near the interface in organic phase and therefore hinders surfactant migration toward the interface. As pro posed by Brian and Chen [2], depletion of the surfactant due to its adsorption on the kaolinite surface may also con tribute to the observed slight increase in interfacial tension. However, the adsorption of the anionic surfactant onto neg atively charged kaolinite particles can be considered neg ligible. In contrast, the addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m } ,$ suggesting a more active role of cationic dodecylamine in tuning interfacial behavior. In this case, the measured interfacial tension decreased with increasing kaolinite content in the aqueous phase (solid trian gles). Clearly, the adsorption mechanism proposed by Brian and Chen [2] cannot account for this opposite trend. As well, the “skin” hypothesis proposed by Taylor and Howlett [8] cannot be applied here either, as the formation of a persistent kaolinite skin would increase, not decrease, the interfacial tension. It appears that negatively charged kaolinite, acting as a negatively charged cloud near the interface, had a significant impact on cationic surfactant adsorption at the oil– water interface. It is conceivable that the long-range electric field of the negatively charged kaolinite particles in the aqueous phase attracted positively charged surfactant ions toward the interface, thereby enhancing their adsorption at the interface. A",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R98987165b4da18b3e5"
+    },
+    "R0024": {
+      "id": "R0024",
+      "text": "nd hence a further reduction in the interfacial tension. The positively charged surfactant molecules at the interface would be adsorbed on ",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R7dd49c2b2cf6f3e18e"
+    },
+    "R0025": {
+      "id": "R0025",
+      "text": "ong-range electric field of the negatively charged kaolinite particles in the aqueous phase attracted positively charged surfactant ions toward the interface, thereby enhancing their adsorption at the interface. A",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R7de41c8ccaf8a8fe55"
+    },
+    "R0026": {
+      "id": "R0026",
+      "text": "properties from a true equilibrium state incurred by this approximation can be considered negligible.\nW. Wang et al. / Journal of Colloid and Interface Science 274 (2004) 625–630\n\n## 3. Results and discussion\nAs a baseline, the interfacial tension of the hexade cane/water system was measured to be 49 mN/m, as shown by the dashed short line in Fig. 2. This value corresponded well with those reported in the literature [10]. Fig. 2 also shows that at the natural aqueous phase pH without surfactant addition, adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension (open squares). The addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension. In this case, a slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase (solid circles). This observation suggests that the presence of neg atively charged kaolinite particles near the oil/water interface in suspension imposes a repulsive force on the anionic surfactant near the interface in organic phase and therefore hinders surfactant migration toward the interface. As pro posed by Brian and Chen [2], depletion of the surfactant due to its adsorption on the kaolinite surface may also con tribute to the observed slight increase in interfacial tension. However, the adsorption of the anionic surfactant onto neg atively charged kaolinite particles can be considered neg ligible. In contrast, the addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m } ,$ suggesting a more a",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R5330d41e1f8bd7b82b"
+    },
+    "R0027": {
+      "id": "R0027",
+      "text": "rganic phase and therefore hinders surfactant migration toward the interface. As pro posed by Brian and Chen [2], depletion of the surfactant due to its adsorption on the kaolinite surface may also con tribute to the observed slight increase in interfacial tension. However, the adsorption of the anionic surfactant onto neg atively charged kaolinite particles can be considered neg ligible. In contrast, the addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m } ,$ suggesting a more active role of cationic dodecylamine in tuning interfacial behavior. In this case, the measured interfacial tension decreased with increasing kaolinite content in the aqueous phase (solid trian gles). Clearly, the adsorption mechanism proposed by Brian and Chen [2] cannot account for this opposite trend. As well, the “skin” hypothesis proposed by Taylor and Howlett [8] cannot be applied here either, as the formation of a persistent kaolinite skin would increase, not decrease, the interfacial tension. It appears that negatively charged kaolinite, acting as a negatively charged cloud near the interface, had a significant impact on cationic surfactant adsorption at the oil– water interface. It is conceivable that the long-range electric field of the negatively charged kaolinite particles in the aqueous phase attracted positively charged surfactant ions toward the interface, thereby enhancing their adsorption at the interface. Alternatively, it is also possible that the neg atively charged kaolinite particles were attracted toward a positively charged interface due to the DDA adsorption. It was reported recently [11] that kaolinite clays exhibited a high affinity fo",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R6503340e8227e7a5dd"
+    },
+    "R0028": {
+      "id": "R0028",
+      "text": "tive role of cationic dodecylamine in tuning interfacial behavior. In this case, the measured interfacial tension decreased with increasing kaolinite content in the aqueous phase (solid t",
+      "source_id": "E6f5cf7ebd43356e1",
+      "title": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R828867a283b5d1c455"
+    },
+    "R0029": {
+      "id": "R0029",
+      "text": "on spectroscopy (AES) molecules can attract the DTAC molecules in the mixed surfactants, thereby reducing the repulsion between the molecules. DTAC molecules exhibit excellent molecular interface behavior and can improve the arrangement ofAES molecules through the interaction between the headgroups. Zhao et al.<sup>8</sup> found that the APG-10 hydrophilic headgroup tends to spread across the oil−water interface, and the steric hindrance efect mainly resulted in the low interface activity of the surfactant. In addition, SDS and APG-10 have competitive adsorption on the interface, and DTAB and APG-10 are coadsorbed on the oil−water interface. The three surfactants are concentrated at the interface at a molar ratio of 1:1:1 to achieve ultralow interfacial tension. Li et al.<sup>9</sup> believe that when the molar ratio was SDBS/SB12−3 = 6:4, the oil−water interfacial tension was the lowest, and two relatively stable monolayers were formed. The tail chains of the two surfactants were intertwined, the oxygen atoms in the −SO<sup>3</sup>− of the headgroup formed hydrogen bonds with the hydrogen atoms of water, and the normal angle between the tail chain of SDBS and the oil−water interface was small. Sun et al.<sup>10</sup> found that the interaction between SDS and APG1214 and coal surface was greater than that between water and coal. When the ratio was 1:3 and the total concentration was 0.7%, the combined surfactant had the best wettability on the coal surface. Cai et al.<sup>11</sup> calculated the hydrophilic size of betaine surfactant 80 Å<sup>2</sup>. At the alkane− water interface, a few anionic surfactants were parallel to betaine ASB molecules and most of them were inserted in the hydrophobic chain gap. The experimental results confirmed ",
+      "source_id": "Ed12996555869c297",
+      "title": "080_10.1021_acs.langmuir.3c01990.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R98e227d3be3d753a70"
+    },
+    "R0030": {
+      "id": "R0030",
+      "text": "surfactant 80 Å<sup>2</sup>. At the alkane− water interface, a few anionic surfactants were parallel to betaine ASB molecules and most of them were inserted in the hydrophobic chain gap. The experimental results confirmed ",
+      "source_id": "Ed12996555869c297",
+      "title": "080_10.1021_acs.langmuir.3c01990.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R512ad8ba2afb0844c6"
+    },
+    "R0031": {
+      "id": "R0031",
+      "text": "polymers\nArticle\nSulfonated Polystyrene Nanoparticles as Oleic\nAcid Diethanolamide Surfactant Nanocarriers\nfor Enhanced Oil Recovery Processes\nShalimar P. C. Caplan *, Thaís B. G. Silva, Agatha D. S. Franscisco, Elizabeth R. Lachter and\nRegina S. V. Nascimento\nInstituto de Química-Universidade Federal do Rio de Janeiro, Cidade Universitária, Rio de Janeiro, RJ 21941-909,\nBrasil; thaisbarros.gomes@gmail.com (T.B.G.S.); agathadensy@hotmail.com (A.D.S.F.);\nelizabeth.lachter@gmail.com (E.R.L.); rsandra@iq.ufrj.br (R.S.V.N.)\n* Correspondence: shalimar.ch@gmail.com\nReceived: 9 August 2019; Accepted: 9 September 2019; Published: 17 September 2019\n\u0001\u0002\u0003\u0001\u0004\u0005\u0006\u0007\b\n\u0001\u0002\u0003\u0004\u0005\u0006\u0007\nAbstract: The aim of this study is the evaluation of partially sulfonated polystyrene nanoparticles\n(SPSNP) eﬃciency as nanocarriers for a non-ionic surfactant, oleic acid diethanolamide (OADA),\nin the reduction of the surfactant losses and the increase of oil recovery. The synthesized oleic acid\ndiethanolamide was characterized by FTIR, 1H NMR, 13C NMR, surface tension (γ = 36.6 mN·m−1,\nCMC = 3.13 × 10−4 M) and ",
+      "title": "202_10.3390_polym11091513.pdf",
+      "scope": "local_pdf_literal_passage",
+      "library": "A",
+      "source_method": "local_old_corpus_identity_search_lead_NOT_verified_alias",
+      "page": 1,
+      "source_start": 0,
+      "source_end": 1082,
+      "canonical_source_id": "RPf78e62156eb2024d"
+    },
+    "R0032": {
+      "id": "R0032",
+      "text": "le to lower the surface tension of the medium enough to \ncreate emulsions of two phases and thus enhance the solubility of the hydrophobic compound. \nApplications of surface-active agents, especially chemical surfactants are very common and widely \nused in different industries. For oil and gas industry, it is well known applied in oil recovery and also \nused in environmental protection. In order to use the surfactant effectively and at the same time help \nto safeguard the environment, it is essential to determine the composition of the surfactants. Chemical \nsurfactants such as Tween 20, Brij 97, SDS and hydrolysed lecithin [9]; Span 20 and Span 80 [10]; \nSDS, DTPB, C10E3 [6]; Span 83 [11]; Cocamide DEA [12]; and A-MeG [13] might have detrimental \neffects to equipment used, human health and the environment as they consist of several toxic \ncompounds.  \nEmulsion stability is an important consideration in environmental applications of biosurfactant \n[14]. Biosurfactants such as ethoxylated amides-2, amine acetates-3, polyethylene glycol-2 ether, \npolyethylene glycol-3 ether [15]; novel biosurfactant producing strains such as bacillus licheniformis \nSTK 01, bacillus subtilis STK 02 and pseudomonas aeruginosa STK 03 [14]; Aeribacillus pallidus \nYM-1 [16]; and Pseudomonas aeruginosa RB 28 [17] commonly have the advantages of \nbiodegradability, low toxicity, selectivity and biocompatibility over chemically synthesized \nsurfactant [16].  \nHylocereus undatus is one of several types of dragon fruit species with red peel and white pulp \nwhich is a common fruit found in Malaysia. It is a native fruit from Mexico and Central South \nAmerica [18]. It is one of the core sources of plant-based antio",
+      "title": "276_10.4028_p-y8fry2.pdf",
+      "scope": "local_pdf_literal_passage",
+      "library": "A",
+      "source_method": "local_old_corpus_identity_search_lead_NOT_verified_alias",
+      "page": 2,
+      "source_start": 643,
+      "source_end": 2355,
+      "canonical_source_id": "RPbd99d5ddb48db6d8"
+    },
+    "R0033": {
+      "id": "R0033",
+      "text": " Sciences, 630090 Novosibirsk, Russia",
+      "source_id": "E753dd7c6fc98f51f",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R0f3fa04dcadecdb2bc"
+    },
+    "R0034": {
+      "id": "R0034",
+      "text": " critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles fo",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Ra2123f44a507f7c9ef"
+    },
+    "R0035": {
+      "id": "R0035",
+      "text": " is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a susceptibility for $F e _ { 3 } O _ { 4 }$ is 70 [72], the interfacial tension is 1.4 mN/m (Fig. 4d), and $\\Theta = 8 5 ^ { \\circ }$ , then in accordance with Eq. (3) the critical radius should be 1170 μm, which corresponds to the experimental data.\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0007\" format=\"jpg\" caption=\"Fig. 3. Motion of magnetic motors through the liquid liquid interface. (a) Time-elapsed optical photographs showing the process of moving the magnetic motor from tridecane into the aqueous phase through the tridecane-water interface, which is not accompanied by the formation of an emulsion drop (SDS concentration ",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R27aecf7c6c17983980"
+    },
+    "R0036": {
+      "id": "R0036",
+      "text": "4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AOT (Fig. S11). The low Marangoni flow causes this phenomenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The intensity of the Marangoni flow on the interface is largely determined by the viscoelastic modulus and ",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Re923b2f205e9aac402"
+    },
+    "R0037": {
+      "id": "R0037",
+      "text": "^{3} M \\nabla B + 2 \\pi \\sigma_{o w} (R - z) - 2 \\pi R \\left(\\sigma_{p o} - \\sigma_{p w}\\right)\n[Equation Name]total_force_magnetic_motor_interface\n\nThis equation defines the total force $F_w$ acting on a spherical magnetic motor (a paramagnetic particle or cluster) as it interacts with an oil-water interface. The expression sums three distinct physical contributions derived from the surrounding context: (1) The magnetic driving force, $(4/3)\\pi R^3 M \\nabla B$, which depends on the motor's radius $R$, magnetization $M$, and the gradient of the magnetic field strength $\\nabla B$. This term propels the motor through the non-uniform field. (2) The capillary force arising from the deformation of the liquid-liquid interface, represented by $2\\pi \\sigma_{ow}(R-z)$, where $\\sigma_{ow}$ is the interfacial tension between oil and water, and $z$ is the vertical coordinate of the motor relative to the interface. (3) A force component due to changes in solid-liquid interfacial energies, given by $-2\\pi R(\\sigma_{po} - \\sigma_{pw})$, where $\\sigma_{po}$ and $\\sigma_{pw}$ are the interfacial tensions between the particle surface and the oil and water phases, respectively. The equation models the balance of forces that determines whether the motor penetrates the interface or becomes trapped; specifically, the trailing text indicates that if $F_w = 0$, the motor stops at the interface, leading to the derivation of a critical radius for penetration.",
+      "source_id": "E9473778c23026127",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rcf854d8fd1d51e9f6b"
+    },
+    "R0038": {
+      "id": "R0038",
+      "text": "e03146e89af6698c7c3683f132690612-0007\" format=\"jpg\" caption=\"Fig. 3. Motion of magnetic motors through the liquid liquid interface. (a) Time-elapsed optical photographs showing the process of",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rf05c9ed4e598b33784"
+    },
+    "R0039": {
+      "id": "R0039",
+      "text": "easily when using ionic surfactants. The intensity of the Marangoni flow on the interface is largely determined by the viscoelastic modulus and ",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R9e1e5fa813e645070d"
+    },
+    "R0040": {
+      "id": "R0040",
+      "text": "f the Marangoni flow, which is induced on the interface during its deformation. Experiments: In this paper we study the motion of nanoparticles $F e _ { 3 } O _ { 4 }$ through the water-tridecane interface under the action of a nonuniform magnetic field when using different surfactants. Findings: If the linear size of the magnetic motor turns out to be less than a certain critical value, then it is not able to move between phases due to the action of capillary forces on the interface. Depending on the type and concentration of the surfactant used, various mechanisms for the motor motion through the liquid–liquid interface can be carried out. In one of them, a liquid phase is transferred through the interface along with a movable motor, while in the other, it is not.\n\n# Motion of magnetic motors across liquid–liquid interface\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0001\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/c810575a1a6816753d769c74245d3e234456b9ef50b4c8ebb744f8deb3ab6174.jpg\" src=\"\" />\nBoris Kichatov <sup>a,\\*</sup>, Alexey Korshunov <sup>a</sup>, Vladimir Sudakov <sup>a</sup>, Vladimir Gubernov <sup>a</sup>, Alexandr Golubkov <sup>a</sup>, Andrey Kolobov <sup>a</sup>, Alexey Kiverin <sup>b</sup>, Leonid Chikishev <sup>c</sup>\n<sup>a</sup> Lebedev Physical Institute, Russian Academy of Sciences, 119991 Moscow, Russia <sup>b</sup> Joint Institute for High Temperatures, Russian Academy of Sciences, 125412 Moscow, Russia <sup>c</sup> Kutateladze Institute of Thermophysics, Russian Academy of Sciences, 630090 Novosibirsk, Russia",
+      "source_id": "E753dd7c6fc98f51f",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R647e644ded73801d0e"
+    },
+    "R0041": {
+      "id": "R0041",
+      "text": "f the motor on the interface (Fig. 2b) is determined by the coordinate\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0002\" format=\"latex\">$$\nz _ {*} = (2 / 3) R ^ {3} M \\nabla B - R \\left(\\sigma_ {p o} - \\sigma_ {p w} - \\sigma_ {o w}\\right) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles fo",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R71b4bb631a0b49cd2d"
+    },
+    "R0042": {
+      "id": "R0042",
+      "text": "he magnetic force rises according to the law $\\sim R ^ { 3 }$ , and the capillary force $\\sim R ^ { 2 }$ . When the motor size exceeds the critical radius, the magnetic force is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a susceptibility for $F e _ { 3 } O _ { 4 }$ is 70 [72], the interfacial tension is 1.4 mN/m (Fig. 4d), and $\\Theta = 8 5 ^ { \\circ }$ , then in accordance with Eq. (3) the critical radius should be 1170 μm, which corresponds to the experimental data.\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0007\" format=\"jpg\" caption=\"Fig. 3. Motion of magnetic motors through the liquid liquid interface. (a) Time-elapsed optical photographs showing the process of",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R643f520ec80711f4d7"
+    },
+    "R0043": {
+      "id": "R0043",
+      "text": "increase in the area of the interface. If the motor is displaced by a distance Δz, then the surface energy increases by $\\Delta W = ~ 2 \\pi \\sigma _ { o w } R \\Delta z .$ In this case, the expression for the elastic force takes the form $F _ { s } =$\n$\\Delta W / \\Delta z = - 2 \\pi \\sigma _ { o w } R .$ If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface (Fig. 3d). This case is realized when the criterion is met\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0004\" format=\"latex\">$$\nR <   \\left(\\frac {3 \\sigma_ {o w}}{2 M \\nabla B}\\right) ^ {1 / 2}\\tag{4}\n$$</equation>\nIf condition (4) is met, then the motor is either unable to penetrate the interface or it penetrates through it but the liquid phase is not transferred along with the motor (Fig. 3b). In order for the emulsion drop to form, the liquid film behind the motor needs to break (stage III, Fig. 3c). The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations. It is known that the probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface [74]. Therefore, surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface.",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rcbd825d032daf15fe4"
+    },
+    "R0044": {
+      "id": "R0044",
+      "text": "ing greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or A",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Re1439ce20b9a960be7"
+    },
+    "R0045": {
+      "id": "R0045",
+      "text": "l and has numerous exceptions. As a first step, let us consider the case when $F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AOT (Fig. S11). The low Marangoni flow causes this phenomenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The inte",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R7ce5bb3649a7514689"
+    },
+    "R0046": {
+      "id": "R0046",
+      "text": "nd the gradient of the magnetic field strength $\\nabla B$. This term propels the motor through the non-uniform field. (2) The capillary force arising from the deformation of the liquid-liquid interface, represented by $2\\pi \\sigma_{ow}(R-z)$, where $\\sigma_{ow}$ is the interfacial tension between oil and water, and $z$ is the vertical coordinate of the motor relative to the interface. (3) A force component due to changes in solid-liquid interfacial energies, given by $-2\\pi R(\\sigma_{po} - \\sigma_{pw})$, where $\\sigma_{po}$ and $\\sigma_{pw}$ are the interfacial tensions between the particle surface and the oil and water phases, respectively. The equation models the balance of forces that determines whether the motor penetrates the interface or becomes trapped; specifically, the trailing text indicates that if $F_w = 0$, the motor stops at the interface, leading to the derivation of a critical radius for penetration.",
+      "source_id": "E9473778c23026127",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R30bf2f8456db696f49"
+    },
+    "R0047": {
+      "id": "R0047",
+      "text": "ng the process of moving the magnetic motor from tridecane into the aqueous phase through the tridecane-water interface, which is not accompanied by the formation of an emulsion drop (SDS concentration ",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rd339fffce05614fb81"
+    },
+    "R0048": {
+      "id": "R0048",
+      "text": "obic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a ",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R590e9e5c7190a58e7a"
+    },
+    "R0049": {
+      "id": "R0049",
+      "text": "omenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The inte",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R4e2ae83a3621e733b8"
+    },
+    "R0050": {
+      "id": "R0050",
+      "text": "s than the critical size. This is due to the fact that the magnetic force acting on an individual nanoparticle is $1 0 ^ { 1 2 }$ times less than the magnetic force acting on a cluster in the micrometer range. If the cluster size reaches a critical value, then it begins to move through the interface. The very fact of the existence of a critical size is clear from simple qualitative considerations. With an increase in the motor size, the magnetic force rises according to the law $\\sim R ^ { 3 }$ , and the capillary force $\\sim R ^ { 2 }$ . When the motor size exceeds the critical radius, the magnetic force is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a ",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rdb6838d6763728ee69"
+    },
+    "R0051": {
+      "id": "R0051",
+      "text": "the type of emulsion depends on the hydrophilic-lipophilic balance (HLB) of a surfactant [74]. Water-soluble surfactants with HLB greater than eight can generally be used to produce an oil-in-water emulsion, and surfactants with HLB of less than six are used to produce a water-in-oil emulsion [74]. This rule is not universal and has numerous exceptions. As a first step, let us consider the case when $F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a)",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rbb11805d66cab206bd"
+    },
+    "S05bf016c0cf96a5bff": {
+      "id": "S05bf016c0cf96a5bff",
+      "text": "Lauric acid diethanolamide \\(LDEA\\) and oleic acid diethanolamide \\(OED / ODEA / Oleamide DEA\\) are nonionic alkanolamide surfactants. Their interfacial behavior, molecular packing, and Hydrophilic\\-Lipophilic Balance \\(HLB\\) are \\[Highlight start\\] governed by their tail length, saturation, and headgroup stoichiometry \\[Highlight end\\] . [0] [1]\n\n### 1. HLB Values & Hydrophilic\\-Lipophilic Balance\n\n- Lauric Acid Diethanolamide \\(LDEA, 1:1.5 molar ratio\\): [1] [2]\n  - HLB ≈ 12.1\n  - Shorter saturated C₁₂ tail yields a higher hydrophilic contribution relative to long\\-chain counterparts, making it water\\-dispersible and effective for O/W \\(oil\\-in\\-water\\) emulsification and foam enhancement. [1] [2]\n- Oleic Acid Diethanolamide \\(Oleamide DEA\\): [0]\n  - HLB ≈ 11.0 \\- 11.5\n  - Longer C₁₈ monounsaturated tail \\( $C\\_{18:1}$ with a cis\\-double bond\\) increases lipophilicity compared to lauric chains, shifting the balance slightly lower while remaining versatile for O/W and solubilization systems. [0]\n\n### 2. Molecular Packing & Interfacial Geometry\n\n- Lauric Acid Diethanolamide \\(C₁₂ saturated\\): [1] [2]\n  - Packing Parameter \\(P\\): Features a relatively straight, saturated lauric alkyl chain that allows for tight, ordered lateral packing at the oil\\-water or air\\-water interface.\n  - Interfacial Film: Forms a condensed, rigid\\-yet\\-flexible monomolecular film. Because of the shorter chain length, it packs compactly with anionic co\\-surfactants \\(e.g., SDS\\) in mixed systems, drastically reducing interfacial tension. [1] [2]\n- $C\\_{18:1}$ [0]\n  - Packing Parameter \\(P\\): The cis\\-double bond in the oleic chain introduces a kink or bend in the hydrophobic tail. This structural bend disrupts tight crystalline\\-like lateral packing.\n  - Interfacial Film: Creates a more expanded, fluid, and less densely packed interfacial monolayer. The kinked tail increases cross\\-sectional area at the interface, which helps prevent phase separation and keeps the system liquid/workable at room temperature. [0]\n\n### 3. Interfacial Tension \\(IFT\\) Reduction\n\n- Single\\-Component Behavior: [2] [3]\n  - Both act as secondary/co\\-surfactants rather than ultra\\-low IFT primary drivers on their own \\(typically dropping oil\\-water IFT down to the 10⁻¹ to $1^{\\text{ }}\\_mN/m$ range depending on salinity and oil composition\\). [2] [3]\n- Synergistic / Mixed Systems: [0] [1] [2]\n  - When paired with anionic surfactants \\(such as sulfonates or sulfates\\), LDEA and oleic DEA locate at the interface between the ionic headgroups, screening electrostatic repulsion and allowing a much denser, more cohesive mixed interfacial film.\n  - In optimized ternary or binary blends \\(e.g., LDEA \\+ SDS systems studied in enhanced oil or emulsification contexts\\), interfacial tension can plummet to ultra\\-low regimes \\(10⁻² to 10⁻³ mN/m\\) due to optimal packing entropy and solubilization of polar crude/oil components.\n  - Lauric DEA tends to favor tighter packing and higher foam/viscosity synergy with shorter\\-to\\-medium chains, whereas Oleic DEA excels in liquid formulations, oil\\-rich/diesel\\-like media, and cold\\-processability where a fluid, non\\-crystallizing interface is required. [0] [1] [2]\n\nAre you looking at these for a specific application \\(such as enhanced oil recovery, a cosmetic/cleansing formulation, or emulsion stability\\), or do you need help calculating/comparing specific formulation ratios?\n\n\n### References\n\n[0] [Oleic Diethanolamide \\(CAS 93\\-83\\-4\\) \\- Research Grade](https://www.benchchem.com/product/b148201) — This molecular architecture confers a distinct hydrophilic\\-lipophilic balance \\(HLB of approximately 11\\) and a characteristic unsaturated alkyl chain\n\n[1] [Study on anionic–nonionic mixed surfactant for enhanced oil ... \\- PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10768526/) — lauric acid diethanolamide \\(LDEA, LDEA was chosen to mix with SDS for preparing mixed surfactant system of water solubility, interfacial tension and HLB values.\n\n[2] [Study on anionic–nonionic mixed surfactant for enhanced oil ...](https://pubs.rsc.org/ra/article/14/1/552/825623/Study-on-anionic-nonionic-mixed-surfactant-for) — Experimental results revealed that the interfacial tension of the system was consistently below 10−2 mN m−1 and could even reach ultra\\-low levels … exhibited favor...\n\n[3] [Study on the relationships between the oil HLB value and emulsion ...](https://www.google.com/goto?url=CAESbQHEIkXXgJydQE09jomrZYdSPDItDTtzLy_a-pTTSHMNvPu5clIBOiIX1_ySEygocq0lXHTtEyP2CCf8whVH2St_JBFi20KhrsbVvh9iLl4W9BU-A8cRk0oHpEtsP0ynm4j8uaZlVKWs5QmDMxI) — It reached min value at HLB = 9.65 … emulsification system has suitable HLB value, surfactant molecules can arrange in oil–water interface film\n",
+      "title": "Google AI Mode synthesis: \"Lauric acid diethanolamide\" \"Oleic acid diethanolamide\" interfacial tension packing HLB (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"Lauric acid diethanolamide\" \"Oleic acid diethanolamide\" interfacial tension packing HLB",
+      "answer_group": "d0359c060541c806",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16d34ecf5e484be6fc0336",
+      "references": [
+        {
+          "index": 0,
+          "title": "Oleic Diethanolamide (CAS 93-83-4) - Research Grade",
+          "url": "https://www.benchchem.com/product/b148201"
+        },
+        {
+          "index": 1,
+          "title": "Study on anionic–nonionic mixed surfactant for enhanced oil ... - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10768526/"
+        },
+        {
+          "index": 2,
+          "title": "Study on anionic–nonionic mixed surfactant for enhanced oil ...",
+          "url": "https://pubs.rsc.org/ra/article/14/1/552/825623/Study-on-anionic-nonionic-mixed-surfactant-for"
+        },
+        {
+          "index": 3,
+          "title": "Study on the relationships between the oil HLB value and emulsion ...",
+          "url": "https://www.google.com/goto?url=CAESbQHEIkXXgJydQE09jomrZYdSPDItDTtzLy_a-pTTSHMNvPu5clIBOiIX1_ySEygocq0lXHTtEyP2CCf8whVH2St_JBFi20KhrsbVvh9iLl4W9BU-A8cRk0oHpEtsP0ynm4j8uaZlVKWs5QmDMxI"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4合并正式Writing_20261207\\表活类型正式入口实测\\run\\04_supplement\\surfactant_in_water\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-c909c37b6b9db9ebcda7d107\\2e9cc797dc4745e5\\response-1.json"
+    },
+    "Scaada42f9ed808acad": {
+      "id": "Scaada42f9ed808acad",
+      "text": "Lauric acid diethanolamide \\(also known as lauryl diethanolamide or LDEA, a nonionic alkanolamide\\) and related alkanolamides govern \\[Highlight start\\] viscoelastic modulus, interfacial rheology, and Marangoni\\-driven behaviors primarily by forming dense, structured interfacial films and promoting micellar or polymer association networks \\[Highlight end\\] . [0] [1] [2]\n\n| Mechanism / System | Interfacial & Rheological Impact | Key Parameters & Findings |\n| --- | --- | --- |\n| LDEA \\+ Hydrophobic Association Polymers \\(HMHPAM\\) | Boosts zero\\-shear viscosity \\(η₀\\), plateau modulus \\(G₀\\), and relaxation time \\(TR\\) below or near critical association concentrations. | Above entanglement thresholds, excess LDEA can disrupt or decrease G₀ depending on the anionic\\-to\\-nonionic surfactant ratio \\(e.g., paired with SDBS\\). |\n| Alkanolamides at Oil–Water / Liquid–Intrinsically Structured Interfaces | Increases interfacial viscoelasticity \\(E\\) over time as molecular packing and adsorption density build up. | Enhances high surface/interfacial activity through synergistic molecular orientation, driving spontaneous emulsification and stabilizing dynamic gradients. |\n| Marangoni Instabilities & Viscoelastic Coupling | Fluid elasticity and interfacial tension gradients suppress or modulate rapid finger\\-stretching, droplet breakup, and self\\-emulsification. | Trace polymer or surfactant\\-induced elasticity scales the transition from rapid interfacial fragmentation to delayed, ordered daughter\\-droplet spacing. |\n\nRead more on the [Journal of Surfactants and Detergents study on LDEA and polymer rheology](https://aocs.onlinelibrary.wiley.com/doi/10.1002/jsde.70025) or explore [Langmuir's research on alkanolamide oil–water interfacial behavior](https://pubs.acs.org/langd5/article/41/43/29387/3746825/Oil-Targeted-Microcapsules-Based-on-Ethyl).\n\nAre you looking at a specific polymer\\-surfactant formulation \\(like HMHPAM or an anionic blend\\) or investigating a particular oil\\-water emulsion / microfluidic Marangoni setup?\n\n\n### References\n\n[0] [Interaction of Lauryl Diethanolamide and Its Sodium ...](https://aocs.onlinelibrary.wiley.com/doi/10.1002/jsde.70025) — The rheology of hydrophobically modified polyacrylamide \\(HMHPAM\\) with lauryl diethanolamide \\(LDEA\\) was examined via steady shear and creep recovery, focusing on th...\n\n[1] [Viscoelastic behavior of surfactants worm\\-like micellar solution in ...](https://pubmed.ncbi.nlm.nih.gov/17540398/) — A study of the phase and rheological behavior of anionic surfactant … alkanoyl\\-N\\-methylethanolamide \\(C\\(12\\), NMEA\\-12; aqueous system is presented. induces micellar ...\n\n[2] [Oil\\-Targeted Microcapsules Based on Ethyl Cellulose Containing ...](https://pubs.acs.org/langd5/article/41/43/29387/3746825/Oil-Targeted-Microcapsules-Based-on-Ethyl) — Study of the molecular array behaviour of laurel alkanolamide at the oil–water interface and the high interfacial activity enhanced by an inherent synergistic effe...\n\n[3] [Tunable Self‐Emulsification Via Viscoelastic Control of Marangoni ...](https://www.google.com/goto?url=CAESbQHEIkXXW5UILRJme6rtP4RRMFQRTrGN17BefnRd6l-T6DDc50diVub83MBiPPjycj2Q8g0sAPQbKEq-2o2V5r920tGlcjIEzSvFY0sIZKVLzK0Hc9T4bpHD_DwG4hKA6CS2Y0rXftmPcxVvsug) — \\# 3. Conclusion and Outlook In conclusion, we have established a materials‐based strategy for tuning interfacial instabilities by introducing polymer‐induced visco...\n\n[4] [\\(PDF\\) Study on anionic–nonionic mixed surfactant for enhanced oil ...](https://www.google.com/goto?url=CAESzgEBxCJF1-NkYx2DvtAieTV6V9AnmVjrS1_1CbZVNrDLkiAK1pGussod0M5xsu7fnUKOW4zUyZhForr2e3h_HPrdTK_EbwvHSPyuRz7rH8dpeg9TWk-aNZDeAEaj_L_Hu2BoFP_q_aGDGCo659JeIyHpJ7mZE0zxJ_PDXAorLrGe3JqCSo_fZA-kQgGF-ut2NaDG8ueA2Fi71hQl6dLWACR19ldD1BoxrD4Fn6320rAOBwqwW3Cq3W5n-h2wYYMOg1qzDjV2_TclXE14zqw9DQ) — In order to enhance oil recovery of the hypersaline reservoirs, a specialized ternary mixed surfactant system composed of nonionic alkanolamide surfactants and ani...\n",
+      "title": "Google AI Mode synthesis: \"Lauric acid diethanolamide\" OR \"alkanolamide\" \"viscoelastic modulus\" OR \"interfacial rheology\" OR \"Marangoni\" (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"Lauric acid diethanolamide\" OR \"alkanolamide\" \"viscoelastic modulus\" OR \"interfacial rheology\" OR \"Marangoni\"",
+      "answer_group": "5ec2d0cfd16ff07a",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16d386e1055ba0d40961f4",
+      "references": [
+        {
+          "index": 0,
+          "title": "Interaction of Lauryl Diethanolamide and Its Sodium ...",
+          "url": "https://aocs.onlinelibrary.wiley.com/doi/10.1002/jsde.70025"
+        },
+        {
+          "index": 1,
+          "title": "Viscoelastic behavior of surfactants worm-like micellar solution in ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/17540398/"
+        },
+        {
+          "index": 2,
+          "title": "Oil-Targeted Microcapsules Based on Ethyl Cellulose Containing ...",
+          "url": "https://pubs.acs.org/langd5/article/41/43/29387/3746825/Oil-Targeted-Microcapsules-Based-on-Ethyl"
+        },
+        {
+          "index": 3,
+          "title": "Tunable Self‐Emulsification Via Viscoelastic Control of Marangoni ...",
+          "url": "https://www.google.com/goto?url=CAESbQHEIkXXW5UILRJme6rtP4RRMFQRTrGN17BefnRd6l-T6DDc50diVub83MBiPPjycj2Q8g0sAPQbKEq-2o2V5r920tGlcjIEzSvFY0sIZKVLzK0Hc9T4bpHD_DwG4hKA6CS2Y0rXftmPcxVvsug"
+        },
+        {
+          "index": 4,
+          "title": "(PDF) Study on anionic–nonionic mixed surfactant for enhanced oil ...",
+          "url": "https://www.google.com/goto?url=CAESzgEBxCJF1-NkYx2DvtAieTV6V9AnmVjrS1_1CbZVNrDLkiAK1pGussod0M5xsu7fnUKOW4zUyZhForr2e3h_HPrdTK_EbwvHSPyuRz7rH8dpeg9TWk-aNZDeAEaj_L_Hu2BoFP_q_aGDGCo659JeIyHpJ7mZE0zxJ_PDXAorLrGe3JqCSo_fZA-kQgGF-ut2NaDG8ueA2Fi71hQl6dLWACR19ldD1BoxrD4Fn6320rAOBwqwW3Cq3W5n-h2wYYMOg1qzDjV2_TclXE14zqw9DQ"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4合并正式Writing_20261207\\表活类型正式入口实测\\run\\04_supplement\\surfactant_in_water\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-00a9105599b09527c346b84b\\ced6cfa35bf24eda\\response-1.json"
+    }
+  }
+}

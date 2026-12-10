@@ -1,0 +1,657 @@
+{
+  "task": {
+    "id": "oil_type",
+    "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+    "observation": "- oil_type (categorical)\n  - Pattern: A single oil identity (7500) is associated with markedly improved performance, while PFPE, mineral oil, and the silicone oils (PMX series) are associated with poorer outcomes; FC-40 is slightly unfavorable. Interpreting identities via descriptors, this association is consistent with low-viscosity, low oil–air surface tension oils favoring crossing (e.g., 7500: 0.77 cSt, 16.2 mN/m), and with performance decreasing as viscosity rises (descriptor-level monotonic decrease, with notable exceptions). However, chemistry/class confounding is evident: FC-40 (2.2 cSt) is not favorable, and PMX-10 (10 cSt) shows very poor outcomes, indicating that viscosity alone cannot explain the trend and that oil class likely modulates the effect.",
+    "details": {
+      "reward_definition": null,
+      "association_method": null,
+      "ratio_definition": null,
+      "ion_species_and_units": null,
+      "materials": {},
+      "provided_material_identities": [
+        {
+          "label": "LDEA",
+          "full_name": "Lauric acid diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        },
+        {
+          "label": "CDEA",
+          "full_name": "Coconut oil diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        },
+        {
+          "label": "ODEA",
+          "full_name": "Oleic acid diethanolamide",
+          "surfactant_class": "Nonionic surfactant"
+        }
+      ]
+    }
+  },
+  "evidence": {
+    "R0001": {
+      "id": "R0001",
+      "text": "d for measurement in this specific condition. The highest recorded $\\Gamma_{\\infty}$ is 3.9 $\\mu \\text{mol}/\\text{m}^{2}$ for SDS at the air interface, whil",
+      "source_id": "E47f0166c07a50e07",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R786aabca5101715b9e"
+    },
+    "R0002": {
+      "id": "R0002",
+      "text": "inct surfactants: SDS (anionic), DTAB (cationic), and Brij 35 (non-ionic). The rows represent different interfaces, ordered by increasing polarity from 'air' to '1-octanol', while columns specify the physical quantities measured. The units are mN/m for interfacial tension and $\\mu \\text{mol}/\\text{m}^{2}$ for interfacial excess concentration.\n\nThe data reveals a strong correlation between oil polarity and both interfacial tension and surfactant adsorption. Initial interfacial tension decreases significantly as the oil phase becomes more polar, dropping from 72 mN/m at the air/water interface to just 8.5 mN/m at the 1-octanol/water interface. Similarly, the maximum interfacial excess concentration ($\\Gamma_{\\infty}$) generally declines with increasing oil polarity, indicating that surfactants pack less densely at more polar interfaces due to competition with polar oil molecules.\n\nComparing the surfactants, SDS and DTAB exhibit very similar adsorption behaviors across most interfaces. For instance, at the n-hexadecane interface, both achieve a $\\Gamma_{\\infty}$ of 3.1 $\\mu \\text{mol}/\\text{m}^{2}$, compared to 3.9 and 3.6 respectively at the air interface. In contrast, Brij 35 consistently shows lower $\\Gamma_{\\infty}$ values than the ionic surfactants at nonpolar interfaces (e.g., 1.6 vs ~3.7 at air) but maintains relatively higher values at mid-polarity oils like n-dodecane (2.0 vs 2.9). A notable outlier is the empty cell for DTAB at the 1-octanol interface; consistent with the leading text, no stable droplet could be formed for measurement in this specific condition. The highest recorded $\\Gamma_{\\infty}$ is 3.9 $\\mu \\text{mol}/\\text{m}^{2}$ for SDS at the air interface, whil",
+      "source_id": "E47f0166c07a50e07",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R104ad4ff7948587e54"
+    },
+    "R0003": {
+      "id": "R0003",
+      "text": "t mid-polarity oils like n-dodecane (2.0 vs 2.9). A notable outlier is the empty cell for DTAB at the 1-octanol interface; consistent with the leading text, no stable droplet could be for",
+      "source_id": "E47f0166c07a50e07",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R4d14e5b7ed3e673f02"
+    },
+    "R0004": {
+      "id": "R0004",
+      "text": "tial interfacial tension ($\\gamma_{\\text{ow}}$) of various hydrophobic phases against water and the corresponding maximum interfacial excess concentration ($\\Gamma_{\\infty}$) for three distinct surfactants: SDS (anionic), DTAB (cationic), and Brij 35 (non-ionic). The rows represent different interfaces, ordered by increasing polarity from 'air' to '1-octanol', while columns specify the physical quantities measured. The units are mN/m for interfacial tension and $\\mu \\text{mol}/\\text{m}^{2}$ for interfacial excess concentration.\n\nThe data reveals a strong correlation between oil polarity and both interfacial tension and surfactant adsorption. Initial interfacial tension decreases significantly as the oil phase becomes more polar, dropping from 72 mN/m at the air/water interface to just 8.5 mN/m at the 1-octanol/water interface. Similarly, the maximum interfacial excess concentration ($\\Gamma_{\\infty}$) generally declines with increasing oil polarity, indicating that surfactants pack less densely at more polar interfaces due to competition with polar oil molecules.\n\nComparing the surfactants, SDS and DTAB exhibit very similar adsorption behaviors across most interfaces. For instance, at the n-hexadecane interface, both achieve a $\\Gamma_{\\infty}$ of 3.1 $\\mu \\text{mol}/\\text{m}^{2}$, compared to 3.9 and 3.6 respectively at the air interface. In contrast, Brij 35 consistently shows lower $\\Gamma_{\\infty}$ values than the ionic surfactants at nonpolar interfaces (e.g., 1.6 vs ~3.7 at air) but maintains relatively higher values at mid-polarity oils like n-dodecane (2.0 vs 2.9). A notable outlier is the empty cell for DTAB at the 1-octanol interface; consistent with the leading text, no stable droplet could be for",
+      "source_id": "E47f0166c07a50e07",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R6ed6a35c4f2a576532"
+    },
+    "R0005": {
+      "id": "R0005",
+      "text": "xperimental results of over 30 studies from the literature. The higher interfacial competition of surfactant and polar\nArticle Recommendations\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0004\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/45f643a75c462056c5594622d0ba9f7c2be98bfbd8af4a1b26a442fde32a36cc.jpg\" src=\"\" />\n\\*sı Supporting Information\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0005\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/4c0e031312193ffb581abcb7a11bce01fcf0785736ff9abcfde282106a72e991.jpg\" src=\"\" />\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0006\" format=\"jpg\" caption=\"oil molecules caused the number of adsorbed molecules at the interface to drop. Further, we found that the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water. Hence, the nature of the oil afects the adsorption behavior and equilibrium state of the surfactant at fluid interfaces. These results broaden our understanding and enable better predictability of the interactions of surfactants with hydrophobic phases, which is essential for emulsion, foam, and capsule formation, pharmaceutical commodities, cosmetics, and many food products.\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/0893205931c11f88e0ac0eee9227822ad40e75843e6cd175424f20fec4f4f218.jpg\" src=\"\" />",
+      "source_id": "E70473a9fffd9ff15",
+      "title": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R0c92cb8e6ab3a16956"
+    },
+    "R0006": {
+      "id": "R0006",
+      "text": "ect. Moreover, it is seen from the three figures that the Agen oil−water IFTs are reduced with increasing temperature, while the oil-brine IFTs don’t follow a particular dependence upon temperature. Contrary to the temperature effect, the Agen − water IFTs increase with increasing pr",
+      "source_id": "Efb1b583c75245d4e",
+      "title": "219_10.1016_j.fuel.2022.123266.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rde2a8388e3a2a3c127"
+    },
+    "R0007": {
+      "id": "R0007",
+      "text": "f48.jpg\" src=\"\" />\n<drawing id=\"im-4b66d59d9d9f0d0f489ad6f23f8f7217-0015\" format=\"jpg\" caption=\"Fig. 6. Measured interfacial tensions of crude oil Capita against water and brines at the pressures up to 30 MPa and the temperatures of (a) 298.15 K; (b) 343.15 K; (c) 393.15 K (●, water at 0.5 MPa; ●, water at 5 MPa; ●, water at 30 MPa; ●, sandstone brine at 5 MPa; ●, carbonate brine at 5 MPa): (a) T = 298.15 K; (b) T = 343.15 K; (c) T = 393.15 K.\" path=\"219_10.1016_j.fuel.2022.123266.blocks.assets/4c90e5215982bdbaaca987bdd4395ba8429abcb9d7425f3d5a80add1e2218713.jpg\" src=\"\" />\nand then gradually approaches a long-term equilibrium value. However, in some atypical cases, the IFT passes through a minimum value after initial reduction and gradually rises to a long-term equilibrium value which is nevertheless below the initial IFT. This behavior is exemplified here by the Agen oil − water system at T = 393.15 K and pressures of 0.5 and 5 MPa. Generally, the observed behavior in both typical and atypical cases was found to be repeatable as evidenced by the three repeated measurements performed at each state point. At the lowest temperature investigated, it was generally found that the oil-brine IFT was slightly lower than the oil-water IFT at the same pressure; however, at high temperatures the oil-water and oil-brine IFTs were similar. Furthermore, the oil-brine IFTs were found to be very similar for the sandstone and carbonate brines under the same temperature and pressure conditions, indicating the brine chemistry had a minimal effect. Moreover, it is seen from the three figures that the Agen oil−water IFTs are reduced with increasing temperature, while the oil-brine IFTs don’t follow a particular dependence upon temperature. Contrary to the temperature effect, the Agen − wate",
+      "source_id": "Efb1b583c75245d4e",
+      "title": "219_10.1016_j.fuel.2022.123266.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R5ed8a518db0e53f542"
+    },
+    "R0008": {
+      "id": "R0008",
+      "text": "anging from 0.1 to just above 10. The horizontal x-axis represents time, labeled as \"t / s,\" with major tick marks at 0, 4000, and 8000 seconds.\n\nThe chart displays three distinct data series, identified by a legend in the bottom right corner:\n1. **5 wt% wax**: Represented by a black line with square markers. This curve remains relatively flat and high, starting at approximately 12-13 mN·m⁻¹ and showing a very gradual decrease over the observed period.\n2. **0.5 wt% asphaltene**: Represented by a blue line with triangular markers. This curve closely tracks the wax curve, remaining consistently high near the top of the graph (above 10 mN·m⁻¹), indicating minimal reduction in interfacial tension compared to the baseline.\n3. **5 wt% resins**: Represented by a red line with circular markers. This curve is significantly lower than the other two. It begins at roughly 0.1 mN·m⁻¹, rises sharply to about 0.4 mN·m⁻¹ around 2000 seconds, and peaks near 1.0 mN·m⁻¹ before stabilizing slightly below that value for the remainder of the timeline.\n\nVisually, the graph highlights a stark contrast: while wax and asphaltene result in high interfacial tension values similar to each other, the addition of resins drastically lowers the interfacial tension, placing it an order of magnitude below the other components.",
+      "source_id": "Eccd353989cbbc975",
+      "title": "223_10.1016_j.colsurfa.2016.07.081.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R6ee4054de4a268e574"
+    },
+    "R0009": {
+      "id": "R0009",
+      "text": "ed period.\n2. **0.5 wt% asphaltene**: Represented by a blue line with triangular markers. This curve closely tracks the wax curve, remaining consistently high near the top of the graph (above 10 mN·m⁻¹), indicating minimal reduction in interfacial tension compared to the baseline.\n3. **5 wt% resins**: Represented by a red line with circular markers. This curve is significantly lower than the other two. It begins at roughly 0.1 mN·m⁻¹, rises sharply to about 0.4 mN·m⁻¹ around 2000 seconds, and peaks near 1.0 mN·m⁻¹ before stabilizing slightly below that value for the remainder of the timeline.\n\nVisually, the graph highlights a stark contrast: while wax and asphaltene result in high interfacial tension values similar to each other, the addition of resins drastically lowers the interfacial tension, placing it an order of magnitude below the other components.",
+      "source_id": "Eccd353989cbbc975",
+      "title": "223_10.1016_j.colsurfa.2016.07.081.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R48c436bde80aad10c3"
+    },
+    "R0010": {
+      "id": "R0010",
+      "text": "y a legend in the bottom right corner:\n1. **5 wt% wax**: Represented by a black line with square markers. This curve remains relatively flat and high, starting at approximately 12-13 mN·m⁻¹ and showing a very gradual decrease over the observed period.\n2. **0.5 wt% asphaltene**: Represented by a blue line with triangular markers. This curve closely tracks the wax curve, remaining consistently high near the top of the graph (above 10 mN·m⁻¹), indicating minimal reduction in interfacial tension compared to the baseline.\n3. **5 wt% resins**: Represented by a red line with circular markers. This curve is significantly lower than the other two. It begins at roughly 0.1 mN·m⁻¹, rises sharply to about 0.4 mN·m⁻¹ around 2000 seconds, and peaks near 1.0 mN·m⁻¹ before stabilizing slightly below that value for the remainder of the timeline.\n\nVisually, the graph highlights a stark contrast: while wax and asphaltene result in high interfacial tension values similar to each other, the addition of resins drastically lowers the interfacial tension, placing it an order of magnitude below the other components.",
+      "source_id": "Eccd353989cbbc975",
+      "title": "223_10.1016_j.colsurfa.2016.07.081.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R40c63522bdae8b6937"
+    },
+    "R0011": {
+      "id": "R0011",
+      "text": "><td>C18:3</td><td>SFA</td><td>UFA</td><td>IV</td><td>Tocopherols</td><td>Phytosterols</td><td>Phospholipids</td><td>TPC</td><td>Unsaponifiable matters</td><td>FFA</td><td>POV</td></tr><tr><td>Correlation coeffic",
+      "source_id": "E050aae21dd0b10b2",
+      "title": "240_10.1007_s11483-019-09617-8.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R6700af60e9e6645feb"
+    },
+    "R0012": {
+      "id": "R0012",
+      "text": "ively. Maize oil, cottonseed oil and rice bran oil with interfacial tension of 29.64, 24, 19 and 22.71 mN/N were designated to medium interfacial tension vegetable oil. The interfacial tension ofthe rest ofthe oils below 20 mN/N were defined as low interfacial tension. Among all vegetable oils, sesame oil with the lowest interfacial tension of 3.34 mN/N spread on oilwater interface more easily, followed by 7D rapeseed oil, pepper oil and peanut oil with interfacial tension of7.74, 9.89 and 10 mN/N, respectively. It was obvious that physical refined oil (extra olive oil, blend olive oil, peanut oil, sesame oil, 7D rapeseed oil and pepper oil) untreated with neutralization containing abundant minor compositions showed lower IFT than chemical refined oil. As we known, the minor compositions in chemical refined oil were removed during refining process, particularly neutralization. The tendency concurred with the previous results. Anikumar had revealed that purified vegetable oil possessed absolutely higher interfacial tension than corresponding commercial oils [3]. The olive oil purified by different dosage of Florisil illustrated different interfacial tension [1].\n<drawing id=\"im-77299dd88315f7af762f6e2e596bb9c1-0004\" format=\"jpg\" path=\"240_10.1007_s11483-019-09617-8.blocks.assets/dddd129dfd9a45953a66c33bcb8521a5b707c9593e72857db3e1e5d5d368d1e4.jpg\" src=\"\" />\nFood Biophysics\nSpringer\n<table id=\"tb-77299dd88315f7af762f6e2e596bb9c1-0003\" format=\"html\"><tr><td></td><td>IFT</td><td>C160</td><td>C18:0</td><td>C18:1</td><td>C18:2</td><td>C18:3</td><td>SFA</td><td>UFA</td><td>IV</td><td>Tocopherols</td><td>Phytosterols</td><td>Phospholipids</td><td>TPC</td><td>Unsaponifiable matters</td><td>FFA</td><td>POV</td></tr><tr><td>Correlation coeffic",
+      "source_id": "E050aae21dd0b10b2",
+      "title": "240_10.1007_s11483-019-09617-8.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rcb4f97b65d3a2bb1de"
+    },
+    "R0013": {
+      "id": "R0013",
+      "text": "slowing down. The oils are visually stratified into distinct groups based on their IFT values. At the top end, SFO and RSO maintain high tensions, fluctuating between 30 and 45 mN/N even after 3000 seconds. In the middle range, oils like MZO, SBO, CNO, and LNO stabilize between roughly 20 and 30 mN/N. Conversely, the bottom cluster consists of oils with very low interfacial tension; SSO drops precipitously to below 10 mN/N within the first few hundred seconds and continues to decline toward 3-4 mN/N. Similarly, 7DRSO and PPO show sharp initial drops to settle around 8-10 mN/N. This visual separation supports the surrounding text's claim that physical refined oils containing minor compositions (like sesame and peanut oil) display significantly lower IFT compared to chemical refined oils.",
+      "source_id": "E9127c7c3dae82fcd",
+      "title": "240_10.1007_s11483-019-09617-8.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "A",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R0d762f26c3ff51ad0e"
+    },
+    "R0014": {
+      "id": "R0014",
+      "text": " as the sum of interfacial contributions and an interaction term. Specifically, $\\gamma_{\\mathrm{ow}}$, $\\gamma_{\\mathrm{wp}}$, and $\\gamma_{\\mathrm{po}}$ represent the interfacial tension (energy densities) for the oil-water, water-particle, and particle-oil interfaces, respectively. Correspondingly, $A_{\\mathrm{ow}}$, $A_{\\mathrm{wp}}$, and $A_{\\mathrm{po}}$ denote the areas of these three distinct interfaces. The final term, $U_{\\mathrm{int}}$, accounts for the direct interaction energy between the interface and the particle, which may include van der Waals or electrostatic forces not captured by surface tension alone. This formulation is central to determining the equilibrium position of the particle; the system minimizes $F(z_{\\mathrm{p}})$ to decide whether the particle adsorbs to the interface and how it distorts the surrounding fluid boundary. It applies to colloidal science and soft matter physics, specifically addressing capillary interactions in systems where thermal fluctuations are negligible compared to macroscopic surface forces.",
+      "source_id": "Eb09e2a5041f9a5df",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R2a3a6342115e358893"
+    },
+    "R0015": {
+      "id": "R0015",
+      "text": " shape immediately after the snap-in, and the free energy barrier height.\n\n## Acknowledgments\nThis work is supported by the National Research Council of Canada. The numerical calculations are supported by the Center of Excellence in Integrated Nanotools at the University of ",
+      "source_id": "Ee1e7bae11005f4f0",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R3f5be2e80be0488e79"
+    },
+    "R0016": {
+      "id": "R0016",
+      "text": "F (z _ {\\mathrm{p}}) = \\gamma_ {\\mathrm{ow}} A _ {\\mathrm{ow}} + \\gamma_ {\\mathrm{wp}} A _ {\\mathrm{wp}} + \\gamma_ {\\mathrm{po}} A _ {\\mathrm{po}} + U _ {\\mathrm{int}}\n[Equation Name]particle_interface_free_energy\n\nThis equation defines the total free energy $F$ of a spherical particle positioned at height $z_{\\mathrm{p}}$ relative to a liquid-liquid interface. The model considers the system's energetics as the sum of interfacial contributions and an interaction term. Specifically, $\\gamma_{\\mathrm{ow}}$, $\\gamma_{\\mathrm{wp}}$, and $\\gamma_{\\mathrm{po}}$ represent the interfacial tension (energy densities) for the oil-water, water-particle, and particle-oil interfaces, respectively. Correspondingly, $A_{\\mathrm{ow}}$, $A_{\\mathrm{wp}}$, and $A_{\\mathrm{po}}$ denote the areas of these three distinct interfaces. The final term, $U_{\\mathrm{int}}$, accounts for the direct interaction energy between the interface and the particle, which may include van der Waals or electrostatic forces not captured by surface tension alone. This formulation is central to determining the equilibrium position of the particle; the system minimizes $F(z_{\\mathrm{p}})$ to decide whether the particle adsorbs to the interface and how it distorts the surrounding flui",
+      "source_id": "Eb09e2a5041f9a5df",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R3d8b589fdd5fcdbb7a"
+    },
+    "R0017": {
+      "id": "R0017",
+      "text": "F (z _ {\\mathrm{p}}) = \\gamma_ {\\mathrm{ow}} A _ {\\mathrm{ow}} + \\gamma_ {\\mathrm{wp}} A _ {\\mathrm{wp}} + \\gamma_ {\\mathrm{po}} A _ {\\mathrm{po}} + U _ {\\mathrm{int}}\n[Equation Name]particle_interface_free_energy\n\nThis equation defines the total free energy $F$ of a spherical particle positioned at height $z_{\\mathrm{p}}$ relative to a liquid-liquid interface. The model considers the system's energetics as the sum of interfacial contributions and an interaction term. Specifically, $\\gamma_{\\mathrm{ow}}$, $\\gamma_{\\mathrm{wp}}$, and $\\gamma_{\\mathrm{po}}$ represent the interfacial tension (energy densities) for the oil-water, water-particle, and particle-oil interfaces, respectively. Correspondingly, $A_{\\mathrm{ow}}$, $A_{\\mathrm{wp}}$, and $A_{\\mathrm{po}}$ denote the areas of these three distinct interfaces. The final term, $U_{\\mathrm{int}}$, accounts for the direct interaction energy between the interface and the particle, which may include van der Waals or electrostatic forces not captured by surface tension alone. This formulation is central to determining the equilibrium position of the particle; the system minimizes $F(z_{\\mathrm{p}})$ to decide whether the particle adsorbs to the interface and how it distorts the surrounding fluid boundary. It applies to colloidal science and soft matter physics, specifically addressing capillary interactions in systems where thermal fluctuations are negligible compared to macrosc",
+      "source_id": "Eb09e2a5041f9a5df",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Re05569b29c7b336e06"
+    },
+    "R0018": {
+      "id": "R0018",
+      "text": "ferent configuration with respect to the particle by forming a three-phase contact line, which corresponds to a switch over in the boundary conditions for the solution of Laplace equation.\nIn the absence of surface forces, the formation of a threephase contact line is imminent as the particle is brought in the immediate vicinity of the interface. This is identified as the snap-in instability observed in some AFM studies, without claiming on quantitative agreement with our predictions. The precise interface position and configuration relative to the particle at the instability depends on the nature of the surface forces present in the system. Furthermore, the particle is adsorbed and must overcome an energy barrier due to the interface deformation in order to cross-over to the other liquid. If this barrier is overcome, the interface suffers another instability (snap-out), following which the particle is released by the capillary force and the interface resumes its flat shape.\nFor contact angle values typical to oil–silica–water systems, a particle can protrude through the interface over a distance 6 to 7 times its radius before the snap-out occurs. The interface deformation spans laterally over a region many orders of magnitude greater than the particle size. The surface forces of the type considered here do not significantly alter the nature of the snap-in instability for particles in the micrometer range and larger. Capillary forces dominate over surface forces and dictate how the snap-in occurs. However, the situation becomes different for particle sizes smaller than about 100 nm. The presence of surface forces modifies the interface configuration and the free energy jump at the snap-in instability. For a particle– interface system with or without the presence of surf",
+      "source_id": "Ee1e7bae11005f4f0",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R82d8ddc5a21cdc951e"
+    },
+    "R0019": {
+      "id": "R0019",
+      "text": "mes different for particle sizes smaller than about 100 nm. The presence of surface forces modifies the interface configuration and the free energy jump at the snap-in instability. For a particle– interface system with or without the presence of surf",
+      "source_id": "Ee1e7bae11005f4f0",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R32c38c9cd35eac00aa"
+    },
+    "R0020": {
+      "id": "R0020",
+      "text": "terface. This is identified as the snap-in instability observed in some AFM studies, without claiming on quantitative agreement with our predictions. The precise interface position and configuration relative to the particle at the instability depends on the nature of the surface forces present in the system. Furthermore, the particle is adsorbed and must overcome an energy barrier due to the interface deformation in order to cross-over to the other liquid. If this barrier is overcome, the interface suffers another instability (snap-out), following which the particle is released by the capillary force and the interface resumes its flat shape.\nFor contact angle values typical to oil–silica–water systems, a particle can protrude through the interface over a distance 6 to 7 times its radius before the snap-out occurs. The interface deformation spans laterally over a region many orders of magnitude greater than the particle size. The surface forces of the type considered here do not significantly alter the nature of the snap-in instability for particles in the micrometer range and larger. Capillary forces dominate over surface forces and dictate how the snap-in occurs. However, the situation becomes different for particle sizes smaller than about 100 nm. The presence of surface forces modifies the interface configuration and the free energy jump at the snap-in instability. For a particle– interface system with or without the presence of surface forces we provide here quantitative predictions on the exact point of instability, the shape immediately after the snap-in, and the free energy barrier height.\n\n## Acknowledgments\nThis work is supported by the National Research Council of Canada. The numerical calculations are supported by the Center of Excellence in Integrated Nanoto",
+      "source_id": "Ee1e7bae11005f4f0",
+      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R99005cdba4e1099bc4"
+    },
+    "R0021": {
+      "id": "R0021",
+      "text": "\\gamma \\oint_ {\\partial A _ {N}} d l \\sin \\psi (l) = \\Delta p A _ {N} - \\gamma \\lambda^ {- 2} V _ {N} + N f\n[Equation Name]cluster_capillary_force_balance\n\nThis equation represents the global force balance for a cluster of particles floating at a fluid interface, derived by integrating the local Young-Laplace pressure condition over the cluster area. The left-hand side denotes the net capillary force acting on the cluster boundary $\\partial A_N$, calculated as the line integral of the surface tension $\\gamma$ multiplied by the sine of the local interface tilt angle $\\psi(l)$ relative to the horizontal plane. The right-hand side comprises three distinct contributions: $\\Delta p A_N$ is the force due to the hydrostatic pressure difference integrated over the cluster's projected area; $-\\gamma \\lambda^{-2} V_N$ represents the buoyancy-like force associated with the displaced fluid volume $V_N$, scaled by the inverse square of the capillary length $\\lambda$; and $Nf$ accounts for the total external vertical force applied to the $N$ particles in the cluster. This formulation connects microscopic particle interactions and macroscopic interfacial geometry, serving as a fundamental constraint for determining mechanical equilibrium in soft matter syst",
+      "source_id": "E742bc2cd0b612f3a",
+      "title": "P2_75分_Guzowski2019_Particle.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rd41ebf18e2cac561b0"
+    },
+    "R0022": {
+      "id": "R0022",
+      "text": "\\gamma \\oint_ {\\partial A _ {N}} d l \\sin \\psi (l) = \\Delta p A _ {N} - \\gamma \\lambda^ {- 2} V _ {N} + N f\n[Equation Name]cluster_capillary_force_balance\n\nThis equation represents the global force balance for a cluster of particles floating at a fluid interface, derived by integrating the local Young-Laplace pressure condition over the cluster area. The left-hand side denotes the net capillary force acting on the cluster boundary $\\partial A_N$, calculated as the line integral of the surface tension $\\gamma$ multiplied by the sine of the local interface tilt angle $\\psi(l)$ relative to the horizontal plane. The right-hand side comprises three distinct contributions: $\\Delta p A_N$ is the force due to the hydrostatic pressure difference integrated over the cluster's projected area; $-\\gamma \\lambda^{-2} V_N$ represents the buoyancy-like force associated with the displaced fluid volume $V_N$, scaled by the inverse square of the capillary length $\\lambda$; and $Nf$ accounts for the total external vertical force applied to the $N$ particles in the cluster. This formulation connects microscopic particle interactions and macroscopic interfacial geometry, serving as a fundamental constraint for determining mechanical equilibrium in soft matter systems involving colloidal clusters or granular rafts.",
+      "source_id": "E742bc2cd0b612f3a",
+      "title": "P2_75分_Guzowski2019_Particle.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R7bb719f2f6f44fbd3c"
+    },
+    "R0023": {
+      "id": "R0023",
+      "text": "f _ {c r i t} ^ {*} \\simeq 4.84 \\times (\\phi N) ^ {-1 /2}\n[Equation Name]critical_force_cluster_instability\n\nThis equation defines the approximate critical non-dimensional external force $f_{crit}^*$ required to trigger the collective detachment of a cluster of $N$ particles from a fluid interface. The derivation assumes axial symmetry and models the cluster's interface deformation as a spherical cap, valid in the limit where the cluster radius is much smaller than the capillary length ($R_N \\ll \\lambda$). The constant factor 4.84 arises from maximizing the geometric function $G(\\psi)$ (defined in Eq. 19), which represents the capillary force contribution at the boundary; specifically, $4.84 \\approx 2\\pi G_{max}$, where $G_{max} \\approx 0.77$. The term $(\\phi N)^{-1/2}$ reflects the scaling with the packing fraction $\\phi$ and particle number $N$, indicating that larger or denser clusters require relatively less force per particle area to detach due to surface tension effects. This expression serves as the baseline for calculating stability ",
+      "source_id": "Ea903480bf5e6558c",
+      "title": "P2_75分_Guzowski2019_Particle.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rf76bb04365ee54c2f7"
+    },
+    "R0024": {
+      "id": "R0024",
+      "text": "f _ {c r i t} ^ {*} \\simeq 4.84 \\times (\\phi N) ^ {-1 /2}\n[Equation Name]critical_force_cluster_instability\n\nThis equation defines the approximate critical non-dimensional external force $f_{crit}^*$ required to trigger the collective detachment of a cluster of $N$ particles from a fluid interface. The derivation assumes axial symmetry and models the cluster's interface deformation as a spherical cap, valid in the limit where the cluster radius is much smaller than the capillary length ($R_N \\ll \\lambda$). The constant factor 4.84 arises from maximizing the geometric function $G(\\psi)$ (defined in Eq. 19), which represents the capillary force contribution at the boundary; specifically, $4.84 \\approx 2\\pi G_{max}$, where $G_{max} \\approx 0.77$. The term $(\\phi N)^{-1/2}$ reflects the scaling with the packing fraction $\\phi$ and particle number $N$, indicating that larger or denser clusters require relatively less force per particle area to detach due to surface tension effects. This expression serves as the baseline for calculating stability limits before corrections for finite container size and gravity are applied.",
+      "source_id": "Ea903480bf5e6558c",
+      "title": "P2_75分_Guzowski2019_Particle.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R072d73796bc8bcd1a1"
+    },
+    "R0025": {
+      "id": "R0025",
+      "text": " at the interface [74]. Therefore, surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface.",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Rb75981b6efd8e973ca"
+    },
+    "R0026": {
+      "id": "R0026",
+      "text": " critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles fo",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Ra2123f44a507f7c9ef"
+    },
+    "R0027": {
+      "id": "R0027",
+      "text": " stop at the interface and agglomerate with each other for a certain period of time. Individual nanoparticles are not able to cross the interface because their size is less th",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Ra8b8a170f0fe05daba"
+    },
+    "R0028": {
+      "id": "R0028",
+      "text": " w } R .$ If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface (Fig. 3d). This case is realized when the criterion is met\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0004\" format=\"latex\">$$\nR <   \\left(\\frac {3 \\sigma_ {o w}}{2 M \\nabla B}\\right) ^ {1 / 2}\\tag{4}\n$$</equation>\nIf condition (4) is met, then the motor is either unable to penetrate the interface or it penetrates through it but the liquid phase is not transferred along with the motor (Fig. 3b). In order for the emulsion drop to form, the liquid film behind the motor needs to break (stage III, Fig. 3c). The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations. It is known that the probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface [74]. Therefore, surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface.",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R064e0dcc0db99df253"
+    },
+    "R0029": {
+      "id": "R0029",
+      "text": "## 3.2. Mechanism of motor motion through interface\nThe results of the experiments demonstrate that there are two oil–water interface, and the process of motor motion across the interface can be divided into the following main stages (Fig. 3c). Moving motors deform the oil–water interface and penetrate into the adjacent phase along with the liquid in which they were originally dispersed. In the rear region of the movable motor, a liquid film is formed, the thickness of which decreases with time and, upon reaching a certain critical value, it breaks (stage III, Fig. 3c). As a result, an emulsion drop containing magnetic particles is formed in the adjacent phase (Video S4, Supplementary material).\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0008\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/8ed23540cfa533dcd16d222f79ad97551c2189f0d7c85c62a885e0c0babe25eb.jpg\" src=\"\" />\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0009\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/8d32efa078ab79bf4d9a7ae75f412a54b8992791255e04634f85c35aa4ec0ec4.jpg\" src=\"\" />\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0010\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/a649cc185329bb09b0df24e03d7f629cfbf843a56900957cc08044c1562945a0.jpg\" src=\"\" />\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0011\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/5143d363c7bb57829181bf4c1211b0db78c24ab304e0321a85593ef286678499.jpg\" src=\"\" />\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0012\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/f34f43fd4b9fa8b88a5614bb597ec6ffe090d3",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R6daf5bb29968c102d6"
+    },
+    "R0030": {
+      "id": "R0030",
+      "text": "2690612-0012\" format=\"jpg\" path=\"P6_72分_Motion_of_magnetic_motors.blocks.assets/f34f43fd4b9fa8b88a5614bb597ec6ffe090d3",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R045ff2a5f19ea13398"
+    },
+    "R0031": {
+      "id": "R0031",
+      "text": "R < \\left(\\frac {3 \\sigma_ {o w}}{2 M \\nabla B}\\right) ^ {1 / 2}\n[Equation Name]motor_penetration_critical_radius\n\nThis inequality defines the critical condition under which a magnetic motor fails to penetrate an oil-water interface or penetrates without transferring liquid. It establishes an upper bound for the motor radius $R$ based on the balance between interfacial tension and magnetic driving force. The term $\\sigma_{ow}$ represents the oil-water interfacial tension, while $M \\nabla B$ corresponds to the magnetic force density acting on the motor (where $M$ is magnetization and $\\nabla B$ is the magnetic field gradient). Physically, if the motor's radius is smaller than this derived threshold, the elastic restoring force of the interface exceeds the magnetic force attempting to deform it, preventing the formation of the liquid film necessary for emulsion drop creation. This criterion is central to understanding the mechanism of motor motion through interfaces in colloid science.",
+      "source_id": "Ed48597eec51ca188",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R450910dcab4b2ea724"
+    },
+    "R0032": {
+      "id": "R0032",
+      "text": "al of Colloid And Interface Science 652 (2023) 1456–1466\nThe process of interface deformation is of key importance in this mode. Let us estimate the force that should be applied to the interface to deform it. The liquid film that forms behind the moving motor is supposed to be cylindrical (Fig. 3f). The motion of the motor is accompanied by an increase in the area of the interface. If the motor is displaced by a distance Δz, then the surface energy increases by $\\Delta W = ~ 2 \\pi \\sigma _ { o w } R \\Delta z .$ In this case, the expression for the elastic force takes the form $F _ { s } =$\n$\\Delta W / \\Delta z = - 2 \\pi \\sigma _ { o w } R .$ If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface (Fig. 3d). This case is realized when the criterion is met\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0004\" format=\"latex\">$$\nR <   \\left(\\frac {3 \\sigma_ {o w}}{2 M \\nabla B}\\right) ^ {1 / 2}\\tag{4}\n$$</equation>\nIf condition (4) is met, then the motor is either unable to penetrate the interface or it penetrates through it but the liquid phase is not transferred along with the motor (Fig. 3b). In order for the emulsion drop to form, the liquid film behind the motor needs to break (stage III, Fig. 3c). The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations. It is known that the probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface [74]. Therefore, surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface.",
+      "source_id": "Eee2d387608364663",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rb8a80853c0eb00f1fe"
+    },
+    "R0033": {
+      "id": "R0033",
+      "text": "eric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R0c2a88be151f5acf92"
+    },
+    "R0034": {
+      "id": "R0034",
+      "text": "f the motor on the interface (Fig. 2b) is determined by the coordinate\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0002\" format=\"latex\">$$\nz _ {*} = (2 / 3) R ^ {3} M \\nabla B - R \\left(\\sigma_ {p o} - \\sigma_ {p w} - \\sigma_ {o w}\\right) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles fo",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R71b4bb631a0b49cd2d"
+    },
+    "R0035": {
+      "id": "R0035",
+      "text": "ight) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field. Subcritical clusters stop at the interface and agglomerate with each other for a certain period of time. Individual nanoparticles are not able to cross the interface because their size is less th",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rce8d3714dbef8af3b5"
+    },
+    "R0036": {
+      "id": "R0036",
+      "text": "ing greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AO",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "Re16685d14b3c2e1ccc"
+    },
+    "R0037": {
+      "id": "R0037",
+      "text": "l and has numerous exceptions. As a first step, let us consider the case when $F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AOT (Fig. S11). The low Marangoni flow causes this phenomenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The intensity of the Marangoni flow on the interface is largely determined by the viscoelastic modulus and ",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R83da1fe536ab87248a"
+    },
+    "R0038": {
+      "id": "R0038",
+      "text": "movable motor (Fig. 3e). The transfer of some macroscopic volumes of liquid along with the motor is meant here. Let us consider the mechanism of motor motion through the liquid–liquid interface without liquid phase transfer. There are several main stages in this process. At the first stage, on account of stretching of the oil–water interface, a Marangoni flow arises, which is directed from the region of low surface tension in the direction of its increase (stage II, Fig. 3b). The Marangoni flow occurs owing to the fact that the concentration of surfactant molecules in the stretching area of the interface is less than in the unstretched zone. The Marangoni flow prevents a decrease in the thickness of the liquid film between motor surface and interface. If the intensity of the Marangoni flow is small, then the liquid film breaks and the motor occurs in the neighboring phase. A distinctive feature of this case is that the liquid phase is not transferred along with the motor (Video S3, Supplementary material). The feasibility of this mechanism is largely determined by the intensity of the Marangoni flow, which can depend not only on the concentration and type of surfactant [73], but also on the size of the motor. There is also a fundamentally different mechanism, when the liquid phase moves along with the mo bile motor (Fig. 3e). In this case, moving motors do not actually cross the",
+      "source_id": "E1ae35635c176fe1f",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "R9fe2f2109a59051cfe"
+    },
+    "R0039": {
+      "id": "R0039",
+      "text": "omenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The intensity of the Marangoni flow on the interface is largely determined by the viscoelastic modulus and ",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 1550,
+      "canonical_source_id": "R80cb228dc52c2158f9"
+    },
+    "R0040": {
+      "id": "R0040",
+      "text": "the type of emulsion depends on the hydrophilic-lipophilic balance (HLB) of a surfactant [74]. Water-soluble surfactants with HLB greater than eight can generally be used to produce an oil-in-water emulsion, and surfactants with HLB of less than six are used to produce a water-in-oil emulsion [74]. This rule is not universal and has numerous exceptions. As a first step, let us consider the case when $F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a)",
+      "source_id": "Ea1cfbab562d5ec18",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Rbb11805d66cab206bd"
+    },
+    "R0041": {
+      "id": "R0041",
+      "text": "{1}\n$$</equation>\nThe motor will stop at the interface if the condition $F _ { w } = 0$ is met. The position of the motor on the interface (Fig. 2b) is determined by the coordinate\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0002\" format=\"latex\">$$\nz _ {*} = (2 / 3) R ^ {3} M \\nabla B - R \\left(\\sigma_ {p o} - \\sigma_ {p w} - \\sigma_ {o w}\\right) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are",
+      "source_id": "Edba0e360b99b2933",
+      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "scope": "local_rag_literal_passage",
+      "library": "B",
+      "offset_in_quote": 0,
+      "canonical_source_id": "Ra4f278c6ad5ceabee1"
+    },
+    "Sa31ec9c131c4131550": {
+      "id": "Sa31ec9c131c4131550",
+      "text": "Magnetic micro/nanomotors crossing an oil\\-water interface are \\[Highlight start\\] governed by a delicate balance between magnetic actuation forces, capillary forces, and Marangoni flows induced by local surfactant redistribution and interfacial deformation \\[Highlight end\\] . [0]\n\n### Key Mechanisms at the Oil\\-Water Interface\n\n- Critical Size Threshold: If the linear size of a magnetic motor \\(such as Fe₃O₄ particles\\) falls below a specific critical value, capillary forces pinning the particle at the oil\\-water boundary become stronger than the magnetic pull, preventing phase crossing unless assisted by surfactant dynamics. [0]\n- Marangoni Flow and Deformation: As a magnetic field gradient drags the motor toward and through the immiscible interface, the interface deforms. Concentration gradients of surfactants generate Marangoni stresses along the interface, which either ease or hinder the passage depending on surfactant type and concentration. [0]\n- Thin\\-Film Carryover: Depending on the interfacial tension and wetting conditions \\(modulated by surfactant concentration\\), a moving magnetic motor can carry a thin liquid film \\(coating\\) through the interface into the opposite phase, whereas lower interfacial tensions can trap the motor directly at the boundary. [0]\n- Viscosity and Drag Ratios: The overall resistance to crossing depends heavily on the viscosity ratio of the two liquid phases and three\\-phase contact line dynamics, dictating whether liquid is phase\\-transferred alongside the motor or left behind. [0]\n\nWould you like to explore:\n\n[The mathematical scaling of the critical size versus capillary force?](https://www.google.com/search?q=The%20mathematical%20scaling%20of%20the%20critical%20size%20versus%20capillary%20force?&udm=50)[How surfactant types \\(ionic vs. non\\-ionic\\) alter Marangoni stress direction?](https://www.google.com/search?q=How%20surfactant%20types%20%28ionic%20vs.%20non-ionic%29%20alter%20Marangoni%20stress%20direction?&udm=50)\n\n\n### References\n\n[0] [Particle dynamics and separation at liquid–liquid interfaces](https://www.researchgate.net/publication/255772798_Particle_dynamics_and_separation_at_liquid-liquid_interfaces) — magnetic nanoparticles should move through a liquid\\-liquid interface in the presence of surfactant molecules. intensity of the Marangoni flow, which is induced on ...\n",
+      "title": "Google AI Mode synthesis: \"magnetic motor\" \"liquid film\" \"oil-water interface\" \"Marangoni\" OR \"viscosity\" crossing (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"magnetic motor\" \"liquid film\" \"oil-water interface\" \"Marangoni\" OR \"viscosity\" crossing",
+      "answer_group": "735aa299f5c652bb",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16bf5934b8a5113a64f32f",
+      "references": [
+        {
+          "index": 0,
+          "title": "Particle dynamics and separation at liquid–liquid interfaces",
+          "url": "https://www.researchgate.net/publication/255772798_Particle_dynamics_and_separation_at_liquid-liquid_interfaces"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4_按需AI_Mode补查与离子实测_20261207\\run_v4_oil\\04_supplement\\oil_type\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-c0c9413182efa4b501042784\\c3a60c25f3944b8f\\response-1.json"
+    },
+    "S3093dd47c04f3e3f9a": {
+      "id": "S3093dd47c04f3e3f9a",
+      "text": "When analyzing the interplay of a liquid film, Marangoni convection, magnetic nanoparticles \\(MNPs\\), and interface crossing under viscosity constraints, \\[Highlight start\\] the system sits at the intersection of interfacial fluid dynamics, micro\\-rheology, and magnetic actuation \\[Highlight end\\] .\n\nRead more on fundamental principles via the [Wikipedia Marangoni Effect Overview](https://en.wikipedia.org/wiki/Marangoni_effect). [0]\n\n### Key Physical Mechanisms\n\n- Marangoni Stress at the Interface:\nDriven by gradients in surface tension \\(γ\\) arising from temperature \\(Δ T\\) or surfactant/nanoparticle concentration \\(Δ C\\), the tangential stress $\\tau\\_m = \\frac{\\partial \\gamma}{\\partial x}$ pulls the liquid toward regions of higher surface tension. In thin liquid films, this can trigger rapid spreading, inward/outward drainage competition, or instability dryout. [1] [2]\n- Magnetic Nanoparticle \\(MNP\\) Modulation:\nWhen magnetic nanoparticles populate or cross the interface, they alter local surface elasticity, local viscosity \\(μ\\), and interfacial tension. An external magnetic field or magnetic motor configuration can exert body or stress forces on the MNP assembly, coupling magnetic torque/force directly to local hydrodynamic boundary layers.\n- Interface Crossing and Viscous Drag:\nAs a particle, droplet, or magnetic domain \"crosses\" a liquid\\-air or liquid\\-liquid interface, it encounters an abrupt jump in viscosity and capillary resistance. The scaling of the crossing velocity \\(u\\) is heavily governed by the balance between Marangoni/capillary driving forces and the bulk/local viscosity \\(μ\\):\n$u\\sim \\frac{\\Delta \\gamma }{\\mu }$\n- Viscosity\\-Mediated Damping:\nHigher dynamic or kinematic viscosity \\(ν = μ / ρ\\) dampens Marangoni\\-driven vortex rolls and diffuses momentum deeper into the film, slowing down interface piercing or particle translocation across the film boundary.\n\n### Core Regime Interactions\n\n- Inward/Outward Film Drainage:\nIn thin films bounded by mobile interfaces, solute or MNP concentration gradients induce a Marangoni flow that competes with capillary suction and viscous drainage. High electrolyte or nanoparticle loadings can jam or alter local mobility near the rim.\n- Magnetic Motor\\-Driven Interfacial Pumping:\nIf a magnetic motor or rotating magnetic field drives MNPs at the interface, local shear stresses generate micro\\-vortices. If the local viscosity spikes \\(e.g., due to nanoparticle concentration polarization at the interface\\), the Marangoni and magnetic torques must overcome higher viscous dissipation to sustain interface crossing or continuous pumping.\n- Instability vs. Stabilization:\nWhile thermal or compositional Marangoni stresses often lead to ruptures or dryout in thin films, the presence of structured magnetic nanoparticles can act as a stabilizing or responsive Pickering\\-like layer, altering how the film thins and breaks during crossing events.\n\nAre you looking at a specific experimental setup \\(like a magnetic micro\\-swimmer crossing a droplet interface\\) or trying to model the governing equations for viscosity and Marangoni stress? Tell me more so I can narrow down the exact scaling laws or hydrodynamic model you need.\n\n\n### References\n\n[0] [Marangoni effect \\- Wikipedia](https://en.wikipedia.org/wiki/Marangoni_effect) — The Marangoni number, a dimensionless value, can be used to characterize the relative effects of surface tension and viscous forces.\n\n[1] [Inward Flow of Intervening Liquid Films Driven by the Marangoni ...](https://pubmed.ncbi.nlm.nih.gov/33797931/) — The phenomenon of the increasing thickness at the center of the film was attributed to the net inward flow in the film, resulting from competition between the inwa...\n\n[2] [Thwarting Marangoni instability in a viscoelastic liquid film via ...](https://par.nsf.gov/servlets/purl/10608534) — These deformations are more significant in thin films, eventually causing dryout due to a long\\-wavelength surface\\-tension\\-driven or Marangoni instability \\[1\\].\n",
+      "title": "Google AI Mode synthesis: \"liquid film\" \"Marangoni\" \"magnetic motor\" OR \"magnetic nanoparticle\" interface crossing viscosity (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"liquid film\" \"Marangoni\" \"magnetic motor\" OR \"magnetic nanoparticle\" interface crossing viscosity",
+      "answer_group": "e0a4c697b982d56c",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16bf7791b263e3198ca0e0",
+      "references": [
+        {
+          "index": 0,
+          "title": "Marangoni effect - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marangoni_effect"
+        },
+        {
+          "index": 1,
+          "title": "Inward Flow of Intervening Liquid Films Driven by the Marangoni ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33797931/"
+        },
+        {
+          "index": 2,
+          "title": "Thwarting Marangoni instability in a viscoelastic liquid film via ...",
+          "url": "https://par.nsf.gov/servlets/purl/10608534"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4_按需AI_Mode补查与离子实测_20261207\\run_v4_oil\\04_supplement\\oil_type\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-421f485426b552f4e779b444\\471341286c4544df\\response-1.json"
+    },
+    "S8c0d72b299bd158fa7": {
+      "id": "S8c0d72b299bd158fa7",
+      "text": "The intersection of magnetic motors, Marangoni flow, and liquid films/interfaces \\[Highlight start\\] represents an active area of research in microfluidics, chemical engineering, and targeted drug delivery \\[Highlight end\\] . [0]\n\n### Key Dynamics & Mechanisms\n\n- Interface Crossing and Capillary Forces:\nWhen a magnetic motor \\(such as an assembly or aggregate of Fe₃O₄ magnetic nanoparticles\\) attempts to move across a liquid–liquid interface \\(e.g., water\\-tridecane\\) under a nonuniform magnetic field, it must overcome capillary forces. [0]\n- Role of Marangoni Flow:\nAs the interface deforms around the magnetic motor or nanoparticles, surface tension gradients—induced by temperature or surfactant concentration differences—generate Marangoni flows. The intensity and pattern of this Marangoni convection dictate whether and how the motor can breach or cross the liquid–liquid boundary. [0] [1]\n- Size Thresholds:\nResearch indicates that if the linear size of a magnetic motor falls below a specific critical threshold, capillary pinning or interfacial energy barriers can trap it, preventing direct phase\\-to\\-phase transfer unless assisted by specific surfactant types and concentrations. [0]\n- Thin\\-Film and Droplet Control:\nIn thin liquid layers or emulsion systems, magnetic nanoparticles and Marangoni\\-driven rotors can alter local surface tensions, manipulate droplet velocity, and govern phase transport. For instance, studies on Marangoni\\-driven micromotors in thin liquid films show how thermal or chemical gradients exert torque and direct motion on micro\\-rotors, while magnetic gradients control particle\\-laden interfaces. [0] [1]\n\nExplore the foundational study on this topic via ScienceDirect's paper on the Motion of magnetic motors across liquid–liquid interfaces or related thermal\\-Marangoni systems indexed on [NASA ADS](https://ui.adsabs.harvard.edu/abs/2011trnd.conf...67H/abstract). [0] [1]\n\nWould you like to focus on [nanoparticle\\-based interfacial crossing](https://www.google.com/search?q=nanoparticle-based%20interfacial%20crossing&udm=50) \\(e.g., drug delivery across oil\\-water boundaries\\), or are you looking for details on [thermocapillary/Marangoni\\-driven micro\\-rotors](https://www.google.com/search?q=thermocapillary/Marangoni-driven%20micro-rotors&udm=50) in thin liquid films?\n\n\n### References\n\n[0] [Motion of magnetic motors across liquid–liquid interface](https://www.sciencedirect.com/science/article/abs/pii/S0021979723016260) — In a number of applications related to chemical engineering and drug delivery, magnetic nanoparticles should move through a liquid–liquid interface in the presence...\n\n[1] [Marangoni\\-driven micromotor in liquid medium \\- ADS](https://ui.adsabs.harvard.edu/abs/2011trnd.conf...67H/abstract) — In this paper, we describe the rotary motion, by Marangoni flow, of a micromotor made of stainless steel immersed in a thin layer of liquid. A 128\\-pixel heater arr...\n",
+      "title": "Google AI Mode synthesis: \"magnetic motor\" \"Marangoni flow\" \"liquid film\" (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"magnetic motor\" \"Marangoni flow\" \"liquid film\"",
+      "answer_group": "6cb7e294532289b5",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16bfb335db2b7c35de340a",
+      "references": [
+        {
+          "index": 0,
+          "title": "Motion of magnetic motors across liquid–liquid interface",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021979723016260"
+        },
+        {
+          "index": 1,
+          "title": "Marangoni-driven micromotor in liquid medium - ADS",
+          "url": "https://ui.adsabs.harvard.edu/abs/2011trnd.conf...67H/abstract"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4_按需AI_Mode补查与离子实测_20261207\\run_v4_oil\\04_supplement\\oil_type\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-5b6d3eaade4e46a493faddfb\\635bf7c87e124766\\response-1.json"
+    },
+    "Wbb1bfc38bd7f17ba17": {
+      "id": "Wbb1bfc38bd7f17ba17",
+      "text": "The drainage dynamics of confined thin liquid films between an air bubble and a freshly cleaved mica surface were investigated in ethyl alcohol aqueous solutions. Focus was given to the holding stage, in which an unexpected increase in the thickness of a few hundred nanometers at the center of the film was captured by interferometry in ethyl alcohol-500 mM NaCl aqueous solutions. Such an increase in film thickness occurred when the ethyl alcohol concentration exceeded the critical value at a bubble approach velocity of 100 μm/s. For a given ethyl alcohol concentration, the increase in thickness at the center of the film did not happen when the bubble approach velocity was decreased to 10 μm/s. Compared to the cases in ethyl alcohol-500 mM NaCl solutions, no increase in thickness at the center of the film was observed in ethyl alcohol-water solutions under the same ethyl alcohol concentration and bubble approach velocity. The phenomenon of the increasing thickness at the center of the film was attributed to the net inward flow in the film, resulting from competition between the inward Marangoni flow and the outward drainage flow that was hindered by the narrow channel at the barrier rim of the film under a high electrolyte concentration. The inward Marangoni flow was achieved by a concentration gradient of ethyl alcohol between the film and the bulk solution resulting from the mobile air-liquid interface in the initial approaching period.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A33797931+AND+SRC%3AMED&format=json&resultType=core&pageSize=2",
+      "title": "Inward Flow of Intervening Liquid Films Driven by the Marangoni Effect during Bubble-Solid Collisions in Ethyl Alcohol-NaCl Aqueous Solutions.",
+      "scope": "Europe_PMC_abstract_only_not_fulltext",
+      "offset": 0,
+      "truncated": false
+    },
+    "S1a268a863aabde8aad": {
+      "id": "S1a268a863aabde8aad",
+      "text": "Hydrofluoroether 7500 \\(HFE\\-7500\\) and perfluorotributylamine \\(FC\\-40\\) are \\[Highlight start\\] benchmark perfluorinated/fluorinated oils widely used as continuous phases in droplet microfluidics, cell encapsulation, and multiphase emulsions \\[Highlight end\\] . [0] [1]\n\n### Baseline Interfacial and Surface Tension Properties\n\n- FC\\-40 / Water Interfacial Tension: ≈ 52.06 mN/m \\(pure water against neat FC\\-40\\).\n- HFE\\-7500 Surface Tension \\(against air\\): ≈ 16.2 mN/m at room temperature.\n- HFE\\-7500 / Water Interfacial Tension: Naturally high and immiscible with water, similar to FC\\-40, requiring specialized fluorosurfactants to lower the interfacial energy and stabilize water\\-in\\-oil \\(W/O\\) droplets. [2] [3]\n\n### Role of Surfactants in Fluorinated Oils\n\nIn microfluidic and biological applications, pure fluorinated oils do not spontaneously stabilize aqueous droplets against coalescence. Specialized fluorosurfactants—typically consisting of a perfluoropolyether \\(PFPE\\) tail coupled with a hydrophilic headgroup \\(such as PEG, morpholine, or carboxylic acid derivatives like the commonly used 008\\-FluoroSurfactant or RAN Biotechnologies / RainDance style block copolymers\\)—are dissolved in HFE\\-7500 or FC\\-40. [4]\n\n- Mechanism: The fluorophilic tail anchors tightly into the HFE\\-7500 or FC\\-40 bulk oil phase, while the polar/hydrophilic head projects toward the water droplet interface.\n- Interfacial Tension Reduction: This self\\-assembly drastically lowers the oil\\-water interfacial tension \\(often dropping from raw interfacial values \\> 50 mN/m down to a few mN/m or sub\\-mN/m levels\\), preventing droplet coalescence during thermal cycling \\(e.g., droplet PCR\\) or high\\-shear manipulation. [1]\n- Biocompatibility: Fluorinated oils combined with non\\-ionic fluorosurfactants exhibit high gas\\-dissolving capacity \\(O₂, CO₂\\) and low cytotoxicity, making HFE\\-7500 and FC\\-40 preferred choices for single\\-cell assays and protein/DNA containment. [1]\n\nAre you looking for specific interfacial tension values at a particular surfactant concentration, or trying to formulate or troubleshoot a droplet microfluidic emulsion using HFE\\-7500 or FC\\-40?\n\n\n### References\n\n[0] [Biocompatibility of fluids for multiphase drops\\-in](https://pmc.ncbi.nlm.nih.gov/articles/PMC5138278/) — HFE\\-7500 stably maintains the desired architecture of drops\\-in\\-drops better than FC\\-40. The third fluid has to be immiscible with fluorocarbon and water\n\n[1] [Fluorosurfactant Dissolved in Fluorinated Oils \\(HFE7500 or FC40\\) 5 ...](https://www.auroraprosci.com/fluorosurfactant-dissolved-in-fluorinated-oils-5percent-weight-200g) — Pure Fluorosurfactants can be mixed with fluorinated oil to stabilize water\\-in\\-oil microdroplets generated by droplet microfluidics.\n\n[2] [What contact angle and interfacial tension formed for FC\\-40 \\+ surfactant and water?](https://www.researchgate.net/post/What-contact-angle-and-interfacial-tension-formed-for-FC-40-surfactant-and-water) — The interfacial tension value for FC\\-40 with water is 52.06 mN/m. Contact angle is measured in a sessile drop configuration, a pendant drop configuration. You can ...\n\n[3] [HFE\\-7500 \\- Puretecs](https://www.google.com/goto?url=CAESiwEBxCJF11vZAsnqsk9diqfXgc8kJwUDwZgrLBuIn-ZUVyxeaRWVXZkKhu0KH_ORgL3tHhab2GXTjI5RWG1DLsZC3KO4Dl0G6oYAEhaj-JgXqYFBp6chv-gsSpHi1ZTH9Ng4lymGBvbn4lfQ74PL3WMgUwcz1KQcfe0wrXq-yxVygC6Y5ht1PPTW7Ce0) — HFE\\-7500. Surface Tension. 16.2 mN/m. Specific Heat Capacity ... n\\-octanol\\-water partition coefficient. Log Pow: 5.75.\n\n[4] [](https://www.google.com/goto?url=CAES3QEBxCJF194Ol8z5rxDcBylRqpCDmD28VDLkEABhDSxZXLl0JqAgJ-D0zEksmhBuHao_429-lSTLQO_xPE3cQ_zBvbyhScZC1Izl4c_p-ezQhkMNmGL1XiCJPiO6-Y0FKpU18BXyFr05XZJmC9jQ_UdkTY-UsmuIGhdKo7swDNaVuMddmPRYeLaBGYk5_cTHcEaVDN1nPYvNuRj1lt3lZTEYuFzI-kMjRpWaQUiEyjX4RkFmmDaK3i78Coyva8RyANPvhS9DlkVlVJj3dBPKEi9IjTQLTSAzpUjeMaYGXQ)\n",
+      "title": "Google AI Mode synthesis: \"hydrofluoroether\" OR \"7500\" OR \"FC-40\" \"interfacial tension\" water surfactant (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"hydrofluoroether\" OR \"7500\" OR \"FC-40\" \"interfacial tension\" water surfactant",
+      "answer_group": "c078032bcc0efbf2",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16c1f1708a3762e62d493c",
+      "references": [
+        {
+          "index": 0,
+          "title": "Biocompatibility of fluids for multiphase drops-in",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5138278/"
+        },
+        {
+          "index": 1,
+          "title": "Fluorosurfactant Dissolved in Fluorinated Oils (HFE7500 or FC40) 5 ...",
+          "url": "https://www.auroraprosci.com/fluorosurfactant-dissolved-in-fluorinated-oils-5percent-weight-200g"
+        },
+        {
+          "index": 2,
+          "title": "What contact angle and interfacial tension formed for FC-40 + surfactant and water?",
+          "url": "https://www.researchgate.net/post/What-contact-angle-and-interfacial-tension-formed-for-FC-40-surfactant-and-water"
+        },
+        {
+          "index": 3,
+          "title": "HFE-7500 - Puretecs",
+          "url": "https://www.google.com/goto?url=CAESiwEBxCJF11vZAsnqsk9diqfXgc8kJwUDwZgrLBuIn-ZUVyxeaRWVXZkKhu0KH_ORgL3tHhab2GXTjI5RWG1DLsZC3KO4Dl0G6oYAEhaj-JgXqYFBp6chv-gsSpHi1ZTH9Ng4lymGBvbn4lfQ74PL3WMgUwcz1KQcfe0wrXq-yxVygC6Y5ht1PPTW7Ce0"
+        },
+        {
+          "index": 4,
+          "title": "",
+          "url": "https://www.google.com/goto?url=CAES3QEBxCJF194Ol8z5rxDcBylRqpCDmD28VDLkEABhDSxZXLl0JqAgJ-D0zEksmhBuHao_429-lSTLQO_xPE3cQ_zBvbyhScZC1Izl4c_p-ezQhkMNmGL1XiCJPiO6-Y0FKpU18BXyFr05XZJmC9jQ_UdkTY-UsmuIGhdKo7swDNaVuMddmPRYeLaBGYk5_cTHcEaVDN1nPYvNuRj1lt3lZTEYuFzI-kMjRpWaQUiEyjX4RkFmmDaK3i78Coyva8RyANPvhS9DlkVlVJj3dBPKEi9IjTQLTSAzpUjeMaYGXQ"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4_按需AI_Mode补查与离子实测_20261207\\run_v4_oil_gapcheck\\04_supplement\\oil_type\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-c0f17aa373a61473f4b9380a\\71d31ae9c7b44ab9\\response-1.json"
+    },
+    "S40b93831c2d2cdb60c": {
+      "id": "S40b93831c2d2cdb60c",
+      "text": "When magnetic microparticles, nanomotors, or active droplet swimmers move across or along a liquid\\-liquid interface \\(such as an oil\\-water boundary\\), \\[Highlight start\\] their locomotion and trapping behavior are governed by a delicate balance between magnetic forces, viscous drag, and interfacial tension \\[Highlight end\\] . [0]\n\nInsights and physical principles regarding how oil viscosity and interfacial tension shape this motion can be broken down as follows:\n\n### 1. Key Governing Parameters\n\n- $\\gamma $ Determines the energetic cost of deforming the liquid\\-liquid interface. It enters the system via the capillary number \\(or inverse capillary number $\\Gamma = \\frac{\\gamma}{\\mu\\_2 u\\_0}$\\). High interfacial tension acts like a tight elastic skin, trapping particles at the interface and resisting particle crossing unless the magnetic driving force overcomes the capillary energy barrier. [0]\n- $\\alpha\\_i = \\frac{\\mu\\_1}{\\mu\\_2}$ The ratio of the viscosities of the two adjacent phases \\(e.g., oil vs. water/aqueous solution\\). As a motor transitions from one phase to the other, it experiences an abrupt change in local viscous drag. [0]\n- $\\mu \\_{oil}$ High\\-viscosity oils dramatically increase the local viscous resistance, slowing down rotational and translational velocities, suppressing high\\-mode interfacial instabilities, and changing whether the particle remains pinned at the interface or sinks/floats. [1]\n- $Pe$ In active or droplet\\-based systems, $Pe$ scales with viscosity and controls advection\\-diffusion balances \\(such as surfactant distribution around a droplet\\). Surfactant gradients can induce Marangoni stresses that either assist or retard motion along the interface. [1]\n\n### 2. Dynamics at the Interface\n\n- Trapping vs. Crossing:\n  - When a magnetic particle or motor is pulled toward an oil\\-liquid boundary by an external magnetic field gradient, it experiences a capillary trapping force.\n  - If the magnetic pulling force exceeds the maximum capillary pinning force dictated by $\\gamma $, the particle crosses the interface. If not, it becomes dynamically trapped, sliding along the interface.\n- Viscous Asymmetry: [0]\n  - Because the motor straddles two different fluid environments \\(or moves strictly within a thin oil film vs. bulk water\\), the hydrodynamic drag is asymmetric.\n  - Researchers model these fields using frameworks like finite\\-element analysis \\(Physics of Fluids\\) to track how stress tensors match continuously across the curved interface. [0]\n- Active Swimmers & Magnetotaxis: [1]\n  - In droplet\\-based microswimmers \\(such as oil droplets in surfactant solutions\\), self\\-propulsion can emerge from spontaneous symmetry\\-breaking in interfacial tension \\(e.g., via micellization or solutocapillary flows\\).\n  - Applying an external magnetic field provides directional control \\(magnetotaxis\\), competing directly against viscous damping and local oil\\-phase resistance. [1]\n\nAre you looking at a specific experimental setup \\(like microfluidic oil\\-water channels, magnetic microparticles crossing a meniscus, or active oil droplets\\), or do you need help with scaling dimensionless numbers like the capillary or Mason number?\n\n\n### References\n\n[0] [Migration of magnetic microparticles through a liquid–liquid interface ...](https://pubs.aip.org/aip/pof/article/37/2/022010/3333917/Migration-of-magnetic-microparticles-through-a) — Liquid flow and interfacial profile. At the liquid–liquid interface, the velocity field and the stresses are continuous, We use a finite element method \\(FEM\\) due t...\n\n[1] [Magnetotaxis in droplet microswimmers \\- arXiv](https://arxiv.org/html/2409.14558v1) — a process that locally increases the interfacial tension between oil and aqueous phases. Pe increases with viscosity \\[31\\]\n",
+      "title": "Google AI Mode synthesis: \"Motion of magnetic motors across liquid-liquid interface\" oil viscosity interfacial tension (part 1/1)",
+      "scope": "ai_mode_generated_synthesis_not_verified_original_source",
+      "source_type": "generated_search_synthesis",
+      "query": "\"Motion of magnetic motors across liquid-liquid interface\" oil viscosity interfacial tension",
+      "answer_group": "8d4307b4d23da5bd",
+      "part": 1,
+      "parts": 1,
+      "search_id": "6b16c2239d99f47b21e3c3d8",
+      "references": [
+        {
+          "index": 0,
+          "title": "Migration of magnetic microparticles through a liquid–liquid interface ...",
+          "url": "https://pubs.aip.org/aip/pof/article/37/2/022010/3333917/Migration-of-magnetic-microparticles-through-a"
+        },
+        {
+          "index": 1,
+          "title": "Magnetotaxis in droplet microswimmers - arXiv",
+          "url": "https://arxiv.org/html/2409.14558v1"
+        }
+      ],
+      "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
+      "raw_response": "D:\\final-修订稿\\多智能体端到端重构_20261203\\V4_按需AI_Mode补查与离子实测_20261207\\run_v4_oil_gapcheck\\04_supplement\\oil_type\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-1c9b1833c2b7eec182eac9f2\\873914cd0e4e43df\\response-1.json"
+    },
+    "OBS": {
+      "id": "OBS",
+      "text": "{\"background\": \"This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.\", \"details\": {\"association_method\": null, \"ion_species_and_units\": null, \"materials\": {}, \"provided_material_identities\": [{\"full_name\": \"Lauric acid diethanolamide\", \"label\": \"LDEA\", \"surfactant_class\": \"Nonionic surfactant\"}, {\"full_name\": \"Coconut oil diethanolamide\", \"label\": \"CDEA\", \"surfactant_class\": \"Nonionic surfactant\"}, {\"full_name\": \"Oleic acid diethanolamide\", \"label\": \"ODEA\", \"surfactant_class\": \"Nonionic surfactant\"}], \"ratio_definition\": null, \"reward_definition\": null}, \"id\": \"oil_type\", \"observation\": \"- oil_type (categorical)\\n  - Pattern: A single oil identity (7500) is associated with markedly improved performance, while PFPE, mineral oil, and the silicone oils (PMX series) are associated with poorer outcomes; FC-40 is slightly unfavorable. Interpreting identities via descriptors, this association is consistent with low-viscosity, low oil–air surface tension oils favoring crossing (e.g., 7500: 0.77 cSt, 16.2 mN/m), and with performance decreasing as viscosity rises (descriptor-level monotonic decrease, with notable exceptions). However, chemistry/class confounding is evident: FC-40 (2.2 cSt) is not favorable, and PMX-10 (10 cSt) shows very poor outcomes, indicating that viscosity alone cannot explain the trend and that oil class likely modulates the effect.\"}",
+      "scope": "researcher_observation",
+      "title": "Original experimental observation"
+    },
+    "Kb0e0e595f5ef6bf7": {
+      "id": "Kb0e0e595f5ef6bf7",
+      "text": "{\"full_name\": \"Lauric acid diethanolamide\", \"label\": \"LDEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K0bd72e0fdc5667fc": {
+      "id": "K0bd72e0fdc5667fc",
+      "text": "{\"full_name\": \"Coconut oil diethanolamide\", \"label\": \"CDEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "Kb54d403046de50f4": {
+      "id": "Kb54d403046de50f4",
+      "text": "{\"full_name\": \"Oleic acid diethanolamide\", \"label\": \"ODEA\", \"surfactant_class\": \"Nonionic surfactant\"}",
+      "title": "Researcher knowledge card: materials",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "Kcbf1f1da49aa33dc": {
+      "id": "Kcbf1f1da49aa33dc",
+      "text": "{\"oil_phase_families\": [\"Fluorinated oils\", \"Silicone oils\", \"Mineral oils\"]}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K90267c5447d67307": {
+      "id": "K90267c5447d67307",
+      "text": "{\"oil_properties\": {\"measurement_conditions\": \"Temperature and measurement conditions were not specified.\", \"provenance\": \"Values supplied by the researcher; not independently verified against the linked websites.\", \"records\": [{\"oil_air_surface_tension_mN_m\": 18, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"Perfluoropolyether\", \"oil_type\": \"PFPE\", \"relative_permittivity\": 2, \"viscosity_cSt\": 20}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-1000\", \"relative_permittivity\": 2.74, \"viscosity_cSt\": 1000}, {\"oil_air_surface_tension_mN_m\": 16.2, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"7500 hydrofluoroether electronic fluid\", \"oil_type\": \"7500\", \"relative_permittivity\": 5.8, \"viscosity_cSt\": 0.77}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-60000\", \"relative_permittivity\": 2.76, \"viscosity_cSt\": 60000}, {\"oil_air_surface_tension_mN_m\": 32, \"oil_family\": \"Mineral oil\", \"oil_name\": \"Mineral oil\", \"oil_type\": \"mineral\", \"relative_permittivity\": 2.1, \"viscosity_cSt\": 500}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-200\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 200}, {\"oil_air_surface_tension_mN_m\": 16, \"oil_family\": \"Fluorinated oil\", \"oil_name\": \"3M Fluorinert FC-40 electronic fluid\", \"oil_type\": \"FC-40\", \"relative_permittivity\": 1.9, \"viscosity_cSt\": 2.2}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-20\", \"relative_permittivity\": 2.68, \"viscosity_cSt\": 20}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-350\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 350}, {\"oil_air_surface_tension_mN_m\": 20.1, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-10\", \"relative_permittivity\": 2.63, \"viscosity_cSt\": 10}, {\"oil_air_surface_tension_mN_m\": 20.9, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-100\", \"relative_permittivity\": 2.73, \"viscosity_cSt\": 100}, {\"oil_air_surface_tension_mN_m\": 21.5, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-30000\", \"relative_permittivity\": 2.76, \"viscosity_cSt\": 30000}, {\"oil_air_surface_tension_mN_m\": 20.8, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-50\", \"relative_permittivity\": 2.71, \"viscosity_cSt\": 50}, {\"oil_air_surface_tension_mN_m\": 21.2, \"oil_family\": \"Silicone oil\", \"oil_name\": \"Silicone oil\", \"oil_type\": \"PMX-500\", \"relative_permittivity\": 2.74, \"viscosity_cSt\": 500}], \"relative_permittivity_quantity\": \"Dimensionless relative permittivity\", \"surface_tension_quantity\": \"Oil-air surface tension in mN/m, not water-oil interfacial tension\", \"viscosity_quantity\": \"Kinematic viscosity in centistokes (cSt)\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K6b4fb4e23eaa129b": {
+      "id": "K6b4fb4e23eaa129b",
+      "text": "{\"oil_phase_surfactants\": [{\"description\": \"Biocompatible fluorinated surfactant for microfluidic applications\", \"label\": \"Pico-Surf\", \"product_name\": \"Pico-Surf®\", \"researcher_supplied_reference_domain\": \"spherebio.com\"}, {\"description\": \"Fatty alcohol polyoxyethylene ether-5\", \"label\": \"AEO-5\", \"researcher_supplied_reference_domain\": \"sigmaaldrich.com\"}, {\"description\": \"Polyether-siloxane copolymer leveling agent\", \"label\": \"TEGO-410\", \"product_name\": \"TEGO® Glide 410\", \"researcher_supplied_reference_domain\": \"coatino.com\"}, {\"description\": \"Perfluorinated surfactant class\", \"exact_product_identity\": \"Not specified\", \"label\": \"Perfluoro\", \"researcher_supplied_reference_domain\": \"nih.gov\"}]}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K04fa9fda6c2a5a27": {
+      "id": "K04fa9fda6c2a5a27",
+      "text": "{\"aqueous_phase_surfactant_loading\": {\"mass_fraction_values\": [0, 0.0002, 0.001, 0.005], \"mass_percent_values\": [0, 0.02, 0.1, 0.5], \"quantity\": \"Mass fraction\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K72facdb7df4632ff": {
+      "id": "K72facdb7df4632ff",
+      "text": "{\"oil_phase_surfactant_loading\": {\"mass_fraction_values\": [0, 0.0002, 0.001, 0.005], \"mass_percent_values\": [0, 0.02, 0.1, 0.5], \"quantity\": \"Mass fraction\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    },
+    "K2c54b8bbb4ef471b": {
+      "id": "K2c54b8bbb4ef471b",
+      "text": "{\"aqueous_phase_salt_concentration\": {\"added_salt\": \"Sodium chloride (NaCl)\", \"concentration_percent_values\": [0, 0.5, 1, 1.5, 2, 2.5, 3], \"mass_fraction_values\": [0, 0.005, 0.01, 0.015, 0.02, 0.025, 0.03], \"mass_percent_values\": [0, 0.5, 1, 1.5, 2, 2.5, 3], \"percentage_basis\": \"Mass percent (w/w)\", \"quantity\": \"Mass fraction of sodium chloride (NaCl) in the aqueous phase\", \"quantity_note\": \"NaCl mass-fraction levels, not measured molar ionic strengths.\"}}",
+      "title": "Researcher knowledge card: study",
+      "scope": "researcher_card_not_independent_measurement"
+    }
+  }
+}

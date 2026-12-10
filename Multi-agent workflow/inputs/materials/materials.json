@@ -1,0 +1,235 @@
+{
+  "materials": [
+    {
+      "label": "LDEA",
+      "full_name": "Lauric acid diethanolamide",
+      "surfactant_class": "Nonionic surfactant"
+    },
+    {
+      "label": "CDEA",
+      "full_name": "Coconut oil diethanolamide",
+      "surfactant_class": "Nonionic surfactant"
+    },
+    {
+      "label": "ODEA",
+      "full_name": "Oleic acid diethanolamide",
+      "surfactant_class": "Nonionic surfactant"
+    }
+  ],
+  "study": {
+    "oil_phase_families": [
+      "Fluorinated oils",
+      "Silicone oils",
+      "Mineral oils"
+    ],
+    "oil_properties": {
+      "provenance": "Values supplied by the researcher; not independently verified against the linked websites.",
+      "measurement_conditions": "Temperature and measurement conditions were not specified.",
+      "viscosity_quantity": "Kinematic viscosity in centistokes (cSt)",
+      "relative_permittivity_quantity": "Dimensionless relative permittivity",
+      "surface_tension_quantity": "Oil-air surface tension in mN/m, not water-oil interfacial tension",
+      "records": [
+        {
+          "oil_type": "PFPE",
+          "viscosity_cSt": 20,
+          "relative_permittivity": 2,
+          "oil_air_surface_tension_mN_m": 18,
+          "oil_name": "Perfluoropolyether",
+          "oil_family": "Fluorinated oil"
+        },
+        {
+          "oil_type": "PMX-1000",
+          "viscosity_cSt": 1000,
+          "relative_permittivity": 2.74,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "7500",
+          "viscosity_cSt": 0.77,
+          "relative_permittivity": 5.8,
+          "oil_air_surface_tension_mN_m": 16.2,
+          "oil_name": "7500 hydrofluoroether electronic fluid",
+          "oil_family": "Fluorinated oil"
+        },
+        {
+          "oil_type": "PMX-60000",
+          "viscosity_cSt": 60000,
+          "relative_permittivity": 2.76,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "mineral",
+          "viscosity_cSt": 500,
+          "relative_permittivity": 2.1,
+          "oil_air_surface_tension_mN_m": 32,
+          "oil_name": "Mineral oil",
+          "oil_family": "Mineral oil"
+        },
+        {
+          "oil_type": "PMX-200",
+          "viscosity_cSt": 200,
+          "relative_permittivity": 2.73,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "FC-40",
+          "viscosity_cSt": 2.2,
+          "relative_permittivity": 1.9,
+          "oil_air_surface_tension_mN_m": 16,
+          "oil_name": "3M Fluorinert FC-40 electronic fluid",
+          "oil_family": "Fluorinated oil"
+        },
+        {
+          "oil_type": "PMX-20",
+          "viscosity_cSt": 20,
+          "relative_permittivity": 2.68,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-350",
+          "viscosity_cSt": 350,
+          "relative_permittivity": 2.73,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-10",
+          "viscosity_cSt": 10,
+          "relative_permittivity": 2.63,
+          "oil_air_surface_tension_mN_m": 20.1,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-100",
+          "viscosity_cSt": 100,
+          "relative_permittivity": 2.73,
+          "oil_air_surface_tension_mN_m": 20.9,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-30000",
+          "viscosity_cSt": 30000,
+          "relative_permittivity": 2.76,
+          "oil_air_surface_tension_mN_m": 21.5,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-50",
+          "viscosity_cSt": 50,
+          "relative_permittivity": 2.71,
+          "oil_air_surface_tension_mN_m": 20.8,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        },
+        {
+          "oil_type": "PMX-500",
+          "viscosity_cSt": 500,
+          "relative_permittivity": 2.74,
+          "oil_air_surface_tension_mN_m": 21.2,
+          "oil_name": "Silicone oil",
+          "oil_family": "Silicone oil"
+        }
+      ]
+    },
+    "oil_phase_surfactants": [
+      {
+        "label": "Pico-Surf",
+        "product_name": "Pico-Surf®",
+        "description": "Biocompatible fluorinated surfactant for microfluidic applications",
+        "researcher_supplied_reference_domain": "spherebio.com"
+      },
+      {
+        "label": "AEO-5",
+        "description": "Fatty alcohol polyoxyethylene ether-5",
+        "researcher_supplied_reference_domain": "sigmaaldrich.com"
+      },
+      {
+        "label": "TEGO-410",
+        "product_name": "TEGO® Glide 410",
+        "description": "Polyether-siloxane copolymer leveling agent",
+        "researcher_supplied_reference_domain": "coatino.com"
+      },
+      {
+        "label": "Perfluoro",
+        "description": "Perfluorinated surfactant class",
+        "exact_product_identity": "Not specified",
+        "researcher_supplied_reference_domain": "nih.gov"
+      }
+    ],
+    "aqueous_phase_surfactant_loading": {
+      "quantity": "Mass fraction",
+      "mass_fraction_values": [
+        0,
+        0.0002,
+        0.001,
+        0.005
+      ],
+      "mass_percent_values": [
+        0,
+        0.02,
+        0.1,
+        0.5
+      ]
+    },
+    "oil_phase_surfactant_loading": {
+      "quantity": "Mass fraction",
+      "mass_fraction_values": [
+        0,
+        0.0002,
+        0.001,
+        0.005
+      ],
+      "mass_percent_values": [
+        0,
+        0.02,
+        0.1,
+        0.5
+      ]
+    },
+    "aqueous_phase_salt_concentration": {
+      "added_salt": "Sodium chloride (NaCl)",
+      "concentration_percent_values": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "percentage_basis": "Mass percent (w/w)",
+      "quantity_note": "NaCl mass-fraction levels, not measured molar ionic strengths.",
+      "quantity": "Mass fraction of sodium chloride (NaCl) in the aqueous phase",
+      "mass_fraction_values": [
+        0,
+        0.005,
+        0.01,
+        0.015,
+        0.02,
+        0.025,
+        0.03
+      ],
+      "mass_percent_values": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ]
+    }
+  }
+}

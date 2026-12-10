@@ -1,0 +1,57 @@
+{
+  "source_inputs": {
+    "data": "6c6bafc356f10fae8bb9f87dbfaeef724ee121aba1e21e4fa889c4cc74ef03ed",
+    "oil": "1d6cd360f4ac6cc5322b841ff5ee164d9e0689a098ba924d338df4a9b40e9b7c",
+    "card": "59fcb7c653aefc4adeb84a8be8cf150571c7ec22818f0f70a38606d37bbdd674",
+    "study": "945e28235241d9d0a0cbcd621f2a4fd11e7c0211bc0e1f1a469236283aa3d912",
+    "corpus": "0949c70c9ed2f978f107036395efb4f4e6c866d7b4fccd82ad21ecaed914840b",
+    "refit_settings": "7ecd679129be10426f09a9df6db6fcf512113534f3dfde6c4367ebdc8cc7d44c",
+    "analysis_settings": "de2291ceba7bd00039ab034fccf8a1450e002d4535e75a5cf93e7419e2d0890d"
+  },
+  "variables": [
+    {
+      "id": "surfactant_in_water",
+      "observation": "- surfactant_in_water (categorical)\n  - Pattern: The effect is highly category-specific. Using LDEA in water improves performance, whereas CEDA, ODEA, or having no water-phase surfactant reduces performance. This indicates a non-uniform response to surfactant identity rather than a generic benefit from any water-phase surfactant.",
+      "evidence_ids": [
+        "STAT_surfactant_in_water"
+      ]
+    },
+    {
+      "id": "oil_type",
+      "observation": "- oil_type (categorical)\n  - Pattern: A single oil identity (7500) is associated with markedly improved performance, while PFPE, mineral oil, and the silicone oils (PMX series) are associated with poorer outcomes; FC-40 is slightly unfavorable. Interpreting identities via descriptors, this association is consistent with low-viscosity, low oil–air surface tension oils favoring crossing (e.g., 7500: 0.77 cSt, 16.2 mN/m), and with performance decreasing as viscosity rises (descriptor-level monotonic decrease, with notable exceptions). However, chemistry/class confounding is evident: FC-40 (2.2 cSt) is not favorable, and PMX-10 (10 cSt) shows very poor outcomes, indicating that viscosity alone cannot explain the trend and that oil class likely modulates the effect.",
+      "evidence_ids": [
+        "STAT_oil_type",
+        "OIL_PROPERTIES"
+      ]
+    },
+    {
+      "id": "surfactant_in_oil",
+      "observation": "- surfactant_in_oil (categorical)\n  - Pattern: The response depends strongly on surfactant identity in the oil. Pico-surf in oil improves performance, whereas Perfluoro, SR, TEGO-410, or no oil-phase surfactant reduce performance. This suggests a specific beneficial compatibility rather than a general benefit from any oil-phase surfactant.",
+      "evidence_ids": [
+        "STAT_surfactant_in_oil"
+      ]
+    },
+    {
+      "id": "ratio_of_surfactant_in_water",
+      "observation": "- ratio_of_surfactant_in_water (numeric)\n  - Pattern: Non-monotonic response with a narrow optimum at low levels. A slight, non-zero amount (just above 0 up to 0.10) improves performance; zero addition reduces performance; higher levels (0.10–0.50) reduce performance. This indicates a low-dose sweet spot.",
+      "evidence_ids": [
+        "STAT_ratio_of_surfactant_in_water"
+      ]
+    },
+    {
+      "id": "ratio_of_surfactant_in_oil",
+      "observation": "- ratio_of_surfactant_in_oil (numeric)\n  - Pattern: Non-monotonic response with a weak low-level optimum. A small, non-zero amount (0–0.10) provides a mild benefit; zero addition reduces performance; higher levels (0.10–0.50) do not help and tend to be unfavorable.",
+      "evidence_ids": [
+        "STAT_ratio_of_surfactant_in_oil"
+      ]
+    },
+    {
+      "id": "ion_concentration_in_water",
+      "observation": "- ion_concentration_in_water (numeric)\n  - Pattern: Inverted-U behavior. Very low ionic strength (0–0.50) reduces performance; moderate levels (0.50–1.50) improve performance; beyond approximately 1.5 the benefit diminishes, and higher concentrations (2.0–3.0) reduce performance substantially.",
+      "evidence_ids": [
+        "STAT_ion_concentration_in_water"
+      ]
+    }
+  ],
+  "origin": "Historical 192-row Extraction response; current demo refits SHAP but reuses these association texts."
+}

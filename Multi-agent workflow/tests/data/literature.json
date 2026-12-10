@@ -1,0 +1,12 @@
+{
+  "assets_root": "../RAG literature and graphs",
+  "doi_list": "Papers_DOI_296.txt",
+  "doi_count": 296,
+  "graph_viewer": "Knowledge_Graph.html",
+  "excluded_inventory_entry": "122_noDOI_631ae036e509.pdf; no DOI recorded in the original inventory and no matching passage/reference found in the current four-variable RAG inputs.",
+  "historical_graph_documents": {
+    "A": 291,
+    "B": 6
+  },
+  "scope": "DOI inventory contains 296 unique recorded identifiers. The self-contained HTML preserves the original 297-document graph and all original node/edge details; it was not relabelled as a graph rebuilt from 296 papers. Quick validation consumes saved RAG passages and does not need the archived PDFs or vector database."
+}

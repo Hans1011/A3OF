@@ -1,0 +1,1808 @@
+{
+  "libraries": {
+    "A": {
+      "papers_dir": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇",
+      "api_url": "http://127.0.0.1:9621",
+      "workspace": "interfacial_mineru",
+      "input_dir": "C:\\Users\\Hans\\LightRAG\\inputs_mineru"
+    },
+    "B": {
+      "papers_dir": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF",
+      "api_url": "http://127.0.0.1:9622",
+      "workspace": "crossing_mechanisms_6",
+      "input_dir": "C:\\Users\\Hans\\LightRAG\\inputs_crossing",
+      "audit_multimodal": true,
+      "provenance_file": "logs/crossing_mechanisms_6/source_provenance.json"
+    }
+  },
+  "indexed_file_count_A": 291,
+  "indexed_file_count_B": 6,
+  "file_count": 297,
+  "unique_file_hashes": 297,
+  "papers": [
+    {
+      "library": "A",
+      "name": "001_10.1016_j.cis.2022.102774.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\001_10.1016_j.cis.2022.102774.pdf",
+      "sha256": "157ed8d12c3d7477030d7ababaf3f4337e11baeed368abc72879769728ee8ca1"
+    },
+    {
+      "library": "A",
+      "name": "002_10.3390_en14196234.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\002_10.3390_en14196234.pdf",
+      "sha256": "63222b0ce80a760a5b812c5b97dc8d1ffd6c5fdf789dc4504723df1576234f46"
+    },
+    {
+      "library": "A",
+      "name": "003_10.1039_d2ra04772a.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\003_10.1039_d2ra04772a.pdf",
+      "sha256": "f91e3048b15642903c8a731019935eb170b52f373ed47b27293a31a5f73fec77"
+    },
+    {
+      "library": "A",
+      "name": "004_10.1016_j.jcis.2012.01.065.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\004_10.1016_j.jcis.2012.01.065.pdf",
+      "sha256": "417aba8565c050856c8de9e49a6533e73806dde5a9152a5b8d9f16d9fd29a9ef"
+    },
+    {
+      "library": "A",
+      "name": "005_10.1021_acsomega.4c11148.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\005_10.1021_acsomega.4c11148.pdf",
+      "sha256": "10cbefc1752c13533fcdfd3f758792a17a2c3c72f27faf9e7446a3443c4040e1"
+    },
+    {
+      "library": "A",
+      "name": "006_10.1002_apj.2070.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\006_10.1002_apj.2070.pdf",
+      "sha256": "4fc0fa7db9dcddd26d95a4c118a04514593d94cef73fbd062bb4533b08a5c19f"
+    },
+    {
+      "library": "A",
+      "name": "007_10.1021_acs.langmuir.2c01413.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\007_10.1021_acs.langmuir.2c01413.pdf",
+      "sha256": "1daaaf1f0ecd70d157978907d07210d746e4cfa1be037eae52416d0e35f726ff"
+    },
+    {
+      "library": "A",
+      "name": "008_10.1021_acs.langmuir.1c00668.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\008_10.1021_acs.langmuir.1c00668.pdf",
+      "sha256": "87dd115247e601dca55284f9225a23bd9e1a958e3fa0bf1ed8c5341252c08d25"
+    },
+    {
+      "library": "A",
+      "name": "009_10.1063_1.5022798.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\009_10.1063_1.5022798.pdf",
+      "sha256": "6a698ba6e76716b86be49b137f607a3c6cca58092ee4a54f6ddfe10d91d30c56"
+    },
+    {
+      "library": "A",
+      "name": "010_10.1039_d1cp03971g.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\010_10.1039_d1cp03971g.pdf",
+      "sha256": "064fc19c9b0ca7e0b2e6968354b70de90f88ff0a533455e8d71f544cfbb12a1b"
+    },
+    {
+      "library": "A",
+      "name": "011_10.1039_c5ra24262b.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\011_10.1039_c5ra24262b.pdf",
+      "sha256": "fd9b12781bc9319d31a59deb2caa60e5806f44c1f23d8ca8df9154be06a3cc5c"
+    },
+    {
+      "library": "A",
+      "name": "013_10.1021_acs.langmuir.4c05031.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\013_10.1021_acs.langmuir.4c05031.pdf",
+      "sha256": "2ef95aae1879f6c93ed3cef9fe6dc6872d284f1ad63705ecf1ccc76de396a678"
+    },
+    {
+      "library": "A",
+      "name": "014_10.1016_j.fuel.2020.118287.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\014_10.1016_j.fuel.2020.118287.pdf",
+      "sha256": "2909b94fd896836dc56f57d898cbdd67f44449d596047fad29e67776264c46dd"
+    },
+    {
+      "library": "A",
+      "name": "015_10.1016_j.molliq.2022.120404.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\015_10.1016_j.molliq.2022.120404.pdf",
+      "sha256": "b7fcd42f628af0a8aebe1c522bc5b9140f1d9faa52f6d43323344159f43dcd9e"
+    },
+    {
+      "library": "A",
+      "name": "016_10.1016_j.colsurfa.2016.10.004.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\016_10.1016_j.colsurfa.2016.10.004.pdf",
+      "sha256": "3d690245639753a6dc3f618a9e191e14b75e10a1d51b1368bbe197bb1c20b2d0"
+    },
+    {
+      "library": "A",
+      "name": "017_10.1021_acs.langmuir.1c01889.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\017_10.1021_acs.langmuir.1c01889.pdf",
+      "sha256": "3f6be8dce9289619cb9ce65bd87a94ab27694a59e7cbe3b6439b7f795694a78a"
+    },
+    {
+      "library": "A",
+      "name": "018_10.1021_acs.langmuir.8b01376.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\018_10.1021_acs.langmuir.8b01376.pdf",
+      "sha256": "1375223f196f7dec3d97a7c3515f1f68a3864655f19d943558ab3a0b0a1109f2"
+    },
+    {
+      "library": "A",
+      "name": "019_10.1039_d2sm01375d.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\019_10.1039_d2sm01375d.pdf",
+      "sha256": "3fb952e3be8b1dcb36038683008feb563cb82d12cc04e15bc8bdefa85a2eaea6"
+    },
+    {
+      "library": "A",
+      "name": "020_10.1039_d6sm00083e.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\020_10.1039_d6sm00083e.pdf",
+      "sha256": "a1fe3cac055d692882f52d2b6df4710c27820dc1b8e988fa84766111525994d5"
+    },
+    {
+      "library": "A",
+      "name": "021_10.1016_j.molliq.2023.121802.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\021_10.1016_j.molliq.2023.121802.pdf",
+      "sha256": "4a0bd2850b8b129fb7fb53d88f4842d17d4cdd45871012bc20016c790869c16f"
+    },
+    {
+      "library": "A",
+      "name": "022_10.1021_acs.langmuir.5c05557.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\022_10.1021_acs.langmuir.5c05557.pdf",
+      "sha256": "380434b959ad9e4b3906bee4610b33157cfd13186ef7e3fcdb519188dde56573"
+    },
+    {
+      "library": "A",
+      "name": "023_10.1016_j.expthermflusci.2017.03.011.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\023_10.1016_j.expthermflusci.2017.03.011.pdf",
+      "sha256": "5b494fa4c2d8bbbc671547c23441d058686a68784e6d449a502a6fa016183b42"
+    },
+    {
+      "library": "A",
+      "name": "024_10.1016_j.jcis.2011.05.078.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\024_10.1016_j.jcis.2011.05.078.pdf",
+      "sha256": "9aa75e598b76e24530e84418b7565d7905ab0d29adccb22792711c07dc0590d0"
+    },
+    {
+      "library": "A",
+      "name": "025_10.1016_j.jcis.2021.06.178.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\025_10.1016_j.jcis.2021.06.178.pdf",
+      "sha256": "c4d4b93456806c3e5f6d9cee147604abe147a017437f323ec0f3259d2b876365"
+    },
+    {
+      "library": "A",
+      "name": "026_10.1002_anie.202110091.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\026_10.1002_anie.202110091.pdf",
+      "sha256": "3f370e6f0944c041809bfc2305180f5dc165cb0ded0c7a99f7432eb187309b75"
+    },
+    {
+      "library": "A",
+      "name": "027_10.1080_10916466.2022.2134892.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\027_10.1080_10916466.2022.2134892.pdf",
+      "sha256": "206c221bf99d8a070bd69e5ecf7599e07cdbf1d995215401d34d91227f539eaf"
+    },
+    {
+      "library": "A",
+      "name": "028_10.1021_acsomega.3c05365.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\028_10.1021_acsomega.3c05365.pdf",
+      "sha256": "158d2dfae5f2f5d92a3c55513aae0d1e25191d12ee892c1c0925aa84b871a326"
+    },
+    {
+      "library": "A",
+      "name": "029_10.1016_j.jcis.2019.05.102.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\029_10.1016_j.jcis.2019.05.102.pdf",
+      "sha256": "6356cced23d0f723b7dced3c2e9767f86167c3ca4fcb358ed4b2f3e4faf0e755"
+    },
+    {
+      "library": "A",
+      "name": "030_10.1063_1.4799888.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\030_10.1063_1.4799888.pdf",
+      "sha256": "cec1e11d9c68a77928519cbe9c98c011162688b32c323ed501ff9bcfcdc47875"
+    },
+    {
+      "library": "A",
+      "name": "031_10.1002_jsde.12502.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\031_10.1002_jsde.12502.pdf",
+      "sha256": "0f730428f9de75fb71ceed461b63f0dcb4222ec4bb718677dd8ddb2262a79d37"
+    },
+    {
+      "library": "A",
+      "name": "032_10.1021_acs.langmuir.5c04342.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\032_10.1021_acs.langmuir.5c04342.pdf",
+      "sha256": "30f8d591ca7ec96bb717dc8bf65b06c52ea70026f5ed960b292b683b816dfb69"
+    },
+    {
+      "library": "A",
+      "name": "033_10.1080_01932691.2024.2327419.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\033_10.1080_01932691.2024.2327419.pdf",
+      "sha256": "4bd8690cb43ff9ef573b1f4dcbf4c7a2f5cadc0836177eef235dcf0f7ae60f0d"
+    },
+    {
+      "library": "A",
+      "name": "034_10.1016_j.jcis.2021.11.160.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\034_10.1016_j.jcis.2021.11.160.pdf",
+      "sha256": "7d39259f045d7f9334b759849f5937e382b722f333118d14fce82d5b7ab48b6d"
+    },
+    {
+      "library": "A",
+      "name": "035_10.3390_molecules28041672.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\035_10.3390_molecules28041672.pdf",
+      "sha256": "da27b88ca8cf1c165027fd6b1e0de218e72f8e66aff7f7c25cdd531157f0e55c"
+    },
+    {
+      "library": "A",
+      "name": "036_10.3390_pr11051411.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\036_10.3390_pr11051411.pdf",
+      "sha256": "be1f9810429608e4956d91a650476fa9d2fe61b52e2e0d44b9ae71745aa6f247"
+    },
+    {
+      "library": "A",
+      "name": "037_10.3389_fchem.2025.1660041.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\037_10.3389_fchem.2025.1660041.pdf",
+      "sha256": "838f9b2f4ed67e92a96d62e6e3c4a2ca1d010257135ea29e8b08b32eedd0b862"
+    },
+    {
+      "library": "A",
+      "name": "038_10.1021_acs.nanolett.7b03462.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\038_10.1021_acs.nanolett.7b03462.pdf",
+      "sha256": "14905f8e3a6c39f743fef6a7781a6b07006b4ec83c90371af709517851e0f7e0"
+    },
+    {
+      "library": "A",
+      "name": "039_10.1016_j.colsurfa.2018.09.024.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\039_10.1016_j.colsurfa.2018.09.024.pdf",
+      "sha256": "a3930202ac4a632ab9a9b48496ebbd5e282b3777620648c4ece8f2f6e07107f7"
+    },
+    {
+      "library": "A",
+      "name": "040_10.1021_jp0636468.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\040_10.1021_jp0636468.pdf",
+      "sha256": "de346ef27885e263276156015d75523107dc403155dd18a461b75f8379708997"
+    },
+    {
+      "library": "A",
+      "name": "041_10.1021_acs.langmuir.9b01575.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\041_10.1021_acs.langmuir.9b01575.pdf",
+      "sha256": "8f58ff02ebbd972c640e09b949bd6849735df76d44d0e74230fd7b9680bd18d5"
+    },
+    {
+      "library": "A",
+      "name": "042_10.1021_acs.langmuir.7b00599.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\042_10.1021_acs.langmuir.7b00599.pdf",
+      "sha256": "f423b76ba31a099adfb79b5c0ac8997d422b6719098401b74529e6eb6f3db5da"
+    },
+    {
+      "library": "A",
+      "name": "043_10.1016_j.jcis.2020.03.032.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\043_10.1016_j.jcis.2020.03.032.pdf",
+      "sha256": "cc6e5ca8e1f7392528b9a208a7767687c5be18c7d2051451cd3abba22a761829"
+    },
+    {
+      "library": "A",
+      "name": "044_10.1021_acsomega.2c03120.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\044_10.1021_acsomega.2c03120.pdf",
+      "sha256": "12901d08c17e8cc0f845d1aa3bf06fd81eaf819b1245db918ba64f0628355673"
+    },
+    {
+      "library": "A",
+      "name": "045_10.1016_j.petrol.2018.05.036.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\045_10.1016_j.petrol.2018.05.036.pdf",
+      "sha256": "c0db5bfa8f5cc25d8ab1702d2f39546def7f61a24f9ab04ccc12c55c6a4a0c88"
+    },
+    {
+      "library": "A",
+      "name": "046_10.1016_j.petrol.2019.106779.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\046_10.1016_j.petrol.2019.106779.pdf",
+      "sha256": "7e343871647db599f3cab126a4acb5447e51dec2a63419be010e7690a00a311f"
+    },
+    {
+      "library": "A",
+      "name": "047_10.1007_s11743-013-1534-5.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\047_10.1007_s11743-013-1534-5.pdf",
+      "sha256": "773808d51ddb9257875a290dde914a40efa4dca8be8c0ff5dc81dbfb4af841c9"
+    },
+    {
+      "library": "A",
+      "name": "048_10.1016_j.jcis.2026.140144.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\048_10.1016_j.jcis.2026.140144.pdf",
+      "sha256": "fb7e15a3deea7101ae4620a33c4f0f846325b2862a4c6665fb9080cdcaf927e3"
+    },
+    {
+      "library": "A",
+      "name": "049_10.14356_hptf.17106.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\049_10.14356_hptf.17106.pdf",
+      "sha256": "70cf80f5fb4ccbbb98ddb96697a3303f665112b8861a94cac7fc4ee4a0ec2894"
+    },
+    {
+      "library": "A",
+      "name": "050_10.1021_acs.langmuir.5b04586.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\050_10.1021_acs.langmuir.5b04586.pdf",
+      "sha256": "b0f464913d5f9ee31cc62aca52e32252f135f07eaf99b31aac4a3c847bc7ac54"
+    },
+    {
+      "library": "A",
+      "name": "051_10.1016_j.jcis.2025.139727.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\051_10.1016_j.jcis.2025.139727.pdf",
+      "sha256": "adf17b6ba0bcf8120bf68a53f6ce05a35607d69a9af9100705a46c1158c7632a"
+    },
+    {
+      "library": "A",
+      "name": "053_10.1021_acsomega.1c02930.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\053_10.1021_acsomega.1c02930.pdf",
+      "sha256": "153c2a6d6e5a724a0e44b543c175bee07b6e418d07ec688d7c03337261a2f466"
+    },
+    {
+      "library": "A",
+      "name": "054_10.1007_s11743-013-1485-x.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\054_10.1007_s11743-013-1485-x.pdf",
+      "sha256": "d3908988d6d5f06984d6b1c9630da5ef5088a85c514bec64f70fecd2a19a6e03"
+    },
+    {
+      "library": "A",
+      "name": "055_10.3390_molecules30122541.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\055_10.3390_molecules30122541.pdf",
+      "sha256": "aad38fa5601ad88f86d9c750bfcf34724e84e02bc7dc740594c8195419e297e2"
+    },
+    {
+      "library": "A",
+      "name": "056_10.1002_apj.1982.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\056_10.1002_apj.1982.pdf",
+      "sha256": "6a68a0402c38014aa1d48efa1ea931710afc6bf87d5c2fe09f71c425c6b7317a"
+    },
+    {
+      "library": "A",
+      "name": "057_10.1021_acs.jpcb.3c01707.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\057_10.1021_acs.jpcb.3c01707.pdf",
+      "sha256": "9017d8be96ea0dcc2cbf3adfdd3032ba433a43ab97e0f82ca3a7c2a9ac0ffbd0"
+    },
+    {
+      "library": "A",
+      "name": "058_10.1002_cjce.70186.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\058_10.1002_cjce.70186.pdf",
+      "sha256": "83fe6cb08756bab8dbc22d270e349fecb60003254688a2251cd0ffff62556ca3"
+    },
+    {
+      "library": "A",
+      "name": "059_10.1021_ja9095158.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\059_10.1021_ja9095158.pdf",
+      "sha256": "7a97806547614b3179f1b33bfe1a743f010974d8800e2e2c9cc1358c3dbe5306"
+    },
+    {
+      "library": "A",
+      "name": "060_10.1016_j.jcis.2004.03.049.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\060_10.1016_j.jcis.2004.03.049.pdf",
+      "sha256": "3fa30012ff8fba4df77befabb9f32fae05a8091cdba15350ef36c5229ceb6c33"
+    },
+    {
+      "library": "A",
+      "name": "061_10.1016_j.uncres.2026.100465.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\061_10.1016_j.uncres.2026.100465.pdf",
+      "sha256": "256592debd11affc8259fa832a987e5521c3a502a6ab200325096b4a85a48b17"
+    },
+    {
+      "library": "A",
+      "name": "062_10.3139_113.110543.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\062_10.3139_113.110543.pdf",
+      "sha256": "d9c7ae978bdf9e7bbc22e315bd72eca13675001d2793438849a9b73d6acac147"
+    },
+    {
+      "library": "A",
+      "name": "063_10.1016_j.colsurfa.2020.125121.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\063_10.1016_j.colsurfa.2020.125121.pdf",
+      "sha256": "d688c2d2ef922c84540341b518b33e8e6f3f632cf400bacdcb5abaf8bc20051a"
+    },
+    {
+      "library": "A",
+      "name": "064_10.1080_10916466.2018.1511578.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\064_10.1080_10916466.2018.1511578.pdf",
+      "sha256": "511a79d98a9922941bf3ba5a29781d7568364986cb47e574bbadb5c6166ce941"
+    },
+    {
+      "library": "A",
+      "name": "065_10.1039_c9sm01892a.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\065_10.1039_c9sm01892a.pdf",
+      "sha256": "d3b9d0055e3148d01874e798a681e5d6b47f9276b2514c2e062ddd0661d17f82"
+    },
+    {
+      "library": "A",
+      "name": "066_10.1016_j.powtec.2023.118482.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\066_10.1016_j.powtec.2023.118482.pdf",
+      "sha256": "7a2367da0e2330f61ad57e9d360fae5323a674629666468a836cc4f18479c8f8"
+    },
+    {
+      "library": "A",
+      "name": "067_10.1021_acs.langmuir.6c01698.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\067_10.1021_acs.langmuir.6c01698.pdf",
+      "sha256": "bdf8a832c92279395094e38a36c59deb8c309a09886544215268250fc283e780"
+    },
+    {
+      "library": "A",
+      "name": "068_10.1080_08927022.2012.724173.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\068_10.1080_08927022.2012.724173.pdf",
+      "sha256": "f8cffb38b394776b4d68391556a83ce5549e1838197431b2a2e103de4d53f1eb"
+    },
+    {
+      "library": "A",
+      "name": "069_10.1080_01932691.2017.1392319.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\069_10.1080_01932691.2017.1392319.pdf",
+      "sha256": "4e7579e3f0f89d96705d5d56bca2528a1d3d97cf79f1274e0b26a3cb2531fc8e"
+    },
+    {
+      "library": "A",
+      "name": "070_10.1039_d3sm00799e.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\070_10.1039_d3sm00799e.pdf",
+      "sha256": "0a0653a0a474927a032afd5b177f9ed4a3766237badd357e080138d6540b295e"
+    },
+    {
+      "library": "A",
+      "name": "071_10.1007_s11743-013-1470-4.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\071_10.1007_s11743-013-1470-4.pdf",
+      "sha256": "a0d77498a5a60217a39fad32307ad32b8688b3992bcba75b52bfbc22fa1c2ae2"
+    },
+    {
+      "library": "A",
+      "name": "072_10.46690_ager.2023.09.03.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\072_10.46690_ager.2023.09.03.pdf",
+      "sha256": "d8b7b551756ec2d31f11dd47e3ef8b93a7bd55cee0ed9931eacfb7b7c38c4861"
+    },
+    {
+      "library": "A",
+      "name": "073_10.3390_gels12050435.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\073_10.3390_gels12050435.pdf",
+      "sha256": "7c67163038d2fabbb94be837e22949f2cd6fa7323fad80dbff83006e52967736"
+    },
+    {
+      "library": "A",
+      "name": "074_10.1002_jsde.12827.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\074_10.1002_jsde.12827.pdf",
+      "sha256": "7f0d9657a062a8501dbec24c9fb0713e4ea7eb29be9cab4c40b9dbec012f6a50"
+    },
+    {
+      "library": "A",
+      "name": "075_10.1021_acsami.2c02228.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\075_10.1021_acsami.2c02228.pdf",
+      "sha256": "566a6614d7e2013addd4d0b0f3a2e9efe772553146125966051d1f7a23eb76dc"
+    },
+    {
+      "library": "A",
+      "name": "076_10.1021_la5049612.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\076_10.1021_la5049612.pdf",
+      "sha256": "8726fb77cb0c05b3bd81276bd2d051ad55a1a6288642de9d5f70523c91fba001"
+    },
+    {
+      "library": "A",
+      "name": "077_10.1016_j.ces.2022.117466.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\077_10.1016_j.ces.2022.117466.pdf",
+      "sha256": "305ea0aa0da31e455dde78e4c96c37ef33eb1babebbd428ec41482b04c193b29"
+    },
+    {
+      "library": "A",
+      "name": "078_10.1088_1757-899x_1019_1_012081.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\078_10.1088_1757-899x_1019_1_012081.pdf",
+      "sha256": "8dc5366e41f47b5fe701ff711d4e729744bafeb914c2a19f33918b9e910a0c58"
+    },
+    {
+      "library": "A",
+      "name": "079_10.1016_j.molliq.2019.112223.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\079_10.1016_j.molliq.2019.112223.pdf",
+      "sha256": "01468781e61c1df8a576270bbe686ec7cd1568a53f6fcb7998af154343595cd0"
+    },
+    {
+      "library": "A",
+      "name": "080_10.1021_acs.langmuir.3c01990.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\080_10.1021_acs.langmuir.3c01990.pdf",
+      "sha256": "2994fe9928683e6dc29caa2c67b856351c511d6db5512fb85130b998ef3d8809"
+    },
+    {
+      "library": "A",
+      "name": "081_10.3390_app11167184.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\081_10.3390_app11167184.pdf",
+      "sha256": "fa9364b68c686387096218920c5c83436ff530884d922a2142d31081f187851c"
+    },
+    {
+      "library": "A",
+      "name": "082_10.1016_j.molliq.2023.122723.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\082_10.1016_j.molliq.2023.122723.pdf",
+      "sha256": "75767b435314f42cc2d5f3bb8fde7581c7ce591fb358b372e3098eaddf1d314c"
+    },
+    {
+      "library": "A",
+      "name": "083_10.1016_j.colsurfa.2020.124682.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\083_10.1016_j.colsurfa.2020.124682.pdf",
+      "sha256": "a511624725c3feab1596977914af03ed339d44437eeefce2a46ab2257e95524b"
+    },
+    {
+      "library": "A",
+      "name": "084_10.1021_acsnano.1c08038.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\084_10.1021_acsnano.1c08038.pdf",
+      "sha256": "2b15cbf7e941e34f7ab1ab76e1cd3707014a5146c7c6d5dcb05748b1a5017606"
+    },
+    {
+      "library": "A",
+      "name": "085_10.1007_s00396-019-04514-5.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\085_10.1007_s00396-019-04514-5.pdf",
+      "sha256": "c302a438b9fdfa8356293a73f038a1348fbcee868b19f17f9914e10bd69fd856"
+    },
+    {
+      "library": "A",
+      "name": "086_10.3390_pr14121932.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\086_10.3390_pr14121932.pdf",
+      "sha256": "53ee6e160f7b8222981cd692e7168cc3394c58efeb01d275d692b7aa4a6975dd"
+    },
+    {
+      "library": "A",
+      "name": "087_10.1080_01932691.2024.2416450.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\087_10.1080_01932691.2024.2416450.pdf",
+      "sha256": "96252a24c40e3b09a93cd0bb825ee9114361810605c7624cbce1e30c5b84365e"
+    },
+    {
+      "library": "A",
+      "name": "088_10.1016_j.colsurfa.2007.10.017.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\088_10.1016_j.colsurfa.2007.10.017.pdf",
+      "sha256": "f97188e77fcddeface52cc0ea13470eb40b1e3ff1d92242f1f0ae99017e1fc49"
+    },
+    {
+      "library": "A",
+      "name": "089_10.1016_j.fluid.2013.11.014.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\089_10.1016_j.fluid.2013.11.014.pdf",
+      "sha256": "d7459cce6bc8d5f92a152c18e00b2ce8d0d6a3867714f378cfdb83bc6f7836fe"
+    },
+    {
+      "library": "A",
+      "name": "090_10.3390_nano15191489.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\090_10.3390_nano15191489.pdf",
+      "sha256": "9fb33e6625c4bde12eb94abac5afecfa2dcd8edcccc6301fc48fbad5489ff401"
+    },
+    {
+      "library": "A",
+      "name": "091_10.1007_s11743-015-1715-5.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\091_10.1007_s11743-015-1715-5.pdf",
+      "sha256": "62ad76764a53723bc2c116f7a48a895a7f47980c7b61c0a3e6f02dd158a08238"
+    },
+    {
+      "library": "A",
+      "name": "092_10.1016_j.colsurfa.2011.03.035.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\092_10.1016_j.colsurfa.2011.03.035.pdf",
+      "sha256": "e37a99360bc5e560c0031a0de542e74e5630347bd45ce85e3f9478b66a5c49fb"
+    },
+    {
+      "library": "A",
+      "name": "093_10.48550_arxiv.2507.06238.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\093_10.48550_arxiv.2507.06238.pdf",
+      "sha256": "84cf7d0c4cf5aa49579b918bf525f70ab805334424ed2bcab4d7a577c66c05e5"
+    },
+    {
+      "library": "A",
+      "name": "094_10.1021_la0400959.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\094_10.1021_la0400959.pdf",
+      "sha256": "f011c04f2ca166dc913e8d392c4f32650535fa4523c6efb4ad98d2b2d1e16819"
+    },
+    {
+      "library": "A",
+      "name": "095_10.1016_j.ces.2015.04.032.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\095_10.1016_j.ces.2015.04.032.pdf",
+      "sha256": "cdbc798ee62a26ed3410e86f2837bf08d6c542dde73b9d13e76975450335d137"
+    },
+    {
+      "library": "A",
+      "name": "096_10.1039_d1sm00064k.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\096_10.1039_d1sm00064k.pdf",
+      "sha256": "733d09914296fbe8d6b7846747226404a9bba45788e49380684fea532b0ae5ee"
+    },
+    {
+      "library": "A",
+      "name": "097_10.1002_cjce.22234.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\097_10.1002_cjce.22234.pdf",
+      "sha256": "0f42aaa9d47757cccfb25cb6816a30fb00a27b7ca4b55dd0c8785c673053804a"
+    },
+    {
+      "library": "A",
+      "name": "098_10.1103_physreve.86.051610.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\098_10.1103_physreve.86.051610.pdf",
+      "sha256": "e00f1c50195b5b26cc0037744e834d7cb99e868daf38dc21e2ab1b04679f7d5f"
+    },
+    {
+      "library": "A",
+      "name": "099_10.1063_1.4984073.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\099_10.1063_1.4984073.pdf",
+      "sha256": "a43d13a72a4653e606b31b0bb0518a335002d5bce11a2969b4dd8b0736190c77"
+    },
+    {
+      "library": "A",
+      "name": "100_10.1002_jsde.12163.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\100_10.1002_jsde.12163.pdf",
+      "sha256": "4341af30a93d6a63b93bc3bf2504d82e1c06461babbf55583d3382a1eee527fa"
+    },
+    {
+      "library": "A",
+      "name": "101_10.1016_j.fluid.2020.112771.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\101_10.1016_j.fluid.2020.112771.pdf",
+      "sha256": "96b3462c850da3e433c723884ed25d7b38cebfe254379ad2e9985e07bf481cff"
+    },
+    {
+      "library": "A",
+      "name": "102_10.1016_j.petrol.2021.108970.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\102_10.1016_j.petrol.2021.108970.pdf",
+      "sha256": "65f5c753e64451536f4a9d1f48c46a89a030e98a8379b3cb0271aa29845a330c"
+    },
+    {
+      "library": "A",
+      "name": "103_10.1016_j.fuel.2021.120540.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\103_10.1016_j.fuel.2021.120540.pdf",
+      "sha256": "ca7e64eb4e569934bef1b43fc8ea083ae42b045b8093abe0d8191665b69a79db"
+    },
+    {
+      "library": "A",
+      "name": "104_10.1039_c7cp01826f.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\104_10.1039_c7cp01826f.pdf",
+      "sha256": "fc39450621738af7211272b0fe5473a417e463d54ca93bcd2ab5c54b938d4839"
+    },
+    {
+      "library": "A",
+      "name": "105_10.1021_acs.langmuir.1c02919.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\105_10.1021_acs.langmuir.1c02919.pdf",
+      "sha256": "e66aa6e33aa439b6d92123517e90281f002d72bf43a2b7e3c3b5220404f6e10c"
+    },
+    {
+      "library": "A",
+      "name": "106_10.1007_s12182-020-00541-y.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\106_10.1007_s12182-020-00541-y.pdf",
+      "sha256": "24cfe7427d29078fbd36e60b1fbf3906ad70cede030065381eeeff40b816be9c"
+    },
+    {
+      "library": "A",
+      "name": "107_10.1016_j.petrol.2017.08.017.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\107_10.1016_j.petrol.2017.08.017.pdf",
+      "sha256": "4b03ae5f309762fb8f7ffa1178f38adf69987e40b5d94a59d1a4690844d85ff5"
+    },
+    {
+      "library": "A",
+      "name": "108_10.1021_acs.energyfuels.4c05698.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\108_10.1021_acs.energyfuels.4c05698.pdf",
+      "sha256": "753b4d78f11d83f70198453f49a374faad6fcc9ec0987dde895aee2d507b8964"
+    },
+    {
+      "library": "A",
+      "name": "109_10.1080_10916466.2024.2411002.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\109_10.1080_10916466.2024.2411002.pdf",
+      "sha256": "88f686b8d52f8a9a3ac1aa7366de16e16577b71a633aaee553840f41293b1252"
+    },
+    {
+      "library": "A",
+      "name": "110_10.1016_j.heliyon.2024.e29247.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\110_10.1016_j.heliyon.2024.e29247.pdf",
+      "sha256": "c37bc10ba184d9af3ed9962f8203f77d67338a8e302d79933f115dd26161e764"
+    },
+    {
+      "library": "A",
+      "name": "111_10.1021_acsomega.6c02106.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\111_10.1021_acsomega.6c02106.pdf",
+      "sha256": "48262f1f4517b4274b95de9b617727565fb09a367732fed0050177936afaa834"
+    },
+    {
+      "library": "A",
+      "name": "112_10.1016_j.colsurfa.2021.127816.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\112_10.1016_j.colsurfa.2021.127816.pdf",
+      "sha256": "d93b4cbb65ddef0bb425c2c67fe21663e4e3c1ce888f2d9029b7773e5fe57f11"
+    },
+    {
+      "library": "A",
+      "name": "113_10.1016_j.petrol.2022.111147.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\113_10.1016_j.petrol.2022.111147.pdf",
+      "sha256": "b1e599edb140679534c46b1a194752a49c6c9e79a01a6e060790a2c41a11d7c3"
+    },
+    {
+      "library": "A",
+      "name": "114_10.1021_la204036e.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\114_10.1021_la204036e.pdf",
+      "sha256": "9ee1256e8c1a17941d3477db6ea237e2f557f39a7cdbe0f60b545285f3475f01"
+    },
+    {
+      "library": "A",
+      "name": "115_10.1021_acs.energyfuels.6c01394.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\115_10.1021_acs.energyfuels.6c01394.pdf",
+      "sha256": "0c2a3f39b60182cd453bbf4c235733111a136f5be04cc5d29589403ec25ccae8"
+    },
+    {
+      "library": "A",
+      "name": "116_10.1039_c9sm01791g.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\116_10.1039_c9sm01791g.pdf",
+      "sha256": "82c23fd58ffa8d636520134e6cfd542de0cca1aee35bd70479229c576805867b"
+    },
+    {
+      "library": "A",
+      "name": "117_10.1002_jsde.12406.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\117_10.1002_jsde.12406.pdf",
+      "sha256": "13c327d7f33b748f42627a258ee470647d45a147020932a8de2a0e548c909b15"
+    },
+    {
+      "library": "A",
+      "name": "118_10.1080_01932691.2019.1612249.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\118_10.1080_01932691.2019.1612249.pdf",
+      "sha256": "c6ef07506c8c2d403f6273119dddb750908e4bcc6f4e490564061ae59206578b"
+    },
+    {
+      "library": "A",
+      "name": "119_10.1002_cjce.24044.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\119_10.1002_cjce.24044.pdf",
+      "sha256": "cc542fe5cb568b5b95cf48d03dc259d5707c46e644be6202c2dc081f53beb5e4"
+    },
+    {
+      "library": "A",
+      "name": "120_10.1063_5.0282466.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\120_10.1063_5.0282466.pdf",
+      "sha256": "068e8723f3a81a1c3028faf5ce62719c8e73fa184bdb487abbc98a6745d76b0f"
+    },
+    {
+      "library": "A",
+      "name": "121_10.1021_acsomega.2c04698.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\121_10.1021_acsomega.2c04698.pdf",
+      "sha256": "7159cc67fdffebfc01989c156b84ae2b6253e2334b70de528ce696ef5f715411"
+    },
+    {
+      "library": "A",
+      "name": "122_noDOI_631ae036e509.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\122_noDOI_631ae036e509.pdf",
+      "sha256": "84530f8ab2be45f2065835361ed7772adcb1c2ac85464ae7469cec5f63fa88d3"
+    },
+    {
+      "library": "A",
+      "name": "123_10.13189_ijbb.2024.120101.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\123_10.13189_ijbb.2024.120101.pdf",
+      "sha256": "961366f7490a61209d0c4f96778e842a96238d4ea1eef4be32e01c38b6501290"
+    },
+    {
+      "library": "A",
+      "name": "124_10.1021_acs.langmuir.4c01388.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\124_10.1021_acs.langmuir.4c01388.pdf",
+      "sha256": "6fa04c78950c6f3ee3dc18bf1b9d716a4ab3e8e7c72e75941ca302d7f8ee25d0"
+    },
+    {
+      "library": "A",
+      "name": "125_10.1021_acs.langmuir.4c05004.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\125_10.1021_acs.langmuir.4c05004.pdf",
+      "sha256": "fb96e43c6763cbba5fe1efb21749d6084ac59326d7ee0f9345158f0ed912b20c"
+    },
+    {
+      "library": "A",
+      "name": "126_10.1021_la7008804.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\126_10.1021_la7008804.pdf",
+      "sha256": "25090a50a41f2bdf2898b6b706bf59a7a0694d2a932c93de05c6978fe82ef14e"
+    },
+    {
+      "library": "A",
+      "name": "127_10.1016_j.geoen.2024.212953.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\127_10.1016_j.geoen.2024.212953.pdf",
+      "sha256": "d6605dbf6560dbb458a0430aaff20ed5e9fcc74d58a463f9f5faf329d75290fd"
+    },
+    {
+      "library": "A",
+      "name": "128_10.1021_jacs.3c07975.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\128_10.1021_jacs.3c07975.pdf",
+      "sha256": "3d7c555316febcf8b5a832b562213f640d77508ab55c653ee2827e65a2d63817"
+    },
+    {
+      "library": "A",
+      "name": "129_10.1007_s12182-018-0275-5.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\129_10.1007_s12182-018-0275-5.pdf",
+      "sha256": "d521ae3e16873c5c2c8b87936acd06de9fbb24d21aeb592d62b6144d521d8679"
+    },
+    {
+      "library": "A",
+      "name": "130_10.1016_j.jcis.2020.04.060.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\130_10.1016_j.jcis.2020.04.060.pdf",
+      "sha256": "6318dd2ef3bdfb6f11c2fa0f4b146bc331553725208de178e49efa2f401bbcde"
+    },
+    {
+      "library": "A",
+      "name": "131_10.1021_acs.langmuir.0c03325.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\131_10.1021_acs.langmuir.0c03325.pdf",
+      "sha256": "5b81e751b29d67c690e823cb6306516fd00de0103b090bd4218ceee600b232ce"
+    },
+    {
+      "library": "A",
+      "name": "132_10.1080_01932691.2013.783618.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\132_10.1080_01932691.2013.783618.pdf",
+      "sha256": "fda5b807161aae73f89e824669e7c4a008cdef11cedc55557e6aaac7d9372077"
+    },
+    {
+      "library": "A",
+      "name": "133_10.1021_acs.jpcb.6b03691.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\133_10.1021_acs.jpcb.6b03691.pdf",
+      "sha256": "94b07d7559905d26d16b2d689cf319bf2525814bb44a5e569c86be821a470e38"
+    },
+    {
+      "library": "A",
+      "name": "134_10.1038_s41598-024-68740-w.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\134_10.1038_s41598-024-68740-w.pdf",
+      "sha256": "27e5934e55869142e6053dcd0bea0628ea497c70365238f0fb7eb290b28c4b3e"
+    },
+    {
+      "library": "A",
+      "name": "135_10.1038_s41467-022-31546-3.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\135_10.1038_s41467-022-31546-3.pdf",
+      "sha256": "bf83572e1864a99d9b6ff6d3ca602a9916efc5a39614886c86640c448ae2c25f"
+    },
+    {
+      "library": "A",
+      "name": "136_10.1103_physrevlett.131.128202.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\136_10.1103_physrevlett.131.128202.pdf",
+      "sha256": "e8a2bca0ea6d9b1d6679a76377a732f39129559f044e546c4b101caa837015d4"
+    },
+    {
+      "library": "A",
+      "name": "137_10.1038_srep04778.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\137_10.1038_srep04778.pdf",
+      "sha256": "105feb4a8c4469ad71cbaa2b5f743dba40b2b5123a9b41a8c0f1da66e5dbefc2"
+    },
+    {
+      "library": "A",
+      "name": "138_10.1016_j.seppur.2021.118581.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\138_10.1016_j.seppur.2021.118581.pdf",
+      "sha256": "bcaa838643120c1d56ab7b1008f8dffed66e2ec1250192d7c7c90063301908d4"
+    },
+    {
+      "library": "A",
+      "name": "139_10.1039_c7ra11287d.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\139_10.1039_c7ra11287d.pdf",
+      "sha256": "9ed41b534de6bb92cdcfd397be43f29e82effe37843be7ce4b4d775eb79b912c"
+    },
+    {
+      "library": "A",
+      "name": "140_10.1016_j.petrol.2017.09.054.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\140_10.1016_j.petrol.2017.09.054.pdf",
+      "sha256": "6b416e57ab290e80a54f118cf9c1c0a8332d0becaf536a1509727590c1cedcbe"
+    },
+    {
+      "library": "A",
+      "name": "141_10.1063_5.0260938.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\141_10.1063_5.0260938.pdf",
+      "sha256": "998b301e09b8c48a0d275c6e8b75d83107022ed4f4315c8243c8afdc3e35317d"
+    },
+    {
+      "library": "A",
+      "name": "142_10.1016_j.petrol.2021.108700.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\142_10.1016_j.petrol.2021.108700.pdf",
+      "sha256": "70c903a9a52d7644a1251b2ebc9682614ca7be3b93a0430af908df4ac9bad2f0"
+    },
+    {
+      "library": "A",
+      "name": "143_10.1007_s00214-017-2096-9.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\143_10.1007_s00214-017-2096-9.pdf",
+      "sha256": "047a27a60d9ed213675cce164f50fe2dfefb51d5bd373d710e65ecb5fbc2d63f"
+    },
+    {
+      "library": "A",
+      "name": "144_10.1016_j.molliq.2016.08.089.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\144_10.1016_j.molliq.2016.08.089.pdf",
+      "sha256": "a1a7792a6c2d031c474fe729f9f2af8b0b5945d9513c737cf045c6584566d788"
+    },
+    {
+      "library": "A",
+      "name": "145_10.1016_j.molliq.2018.12.116.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\145_10.1016_j.molliq.2018.12.116.pdf",
+      "sha256": "4d00d1c48aa34443e02c6b391a7cb897bd6e1d1c855a95c79c27f6e4bbfe4acf"
+    },
+    {
+      "library": "A",
+      "name": "146_10.1039_d1sm00899d.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\146_10.1039_d1sm00899d.pdf",
+      "sha256": "4185a14c92af040a8e4149750ad672fb8a08c015530dc1e4eb05a8d2040b2f09"
+    },
+    {
+      "library": "A",
+      "name": "147_10.1016_j.fuel.2023.129053.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\147_10.1016_j.fuel.2023.129053.pdf",
+      "sha256": "093776b3822c9b35d4e5e604e98fd26fb4ea525a590e1f28fa24ede96197d1e8"
+    },
+    {
+      "library": "A",
+      "name": "148_10.1016_j.cis.2016.06.006.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\148_10.1016_j.cis.2016.06.006.pdf",
+      "sha256": "100ffcefc212284f1abb2d51a00540bd0435f354e6ddf34ed0015685144d19e1"
+    },
+    {
+      "library": "A",
+      "name": "149_10.1016_j.fluid.2015.07.013.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\149_10.1016_j.fluid.2015.07.013.pdf",
+      "sha256": "af27b29c27e8cb00f0980ee91d9d7ea95d06cbfb7d686fe1636f803ad96c9f66"
+    },
+    {
+      "library": "A",
+      "name": "150_10.3390_colloids2030040.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\150_10.3390_colloids2030040.pdf",
+      "sha256": "3aee2fb67c5ececa27abe2ac15d588f755adafb429fd5663f0e374c6c22282bd"
+    },
+    {
+      "library": "A",
+      "name": "151_10.1103_physrevlett.120.208003.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\151_10.1103_physrevlett.120.208003.pdf",
+      "sha256": "8e10a0464491561c50be57b6a940b3dc6c02b98c9d8f6122a8800f5fced4c4a7"
+    },
+    {
+      "library": "A",
+      "name": "152_10.3390_molecules24101905.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\152_10.3390_molecules24101905.pdf",
+      "sha256": "055095b251e717a6cbd8bfdab2fbbb7e0dc6b847d205c583d7fcbe76123dbd03"
+    },
+    {
+      "library": "A",
+      "name": "153_10.1016_j.molliq.2017.12.144.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\153_10.1016_j.molliq.2017.12.144.pdf",
+      "sha256": "85623148a64c79da1134497c91cf85d20fad1c531672cfac66464c77fe01346e"
+    },
+    {
+      "library": "A",
+      "name": "154_10.1360_tb-2022-0406.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\154_10.1360_tb-2022-0406.pdf",
+      "sha256": "81d83210bc8b94343c5bfe797194b2aa9ae6440bbc4b16735d449e2dc4952682"
+    },
+    {
+      "library": "A",
+      "name": "155_10.1021_acs.energyfuels.7b02458.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\155_10.1021_acs.energyfuels.7b02458.pdf",
+      "sha256": "91e345976f66dd002311fc901c54e92daaaaaa1e78c8609550c87b20707804bd"
+    },
+    {
+      "library": "A",
+      "name": "156_10.1016_j.colsurfa.2019.04.001.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\156_10.1016_j.colsurfa.2019.04.001.pdf",
+      "sha256": "1a576851a5af8d477db64ca0a02e9d284fbd4a0455f417091774fff2f49cf584"
+    },
+    {
+      "library": "A",
+      "name": "157_10.1016_j.jcis.2026.140444.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\157_10.1016_j.jcis.2026.140444.pdf",
+      "sha256": "02649c7245ef67a10769ce805f996351034ae07119b63f6c788009ddcbc6b362"
+    },
+    {
+      "library": "A",
+      "name": "158_10.1021_acs.energyfuels.2c02513.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\158_10.1021_acs.energyfuels.2c02513.pdf",
+      "sha256": "c439d4a0b66e59758ad975d737448d9e93d6d21975ed217430310ca258efa9f3"
+    },
+    {
+      "library": "A",
+      "name": "159_10.1016_j.molliq.2019.02.101.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\159_10.1016_j.molliq.2019.02.101.pdf",
+      "sha256": "ebf32bb17f211fcb6d9264f893b1f1a4afe65e3b4fa5c8113f4ec857d2a1fbf9"
+    },
+    {
+      "library": "A",
+      "name": "160_10.1080_009864490510644.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\160_10.1080_009864490510644.pdf",
+      "sha256": "0e5434f4ea0eb3f6bb88c412e2d484965f03d4b22a00f27287db6ebcc36f4e92"
+    },
+    {
+      "library": "A",
+      "name": "161_10.2118_183894-pa.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\161_10.2118_183894-pa.pdf",
+      "sha256": "d9d061ed1c60872e7425e6ccd852911faf0aee8ec3bc59fffd3b3a56b9bdbb81"
+    },
+    {
+      "library": "A",
+      "name": "162_10.2118_190387-pa.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\162_10.2118_190387-pa.pdf",
+      "sha256": "83a40705669cdc8d72a8858d2c80fa577f842aed10296cddc6aa294d55f54f5f"
+    },
+    {
+      "library": "A",
+      "name": "163_10.46690_capi.2024.10.02.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\163_10.46690_capi.2024.10.02.pdf",
+      "sha256": "ca52f8defa9e0262426fa04feb27af2c7ce1c16b1fb918d83b740997e7d4ae15"
+    },
+    {
+      "library": "A",
+      "name": "164_10.1016_j.chemphys.2021.111243.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\164_10.1016_j.chemphys.2021.111243.pdf",
+      "sha256": "c4024afdea18b8ba648c0d665555c149574e108bbc79fca71cf154493e3f1e31"
+    },
+    {
+      "library": "A",
+      "name": "165_10.1021_la950928i.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\165_10.1021_la950928i.pdf",
+      "sha256": "ae729f3cda6d24f86211f559ac0f02c2bf256754ff3b20704a2f1dc97539f0c3"
+    },
+    {
+      "library": "A",
+      "name": "166_10.11575_prism_25807.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\166_10.11575_prism_25807.pdf",
+      "sha256": "2d284d75a280bcc1e838a732e4909bbe5db8fc0d4c9327ffca4e83059ec3a3f0"
+    },
+    {
+      "library": "A",
+      "name": "167_10.1021_acs.energyfuels.7b01394.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\167_10.1021_acs.energyfuels.7b01394.pdf",
+      "sha256": "9cf2b3a788c77e79d7f96763ecfbeda96d9fdd0e297e19554c1daf39e4cb0ae3"
+    },
+    {
+      "library": "A",
+      "name": "168_10.1016_j.cplett.2019.05.013.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\168_10.1016_j.cplett.2019.05.013.pdf",
+      "sha256": "7dedbcc51ceecbf2adc9b2338f6a9b1245e13ec0da64424158d914c71a97a289"
+    },
+    {
+      "library": "A",
+      "name": "169_10.1021_acs.energyfuels.1c00834.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\169_10.1021_acs.energyfuels.1c00834.pdf",
+      "sha256": "0b60cae85113a0098c2c14ba832182bb229302a1584296fd4199670a57741f4d"
+    },
+    {
+      "library": "A",
+      "name": "171_10.1021_acsami.9b22189.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\171_10.1021_acsami.9b22189.pdf",
+      "sha256": "28597bec990a6e7d2a9f070ff1d79c6982744c35aacc27b4e2349595156dcabe"
+    },
+    {
+      "library": "A",
+      "name": "172_10.1016_j.molliq.2022.119730.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\172_10.1016_j.molliq.2022.119730.pdf",
+      "sha256": "d41742c0d5a066bdf71801eed10e90240160d42edd08678d36bfc5495c6b1452"
+    },
+    {
+      "library": "A",
+      "name": "173_10.1021_la0200966.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\173_10.1021_la0200966.pdf",
+      "sha256": "d62128efcb12683acb1ce874e852cffcd22902451976136108d9f52514783ec1"
+    },
+    {
+      "library": "A",
+      "name": "174_10.4028_www.scientific.net_amr.113-116.399.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\174_10.4028_www.scientific.net_amr.113-116.399.pdf",
+      "sha256": "715f4b4f85614bee615824f6f0cc9cb2d1285c7aaec73d62dac66ba7bdf9217b"
+    },
+    {
+      "library": "A",
+      "name": "175_10.1016_j.fuel.2022.126944.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\175_10.1016_j.fuel.2022.126944.pdf",
+      "sha256": "4ccb3b5362d20ca62aa01550f3eaf856b9a4a7afff78175d8942454ee8666907"
+    },
+    {
+      "library": "A",
+      "name": "176_10.1016_j.fuel.2018.08.079.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\176_10.1016_j.fuel.2018.08.079.pdf",
+      "sha256": "0a297cd503149f7edda8060b4dc45d9f96516d46987f575731316128176ec8ac"
+    },
+    {
+      "library": "A",
+      "name": "177_10.1007_s40808-021-01217-1.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\177_10.1007_s40808-021-01217-1.pdf",
+      "sha256": "a12662afbb4ccdc57cd8580f40dcf3835b92ad96fbeb6a2625a2982c80a60af1"
+    },
+    {
+      "library": "A",
+      "name": "178_10.1021_acs.jpcc.9b06600.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\178_10.1021_acs.jpcc.9b06600.pdf",
+      "sha256": "968d7f6c4c1133b868aa91863f867a6743505bf27ed79535abe082a01ff5fb78"
+    },
+    {
+      "library": "A",
+      "name": "179_10.1080_01932691.2021.2017296.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\179_10.1080_01932691.2021.2017296.pdf",
+      "sha256": "018c97da9ef45deaca632c729c0b5f5cd053897a61dc81750ddf665410f76bdb"
+    },
+    {
+      "library": "A",
+      "name": "180_10.1016_j.colsurfa.2016.05.041.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\180_10.1016_j.colsurfa.2016.05.041.pdf",
+      "sha256": "22bbe991a31230515fc821b009a75ad6f4e2d1441d9ddc205a1f491db03f707e"
+    },
+    {
+      "library": "A",
+      "name": "181_10.1039_c5cp05959c.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\181_10.1039_c5cp05959c.pdf",
+      "sha256": "4dd7235591ad16f71c619902a8d3f5db6753bb09c226fb1b4f5618de7530e95f"
+    },
+    {
+      "library": "A",
+      "name": "182_10.1021_acs.langmuir.1c00559.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\182_10.1021_acs.langmuir.1c00559.pdf",
+      "sha256": "c317e1fa61ca2eb5bca0c08e03dd42c249c188e1865392849dcbf33ea4ed2f0f"
+    },
+    {
+      "library": "A",
+      "name": "183_10.1021_acs.langmuir.4c03184.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\183_10.1021_acs.langmuir.4c03184.pdf",
+      "sha256": "88a224e489929137ddd642f2b868e974141138671d321329b04f74492dba844b"
+    },
+    {
+      "library": "A",
+      "name": "184_10.3390_colloids4030027.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\184_10.3390_colloids4030027.pdf",
+      "sha256": "00bdc7524f2785e6638256133c09f58144ec36e489e04ef7bfc67be8f44072e7"
+    },
+    {
+      "library": "A",
+      "name": "185_10.1016_j.colsurfa.2021.126244.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\185_10.1016_j.colsurfa.2021.126244.pdf",
+      "sha256": "998275994aca653fb9baca29ea1aca34610427d7f88474baa7534d657f85c63b"
+    },
+    {
+      "library": "A",
+      "name": "186_10.1016_j.jcis.2015.09.042.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\186_10.1016_j.jcis.2015.09.042.pdf",
+      "sha256": "02f5236faa982e7d7b554968344efd15423daf0fb5e82e7e99c8d00fc3ee7221"
+    },
+    {
+      "library": "A",
+      "name": "187_10.1021_acs.jpcb.6b03763.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\187_10.1021_acs.jpcb.6b03763.pdf",
+      "sha256": "cadbef653387f6421881bf594296f54bb1674016e211fd8f148064e2d56f924a"
+    },
+    {
+      "library": "A",
+      "name": "188_10.1016_j.molliq.2019.112104.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\188_10.1016_j.molliq.2019.112104.pdf",
+      "sha256": "c6eaa6dfa43a70dee786b94f09c9800f1f98873f9c75ccd0589f98fd331a1c36"
+    },
+    {
+      "library": "A",
+      "name": "189_10.1016_j.jcis.2023.09.038.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\189_10.1016_j.jcis.2023.09.038.pdf",
+      "sha256": "e945001f15804f99a2e38b439e5c163a804c01ff1c803ca94c28c6dfc273b8bc"
+    },
+    {
+      "library": "A",
+      "name": "190_10.1016_j.colsurfa.2024.133165.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\190_10.1016_j.colsurfa.2024.133165.pdf",
+      "sha256": "b0de26252f069b588c731d6d7e1e7811c695828aa533a0ea70abe3fa3dfee5e7"
+    },
+    {
+      "library": "A",
+      "name": "191_10.1021_la0346346.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\191_10.1021_la0346346.pdf",
+      "sha256": "ee18b5a5b1360b8c5684ed769b0fdb94005df04043079678a4bfd99af72e5b36"
+    },
+    {
+      "library": "A",
+      "name": "192_10.1021_acsomega.0c06094.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\192_10.1021_acsomega.0c06094.pdf",
+      "sha256": "77023a779413ddcccc280669593ad36a4b1c3a0df70d5e12defa2fb3e0a04811"
+    },
+    {
+      "library": "A",
+      "name": "193_10.1063_5.0336335.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\193_10.1063_5.0336335.pdf",
+      "sha256": "72a751297f70cd247a65722d993a22812d69c9f25ac9559b9c37d54786631293"
+    },
+    {
+      "library": "A",
+      "name": "194_10.26434_chemrxiv.10060262.v1.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\194_10.26434_chemrxiv.10060262.v1.pdf",
+      "sha256": "2880c5f7df23e8079f2a5d2c182e7f46221697c1c522f65aae058d50a0aedf87"
+    },
+    {
+      "library": "A",
+      "name": "195_10.1021_acs.langmuir.0c02476.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\195_10.1021_acs.langmuir.0c02476.pdf",
+      "sha256": "a6e6a9a938bbb23e340a599b6d35562ac2db70862dd98d11bbd8265a5c975ebc"
+    },
+    {
+      "library": "A",
+      "name": "196_10.1021_acsami.4c22622.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\196_10.1021_acsami.4c22622.pdf",
+      "sha256": "7b6cddce1cdb0f88f8a7e590f6676081258f46287ef7c3f7e40228356ccfe609"
+    },
+    {
+      "library": "A",
+      "name": "197_10.1016_j.jcp.2023.112476.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\197_10.1016_j.jcp.2023.112476.pdf",
+      "sha256": "6d679e1b48f5df2b8f241de5518722057a809ecc399c11b1e6d081ee96f6704f"
+    },
+    {
+      "library": "A",
+      "name": "198_10.1038_ncomms15701.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\198_10.1038_ncomms15701.pdf",
+      "sha256": "3ec60901e93dd724e2a3bfc8fbf8f3206b4abde43fbff3b883bc86f9f75d5bc9"
+    },
+    {
+      "library": "A",
+      "name": "199_10.1021_acsomega.3c00401.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\199_10.1021_acsomega.3c00401.pdf",
+      "sha256": "80690ad57be3455932f433b2245558dfef3b165c19059c87b4adb85a0bfe2714"
+    },
+    {
+      "library": "A",
+      "name": "200_10.3390_app11020524.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\200_10.3390_app11020524.pdf",
+      "sha256": "f409536be4553d468cc5d9f01117fe3fc7ce8520565a5fe0964d992e7e6363ae"
+    },
+    {
+      "library": "A",
+      "name": "201_10.1016_j.molliq.2020.112772.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\201_10.1016_j.molliq.2020.112772.pdf",
+      "sha256": "6a75bd1cdbedbedd11b7ff4bc7551c640fa960262a0f3ed7ab4321429fac08c2"
+    },
+    {
+      "library": "A",
+      "name": "202_10.3390_polym11091513.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\202_10.3390_polym11091513.pdf",
+      "sha256": "f336ed1a6c0340d0989e97aa101449e73d05d1cd906545ae6c5a139dc30340dd"
+    },
+    {
+      "library": "A",
+      "name": "203_10.1016_j.ptlrs.2018.09.001.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\203_10.1016_j.ptlrs.2018.09.001.pdf",
+      "sha256": "1e7fb21c85d1caedb10827db663de0b7136860acc96d4c7b132242935bd896b4"
+    },
+    {
+      "library": "A",
+      "name": "204_10.1016_j.molliq.2024.126304.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\204_10.1016_j.molliq.2024.126304.pdf",
+      "sha256": "77d9d97ec96a58ed9d39a07d5a7ebec603977b87e5771ffe03b31a0ce4a3d5e1"
+    },
+    {
+      "library": "A",
+      "name": "205_10.1016_j.ptlrs.2023.11.002.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\205_10.1016_j.ptlrs.2023.11.002.pdf",
+      "sha256": "bf24912b775fa10497536d4113ccb04db7056040fd43e00b0048da491909bf9e"
+    },
+    {
+      "library": "A",
+      "name": "206_10.3390_molecules29133230.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\206_10.3390_molecules29133230.pdf",
+      "sha256": "65eb78182af4ab431387ddfac0c1a7ff5b6c1654e781e4b02dab767e7b2d30ab"
+    },
+    {
+      "library": "A",
+      "name": "207_10.1155_2017_2473175.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\207_10.1155_2017_2473175.pdf",
+      "sha256": "2ac090d85fff25ead292e67fad71d9f987a35e4deea781eb0e4186d9cff57449"
+    },
+    {
+      "library": "A",
+      "name": "209_10.1016_j.fuel.2020.118138.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\209_10.1016_j.fuel.2020.118138.pdf",
+      "sha256": "c4dda36f0387c89e52c6b2df5e891ce25f084e8c761fc3118b35f41546b3232b"
+    },
+    {
+      "library": "A",
+      "name": "210_10.1016_j.colsurfa.2021.127731.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\210_10.1016_j.colsurfa.2021.127731.pdf",
+      "sha256": "eb81c09fa1d5bab36dfd2bd17ac7725e7339abd231cf29f97fcfd901c0d94a68"
+    },
+    {
+      "library": "A",
+      "name": "211_10.1021_acsami.2c18762.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\211_10.1021_acsami.2c18762.pdf",
+      "sha256": "c50ff27f9e96d0a1627117499f4de36f4ab4950a6de7f58cb4faca1c713858a9"
+    },
+    {
+      "library": "A",
+      "name": "212_10.2118_198574-pa.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\212_10.2118_198574-pa.pdf",
+      "sha256": "ad9a23119e26c3a854ea83ed65b94885b96b9ead64d95428a8ef31c8b2cec834"
+    },
+    {
+      "library": "A",
+      "name": "213_10.1021_acs.langmuir.6c01415.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\213_10.1021_acs.langmuir.6c01415.pdf",
+      "sha256": "2bc68bc9dec44cda6579f1bf8d6cf11dd835c03c565ea7dd889ad76460eebbf4"
+    },
+    {
+      "library": "A",
+      "name": "214_10.3390_coatings10040397.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\214_10.3390_coatings10040397.pdf",
+      "sha256": "e0f6d17e8514b14663a96362eef69ce22e19b4ff2b539ed204ac4a87a6354846"
+    },
+    {
+      "library": "A",
+      "name": "215_10.1016_j.colsurfa.2017.10.011.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\215_10.1016_j.colsurfa.2017.10.011.pdf",
+      "sha256": "4146b7161d4cd96e0de547d89eee8dc458cb9e00dccd03a0b379e1f099a05cec"
+    },
+    {
+      "library": "A",
+      "name": "216_10.1016_j.petrol.2018.07.030.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\216_10.1016_j.petrol.2018.07.030.pdf",
+      "sha256": "91289a0ad3f333cecca49ad04a0811f8c927a9425fed125ee2c4b25e577be002"
+    },
+    {
+      "library": "A",
+      "name": "217_10.1021_acs.langmuir.5c01946.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\217_10.1021_acs.langmuir.5c01946.pdf",
+      "sha256": "2a0eb93e87f4d968cd3cfa94f3c1a4ec35b818e8f83a6b931c32ffcaadf9321f"
+    },
+    {
+      "library": "A",
+      "name": "218_10.1016_j.molliq.2020.114661.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\218_10.1016_j.molliq.2020.114661.pdf",
+      "sha256": "71023472bb66b43828a3bb0e49db989953da4499ec4ea63615dec93369b416ce"
+    },
+    {
+      "library": "A",
+      "name": "219_10.1016_j.fuel.2022.123266.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\219_10.1016_j.fuel.2022.123266.pdf",
+      "sha256": "6abeb068e3e040576c445da2cb0af7a63fb3fce71eb93bc55d7f7f507e9f5a5d"
+    },
+    {
+      "library": "A",
+      "name": "220_10.1021_acs.langmuir.1c01753.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\220_10.1021_acs.langmuir.1c01753.pdf",
+      "sha256": "351070a8e68b8a6391e38ba36ed4d760fffd37d9602b6fb2913a4a33271087cf"
+    },
+    {
+      "library": "A",
+      "name": "221_10.1021_acs.langmuir.5c00229.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\221_10.1021_acs.langmuir.5c00229.pdf",
+      "sha256": "eb3b2b325c63efe0069cef40614177c6bc83300e1095d511c94b1dfb4144c8f8"
+    },
+    {
+      "library": "A",
+      "name": "222_10.1021_acsomega.0c00769.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\222_10.1021_acsomega.0c00769.pdf",
+      "sha256": "d39a1dc36059d9465937866f4df521cc324a9b3b44974f53bdfd9669e8e4522a"
+    },
+    {
+      "library": "A",
+      "name": "223_10.1016_j.colsurfa.2016.07.081.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\223_10.1016_j.colsurfa.2016.07.081.pdf",
+      "sha256": "ce1692103de618b506b53391d80020dbdf25e5e4ed28e46f721d61e42db44225"
+    },
+    {
+      "library": "A",
+      "name": "224_10.1021_acsomega.3c05486.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\224_10.1021_acsomega.3c05486.pdf",
+      "sha256": "d11f23534df47670a8ee8d1407e64a33ec4f644b0d5f6bc8190eb0f615cb726b"
+    },
+    {
+      "library": "A",
+      "name": "225_10.1021_acs.langmuir.4c02210.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\225_10.1021_acs.langmuir.4c02210.pdf",
+      "sha256": "b0f37786e769b69db86d4f1e0f3b5113ce61db6cbb1bc6b735ea2333558732de"
+    },
+    {
+      "library": "A",
+      "name": "226_10.1021_acs.langmuir.0c02234.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\226_10.1021_acs.langmuir.0c02234.pdf",
+      "sha256": "8882d28ba828e7c2bbc16227e919f4ed4f75be5f2ad893c4ae44cf3db2e5c1bf"
+    },
+    {
+      "library": "A",
+      "name": "227_10.1029_2020jc016896.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\227_10.1029_2020jc016896.pdf",
+      "sha256": "549bb2484196fa64ba73fd38fd19a456933f16243727b59cdbac2ef189d65555"
+    },
+    {
+      "library": "A",
+      "name": "228_10.3390_polym12102241.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\228_10.3390_polym12102241.pdf",
+      "sha256": "4553471a4b43fd8958045140425a796a19bcb49ed47f8d209bcfb79388d9d2f3"
+    },
+    {
+      "library": "A",
+      "name": "229_10.1016_j.petsci.2025.03.032.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\229_10.1016_j.petsci.2025.03.032.pdf",
+      "sha256": "74bcfc1f099f754ecf2e3ac73ed29472750552a4bcca7b256bd4f455f58fc417"
+    },
+    {
+      "library": "A",
+      "name": "230_10.1080_10916466.2024.2442505.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\230_10.1080_10916466.2024.2442505.pdf",
+      "sha256": "51686b42f6d80b22e82078ef16368ddb1bc6caf321e5e8ae6b88d1d3b63a236b"
+    },
+    {
+      "library": "A",
+      "name": "231_10.1016_j.ces.2018.05.033.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\231_10.1016_j.ces.2018.05.033.pdf",
+      "sha256": "c7180795eaa938479a63333790e250487493b449b5df51c18fba28547000d675"
+    },
+    {
+      "library": "A",
+      "name": "232_10.1021_acsomega.6c00314.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\232_10.1021_acsomega.6c00314.pdf",
+      "sha256": "9d15c636bec9e00383de760b44df74b343400dded1ebebb2a4686c118f47a90f"
+    },
+    {
+      "library": "A",
+      "name": "233_10.1021_acs.iecr.7b01770.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\233_10.1021_acs.iecr.7b01770.pdf",
+      "sha256": "8de155c9f73d2ca7a44464fe5c79b9dc4d798718b06a0e718f9231256ee1272d"
+    },
+    {
+      "library": "A",
+      "name": "234_10.11648_j.ijfmts.20180401.11.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\234_10.11648_j.ijfmts.20180401.11.pdf",
+      "sha256": "c42b9113aa2ba176c865626bd3875865394ed6fdf6cedab928a1f284bf575c76"
+    },
+    {
+      "library": "A",
+      "name": "235_10.1088_1755-1315_631_1_012073.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\235_10.1088_1755-1315_631_1_012073.pdf",
+      "sha256": "bc5bf98ae9d1482ee76c8114e31e490a782ff8636dafa4bd3763de81ca7399db"
+    },
+    {
+      "library": "A",
+      "name": "236_10.1016_j.molliq.2024.126312.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\236_10.1016_j.molliq.2024.126312.pdf",
+      "sha256": "8d3c4ed1ddbfe06b87c73ffe327414c68d9992d19f94e2d7d803bda62d3c7d5b"
+    },
+    {
+      "library": "A",
+      "name": "237_10.1515_chem-2015-0009.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\237_10.1515_chem-2015-0009.pdf",
+      "sha256": "f5f3793256439766e6f29a10cfe034a5c406e78e845233bad283dacf513148b7"
+    },
+    {
+      "library": "A",
+      "name": "238_10.2516_ogst_2019007.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\238_10.2516_ogst_2019007.pdf",
+      "sha256": "9a629eea25ea40b48bbd676057d3889007cfdd4f5f07060ee787bfb10d808f30"
+    },
+    {
+      "library": "A",
+      "name": "239_10.1021_acs.energyfuels.0c03302.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\239_10.1021_acs.energyfuels.0c03302.pdf",
+      "sha256": "862c9fe8f36c18327f26938b0f13508af2fe7d528afc8cd6f9aaab56e591dc4c"
+    },
+    {
+      "library": "A",
+      "name": "240_10.1007_s11483-019-09617-8.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\240_10.1007_s11483-019-09617-8.pdf",
+      "sha256": "22d48c9f6b39f90ec9924962d7f5b5ceaa60c820141047a015c44f105befea09"
+    },
+    {
+      "library": "A",
+      "name": "241_10.1017_jfm.2026.11959.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\241_10.1017_jfm.2026.11959.pdf",
+      "sha256": "781f62ed27e2e1a9627ae4074eabd25dc075e97a49e116e6a095b04b12819525"
+    },
+    {
+      "library": "A",
+      "name": "242_10.1016_j.cej.2020.124075.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\242_10.1016_j.cej.2020.124075.pdf",
+      "sha256": "a5c57a12d78b3e645298598f47d135998e7bcbf987b609d4a5ee5609dbff6722"
+    },
+    {
+      "library": "A",
+      "name": "243_10.1021_acs.energyfuels.2c00557.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\243_10.1021_acs.energyfuels.2c00557.pdf",
+      "sha256": "a819531bfd59b427b4da465dc515ae7c3b4579bf9a92837bef12ac84fd946e19"
+    },
+    {
+      "library": "A",
+      "name": "244_10.1016_j.colsurfa.2005.06.056.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\244_10.1016_j.colsurfa.2005.06.056.pdf",
+      "sha256": "4992a72cd0c0dccf16effdcb74048851312f87c77986fcae5c17984875cd6e6d"
+    },
+    {
+      "library": "A",
+      "name": "245_10.1021_acs.langmuir.2c01159.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\245_10.1021_acs.langmuir.2c01159.pdf",
+      "sha256": "86d7c8da6f492c3d5eae37e59723da83a179136bed435cbc16c3dec08dc1e5d6"
+    },
+    {
+      "library": "A",
+      "name": "246_10.1038_s41598-024-51597-4.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\246_10.1038_s41598-024-51597-4.pdf",
+      "sha256": "227c2539f87d601919d9b98b42e199b35226efc03fe2532b2504307f1fa809e7"
+    },
+    {
+      "library": "A",
+      "name": "247_10.1016_j.ijmultiphaseflow.2017.09.004.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\247_10.1016_j.ijmultiphaseflow.2017.09.004.pdf",
+      "sha256": "223c03863682e42ee73ba86402c0881ffe3307fb2bcc0b03c4f46d7ecd2c6a9b"
+    },
+    {
+      "library": "A",
+      "name": "248_10.58915_ijneam.v17ijune.834.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\248_10.58915_ijneam.v17ijune.834.pdf",
+      "sha256": "93ca72945f03cf6f4c573d2e8d4dbdf4f2d304ec374b7641635f9ecd78a6b260"
+    },
+    {
+      "library": "A",
+      "name": "249_10.1021_acs.energyfuels.1c00589.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\249_10.1021_acs.energyfuels.1c00589.pdf",
+      "sha256": "3e3e42583525c2f6401abcf218254a1cff2111c0e7697cc99f9c3b1084ca3dc4"
+    },
+    {
+      "library": "A",
+      "name": "250_10.1126_science.abj3007.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\250_10.1126_science.abj3007.pdf",
+      "sha256": "e01669c29233ba431b6d34778f0243386c30f55cdaeba94c385c4c6d47fc1b70"
+    },
+    {
+      "library": "A",
+      "name": "251_10.1080_01932690903167475.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\251_10.1080_01932690903167475.pdf",
+      "sha256": "677a60af8735ba321af79c397611a84a0e9d73b54938fbbea2a2e00bb0a77f89"
+    },
+    {
+      "library": "A",
+      "name": "252_10.1038_s41598-024-76048-y.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\252_10.1038_s41598-024-76048-y.pdf",
+      "sha256": "48d2d1d73c4aeb293a9c7e4c50c628e565acb3a2acf7f57b907c2a9ddbedf138"
+    },
+    {
+      "library": "A",
+      "name": "253_10.1038_s41598-019-42505-2.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\253_10.1038_s41598-019-42505-2.pdf",
+      "sha256": "fee14088d19360bb5ad8fae19d9b921e9feec0cbe572899682d9f130c88be725"
+    },
+    {
+      "library": "A",
+      "name": "254_10.1080_10916466.2018.1476530.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\254_10.1080_10916466.2018.1476530.pdf",
+      "sha256": "824f0b2ecd007ade73e41d851f40dbded541e4f71c3136dea8b87cb4b109b500"
+    },
+    {
+      "library": "A",
+      "name": "255_10.1021_la503049m.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\255_10.1021_la503049m.pdf",
+      "sha256": "968b60c435dc0057ad3c4b12fd3c0ca96d510a5cf5d9710a4f38d9b98fba237b"
+    },
+    {
+      "library": "A",
+      "name": "256_10.1016_j.jiec.2016.01.025.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\256_10.1016_j.jiec.2016.01.025.pdf",
+      "sha256": "25afaa34e1e9fa96d3168ca45b54deaf1f3d50efabb1de559a379e6c424920e9"
+    },
+    {
+      "library": "A",
+      "name": "257_10.1021_acs.energyfuels.2c00966.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\257_10.1021_acs.energyfuels.2c00966.pdf",
+      "sha256": "f0199f0a985695f89d4fe6d58fef178b61c49fb37f7c90371ffaddaa588102fb"
+    },
+    {
+      "library": "A",
+      "name": "258_10.1038_s41586-025-08702-y.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\258_10.1038_s41586-025-08702-y.pdf",
+      "sha256": "99aee7bfc21cbbf8b18ced90072190e784adedcb03a3f9d6cc8810b122ac673a"
+    },
+    {
+      "library": "A",
+      "name": "260_10.1021_acs.langmuir.6b02306.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\260_10.1021_acs.langmuir.6b02306.pdf",
+      "sha256": "371bbf4ea6810f37df1275c9fa0c0937f2d7936722ee22de7b9d1e66af4761bf"
+    },
+    {
+      "library": "A",
+      "name": "261_10.1021_acs.langmuir.9b02253.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\261_10.1021_acs.langmuir.9b02253.pdf",
+      "sha256": "324bfe9bee9110c4aa541cf4c8ab5c0539047a5963cb405b7f5907ccbdb1f826"
+    },
+    {
+      "library": "A",
+      "name": "262_10.3390_colloids2030030.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\262_10.3390_colloids2030030.pdf",
+      "sha256": "120103cd018df5fa9df5d89194a49be883561ad2590708ccf03a87b79d538d43"
+    },
+    {
+      "library": "A",
+      "name": "263_10.1021_acs.langmuir.5b02146.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\263_10.1021_acs.langmuir.5b02146.pdf",
+      "sha256": "0d493f3c994e47ecd74e2ee508c796bf1ec0a7c1b9e5c990c59a7556159f9d4d"
+    },
+    {
+      "library": "A",
+      "name": "264_10.1021_acs.langmuir.8b00684.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\264_10.1021_acs.langmuir.8b00684.pdf",
+      "sha256": "c27d81e82369d311d3a985b9a67827191616679ae660e292a3036f05a6ce3c66"
+    },
+    {
+      "library": "A",
+      "name": "265_10.1016_j.molliq.2020.114906.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\265_10.1016_j.molliq.2020.114906.pdf",
+      "sha256": "78bb8abc165d2be02f13c7884fac4c8c8736edb7fff55a0fa8e50b7c9a6d90f0"
+    },
+    {
+      "library": "A",
+      "name": "266_10.1021_acs.langmuir.6b03910.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\266_10.1021_acs.langmuir.6b03910.pdf",
+      "sha256": "0b7d073d8f091880f4cae403e14e2511b33a7e664c9b3155b692031b534ea59c"
+    },
+    {
+      "library": "A",
+      "name": "267_10.1080_00986445.2020.1758678.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\267_10.1080_00986445.2020.1758678.pdf",
+      "sha256": "ad493fca4cb88222520cc20b80d21b08b7194799c4bc5a5a654574fb7492fda8"
+    },
+    {
+      "library": "A",
+      "name": "268_10.1016_j.petrol.2017.12.061.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\268_10.1016_j.petrol.2017.12.061.pdf",
+      "sha256": "5d1f18c9e64ec881c2d789def77cc0b3440850db1c23c9e82a5caee8bf06384b"
+    },
+    {
+      "library": "A",
+      "name": "269_10.1002_app.41337.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\269_10.1002_app.41337.pdf",
+      "sha256": "662b46b6cb27f6f44b81883465be1417c709cff71d137d57add08aa60beae27c"
+    },
+    {
+      "library": "A",
+      "name": "271_10.1080_10916466.2022.2029486.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\271_10.1080_10916466.2022.2029486.pdf",
+      "sha256": "7226922e62ea4a0f8086f6a1909a282496bc3ee64aee8d027567c4e08ef264c0"
+    },
+    {
+      "library": "A",
+      "name": "272_10.1021_acsomega.8b00102.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\272_10.1021_acsomega.8b00102.pdf",
+      "sha256": "100c6ce8351c3c5c256ea2c3c3dfd809241ca2aba7eff2687b04e4f5333cf684"
+    },
+    {
+      "library": "A",
+      "name": "273_10.1016_j.crfs.2025.101270.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\273_10.1016_j.crfs.2025.101270.pdf",
+      "sha256": "56450454e2bf5cb9e3098c2c158b985c37172f9f0682cce298792459dc5dcc17"
+    },
+    {
+      "library": "A",
+      "name": "274_10.1016_j.molliq.2016.04.013.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\274_10.1016_j.molliq.2016.04.013.pdf",
+      "sha256": "d565d2bae1dfa02acf3cd33438340078a381c934a122d6ea892313b316e52e59"
+    },
+    {
+      "library": "A",
+      "name": "275_10.1016_j.powtec.2020.06.033.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\275_10.1016_j.powtec.2020.06.033.pdf",
+      "sha256": "7fb9c0be83a7396b49cdad07476ea343fd9f268a35718681512553392cca5dde"
+    },
+    {
+      "library": "A",
+      "name": "276_10.4028_p-y8fry2.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\276_10.4028_p-y8fry2.pdf",
+      "sha256": "e0b2f1fccb383a29a50341c448af1327cc520d65652150436e16c743d9a40b2b"
+    },
+    {
+      "library": "A",
+      "name": "277_10.1016_j.petrol.2021.109978.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\277_10.1016_j.petrol.2021.109978.pdf",
+      "sha256": "d75f7fc9aceee347d378172b3a4cd4ae87a0a4d4850c8e478f3dabfede5c542d"
+    },
+    {
+      "library": "A",
+      "name": "278_10.3390_pr9111887.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\278_10.3390_pr9111887.pdf",
+      "sha256": "485d62b6dd09a49dbbb0b86b9358e24562996f877ba0b24a04232446d3f3ce1b"
+    },
+    {
+      "library": "A",
+      "name": "279_10.1021_acs.jpcb.5c02793.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\279_10.1021_acs.jpcb.5c02793.pdf",
+      "sha256": "ced568cce90a9bdab61aabfc911922223f926101cfc922dd039ffabec6cd22e5"
+    },
+    {
+      "library": "A",
+      "name": "280_10.1002_cphc.202300062.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\280_10.1002_cphc.202300062.pdf",
+      "sha256": "d55cd47a53e8f63370f69e0b6c48a601488b60be153a71c657cf480b68685057"
+    },
+    {
+      "library": "A",
+      "name": "281_10.3390_molecules28052276.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\281_10.3390_molecules28052276.pdf",
+      "sha256": "ca10921e905a13680df49fb9b8654572f89cd66f82de15e2c5a0df24d2d7ea73"
+    },
+    {
+      "library": "A",
+      "name": "282_10.1016_j.molstruc.2013.07.049.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\282_10.1016_j.molstruc.2013.07.049.pdf",
+      "sha256": "46cb8cc1130095e46c8d842627c2534e84c5de917f7bc9b986ef687f12b07467"
+    },
+    {
+      "library": "A",
+      "name": "283_10.1021_acs.langmuir.5c01250.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\283_10.1021_acs.langmuir.5c01250.pdf",
+      "sha256": "f0c7b4735a5f167b278969b1d32b95a57dbb187b0f403d532ad638d02a4b3b26"
+    },
+    {
+      "library": "A",
+      "name": "284_10.6023_a19100364.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\284_10.6023_a19100364.pdf",
+      "sha256": "2308672336665b602b86fc0771479dd82b77b40080197b79a5b56e442da3f4cc"
+    },
+    {
+      "library": "A",
+      "name": "285_10.1016_j.petsci.2021.11.021.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\285_10.1016_j.petsci.2021.11.021.pdf",
+      "sha256": "dd76554f150aeaaf5715b12e586d03cbb49b56520545e8fabb99c0732eb5266b"
+    },
+    {
+      "library": "A",
+      "name": "286_10.26434_chemrxiv.13426886.v1.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\286_10.26434_chemrxiv.13426886.v1.pdf",
+      "sha256": "917e5c7ec1a1e411e4f194d03da010b7a554b45ad59dbc72c49ff601a458b771"
+    },
+    {
+      "library": "A",
+      "name": "287_10.1109_tim.2022.3170986.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\287_10.1109_tim.2022.3170986.pdf",
+      "sha256": "3d7084bbe4d8ea37552a637f6a6887bc9197bf9dad59c409ec0a63964c14a2ee"
+    },
+    {
+      "library": "A",
+      "name": "288_10.1002_jsde.70050.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\288_10.1002_jsde.70050.pdf",
+      "sha256": "24dd5b04b0b9b69971877a188f857a18454b8e2118a9ec170a20790c8665b823"
+    },
+    {
+      "library": "A",
+      "name": "289_10.1021_jp109234u.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\289_10.1021_jp109234u.pdf",
+      "sha256": "efcb2e4220e68908b1085daf3cb46bcf23ec8a817ca36ebfc917bb1312b6f404"
+    },
+    {
+      "library": "A",
+      "name": "290_10.1021_acs.jpcc.8b08735.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\290_10.1021_acs.jpcc.8b08735.pdf",
+      "sha256": "096f10392647f1f1103e1c88be0ccf0b0259779d7d7c26232924ca5d8ad3d7a2"
+    },
+    {
+      "library": "A",
+      "name": "291_10.1080_01932691.2012.731637.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\291_10.1080_01932691.2012.731637.pdf",
+      "sha256": "3955183525f805cb5e11c8878a21e93a7544bd3ad13af139f443e79a1b03f9f1"
+    },
+    {
+      "library": "A",
+      "name": "292_10.1021_acs.energyfuels.7b00353.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\292_10.1021_acs.energyfuels.7b00353.pdf",
+      "sha256": "48b4f4c9e3e298106005be289c2473b8dcc14ea72bfa6c795f29ef0be2862135"
+    },
+    {
+      "library": "A",
+      "name": "293_10.1021_acs.langmuir.8b01311.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\293_10.1021_acs.langmuir.8b01311.pdf",
+      "sha256": "037648cc7d03e7f7337a62c5c6e6f53fb187642330d6ecc936b431acc2093115"
+    },
+    {
+      "library": "A",
+      "name": "294_10.1016_j.jcis.2019.04.002.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\294_10.1016_j.jcis.2019.04.002.pdf",
+      "sha256": "302a36d80b1c9f89411145396a797d4eca2bb61351e6570a62c7a59bc6d8384b"
+    },
+    {
+      "library": "A",
+      "name": "295_10.1039_b718427c.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\295_10.1039_b718427c.pdf",
+      "sha256": "a89130803c7a55686afffb8f7006e4eee532858d4bb6d9eb2da95c5667eefa9c"
+    },
+    {
+      "library": "A",
+      "name": "296_10.1021_acs.jpcb.6c01590.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\296_10.1021_acs.jpcb.6c01590.pdf",
+      "sha256": "328cbfe43411f2073d15ace31d11dc1270693c2c2e8f54ed0efaaaa5bf1d5ae1"
+    },
+    {
+      "library": "A",
+      "name": "297_10.1209_epl_i2003-00607-5.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\Nature communication 代码提交\\9.1-第一次返修\\问题3：LLM\\A3OF-main\\Multi-agent workflow\\9.21修改好的agentupdated\\papers\\02_统一界面张力_297篇\\297_10.1209_epl_i2003-00607-5.pdf",
+      "sha256": "3b86f5103cbca3ca2a638423813a8d344053ecdc61716b60144ce019537243bd"
+    },
+    {
+      "library": "B",
+      "name": "P1_75分_Livadaru2006_Role.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P1_75分_Livadaru2006_Role.pdf",
+      "sha256": "38877b7b4ec107fb8ccace6b1e0d12c4b65be4e853c6eff38c8d286895303e1d"
+    },
+    {
+      "library": "B",
+      "name": "P2_75分_Guzowski2019_Particle.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P2_75分_Guzowski2019_Particle.pdf",
+      "sha256": "534be2dd9de4f432943d8fb15241696e7ccb4643ce6ff577df09d25c34e728fa"
+    },
+    {
+      "library": "B",
+      "name": "P3_74分_Magnetic_Janus_Particles.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P3_74分_Magnetic_Janus_Particles.pdf",
+      "sha256": "ad17c27d223ddbffcf5302568a07989054bc51d98780d22e4f65451e3cf77c90"
+    },
+    {
+      "library": "B",
+      "name": "P4_74分_Melle2005_Pickering.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P4_74分_Melle2005_Pickering.pdf",
+      "sha256": "86a45e466a8d8272680f7a21dffddd6dc223ce5972c41feb76f6581d756911b1"
+    },
+    {
+      "library": "B",
+      "name": "P5_72分_Ashby2004_Bridging.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P5_72分_Ashby2004_Bridging.pdf",
+      "sha256": "f63b2944eb59d6d165ffdd24977b7d3392390170ae8ee42dddd82c8438d888ff"
+    },
+    {
+      "library": "B",
+      "name": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "source_path": "C:\\Users\\Hans\\Desktop\\界面穿越_前五名含并列_6篇PDF\\P6_72分_Motion_of_magnetic_motors.pdf",
+      "sha256": "2739152fd4197898e8a512ca17126f3f64df7346bb667b4997d675d788297d71"
+    }
+  ],
+  "manuscript_count": 296,
+  "count_discrepancy_requires_review": true
+}

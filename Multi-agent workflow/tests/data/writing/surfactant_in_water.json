@@ -1,0 +1,2185 @@
+{
+  "facts": [
+    {
+      "id": "F0001",
+      "claim": "increasing surfactant concentration leads to a remarkable decrease in IFT before reaching saturation",
+      "conditions": "water/oil interface, before saturation",
+      "entity": "surfactant concentration",
+      "process": "increasing",
+      "source_outcome": "decrease in IFT",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "increasing surfactant concentration leads to a remarkable decrease in IFT"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0002",
+      "claim": "When the surfactant concentration is high near the CMC, excessive molecules form swollen micelles rather than becoming part of the interface",
+      "conditions": "high concentration near CMC",
+      "entity": "ionic or non-ionic surfactant",
+      "process": "form swollen micelles",
+      "source_outcome": "rather than becoming part of the interface",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "excessive surfactant molecules form swollen micelles rather than becoming part of the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0003",
+      "claim": "The IFT is lowest when the length of hydrophobic chains of the anionic surfactant and oil molecules are the same",
+      "conditions": "water/oil/surfactant systems",
+      "entity": "anionic surfactant and oil molecules",
+      "process": "length of hydrophobic chains are the same",
+      "source_outcome": "IFT is lowest",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "The IFT is lowest when the length of hydrophobic chains of the anionic surfactant and oil molecules are the same"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0004",
+      "claim": "IFT in water/oil/surfactant systems decreases in the following order Zwitterionic>anionic>cationic",
+      "conditions": "water/oil/surfactant systems",
+      "entity": "IFT in water/oil/surfactant systems",
+      "process": "decreases",
+      "source_outcome": "Zwitterionic>anionic>cationic",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "IFT in water/oil/surfactant systems decreases in the following order Zwitterionic>anionic>cationic"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0005",
+      "claim": "The distribution of ionic surfactants at the water/oil interface is more uniform and packed than non-ionic surfactants",
+      "conditions": "water/oil interface",
+      "entity": "ionic surfactants",
+      "process": "distribution at the water/oil interface",
+      "source_outcome": "more uniform and packed than non-ionic surfactants",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "The distribution of ionic surfactants at the water/oil interface is more uniform and packed than non-ionic surfac tants"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0006",
+      "claim": "An increase in temperature decreases IFT with and without surfactant",
+      "conditions": "with and without surfactant",
+      "entity": "temperature",
+      "process": "increase",
+      "source_outcome": "decreases IFT",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "An increase in temperature decreases IFT with and without surfactant"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0007",
+      "claim": "Between cationic and anionic surfactants, the latter is more resistant to high temperatures",
+      "conditions": "high temperatures",
+      "entity": "anionic surfactants",
+      "process": "resistant to high temperatures",
+      "source_outcome": "more resistant than cationic",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "Between cationic and anionic surfactants, the latter is more resistant to high temperatures"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0008",
+      "claim": "The performance of non-ionic surfactants is less sensitive to temperature than ionic surfactants",
+      "conditions": "temperature variation",
+      "entity": "non-ionic surfactants",
+      "process": "performance sensitivity to temperature",
+      "source_outcome": "less sensitive than ionic surfactants",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "The performance of non-ionic surfactants is less sensitive to temperature than ionic surfactants"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0009",
+      "claim": "Incorporating inorganic salts improves the arrangements of ionic or non-ionic surfactant molecules at a water/oil interface, which decreases the IFT values",
+      "conditions": "water/oil interface",
+      "entity": "inorganic salts",
+      "process": "incorporating",
+      "source_outcome": "improves arrangements, decreases IFT values",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "Incorporating inorganic salts improves the arrangements of ionic or non-ionic surfactant molecules at a water/oil interface, which decreases the IFT values"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0010",
+      "claim": "there is a point where incorporating more salt can result in an increased IFT in water/oil/ionic surfactant systems",
+      "conditions": "water/oil/ionic surfactant systems",
+      "entity": "salt",
+      "process": "incorporating more",
+      "source_outcome": "increased IFT",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "there is a point where incorporating more salt can result in an increased IFT in water/oil/ionic surfactant systems"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0011",
+      "claim": "Ca2+ has a more significant effect than Na+ on the interfacial behavior of ionic or non-ionic surfactants",
+      "conditions": "ionic or non-ionic surfactants",
+      "entity": "Ca2+",
+      "process": "effect on interfacial behavior",
+      "source_outcome": "more significant than Na+",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "$\\mathsf { C a } ^ { 2 + }$ has a more significant effect than $\\mathrm { N a ^ { + } }$ on the interfacial behavior of ionic or non-ionic surfactants"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0012",
+      "claim": "at interfaces of polar oils, the hydrophobic interactions are reduced and the interfacial free energy is lower",
+      "conditions": "interfaces of polar oils",
+      "entity": "polar oils",
+      "process": "at interfaces",
+      "source_outcome": "hydrophobic interactions reduced, interfacial free energy lower",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "at interfaces of polar oils, the hydrophobic interactions are reduced and the interfacial free energy is lower"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0013",
+      "claim": "With increasing oil polarity, the polar oil molecules compete with the surfactants at the interfaces, resulting in a larger area per molecule",
+      "conditions": "increasing oil polarity",
+      "entity": "oil polarity",
+      "process": "increasing",
+      "source_outcome": "larger area per molecule",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "With increasing oil polarity, the polar oil molecules compete with the surfactants at the interfaces, resulting in a larger area per molecule"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0014",
+      "claim": "the cmc was constant for non-ionic Brij 35 at all interfaces",
+      "conditions": "non-ionic Brij 35, all interfaces",
+      "entity": "cmc",
+      "process": "constant",
+      "source_outcome": "for non-ionic Brij 35 at all interfaces",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "the cmc was constant for non-ionic Brij 35 at all interfaces"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0015",
+      "claim": "for ionic surfactants, the cmc decreased with increased oil solubility in water",
+      "conditions": "ionic surfactants, increased oil solubility in water",
+      "entity": "ionic surfactants",
+      "process": "cmc decreased",
+      "source_outcome": "with increased oil solubility in water",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "for ionic surfactants, the cmc decreased with increased oil solubility in water"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0016",
+      "claim": "The higher interfacial competition of surfactant and polar oil molecules caused the number of adsorbed molecules at the interface to drop",
+      "conditions": "surfactant and polar oil molecules",
+      "entity": "interfacial competition of surfactant and polar oil molecules",
+      "process": "higher",
+      "source_outcome": "number of adsorbed molecules at the interface drops",
+      "evidence_ids": [
+        "R0010"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0010",
+          "quote": "oil molecules caused the number of adsorbed molecules at the interface to drop"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0017",
+      "claim": "the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water",
+      "conditions": "surfactants in water, oil molecules in water",
+      "entity": "critical micelle concentration of surfactants in water",
+      "process": "correlates",
+      "source_outcome": "to the solubility of the oil molecules in water",
+      "evidence_ids": [
+        "R0010"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0010",
+          "quote": "the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0018",
+      "claim": "In Poiseuille flow, the shear caused an unstable oil-water interfacial, resulting in local surfactant concentration increases followed by surfactant desorption into the aqueous phase and micelle production below CMC",
+      "conditions": "Poiseuille flow, immiscible fluids",
+      "entity": "Poiseuille flow",
+      "process": "shear",
+      "source_outcome": "unstable oil-water interfacial, micelle production below CMC",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "In Poiseuille flow, the shear caused an unstable oil-water interfacial, resulting in local surfactant concentration increases followed by surfactant desorption into the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0019",
+      "claim": "The adsorption of surfactants to fluid interfaces is governed by the surfactant concentration in the bulk.",
+      "conditions": "fluid interfaces",
+      "entity": "surfactant concentration",
+      "process": "governs",
+      "source_outcome": "adsorption of surfactants to fluid interfaces",
+      "evidence_ids": [
+        "R0011"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0011",
+          "quote": "The adsorption of surfactants to fluid interfaces is governed by the surfactant concentration in the bulk."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0020",
+      "claim": "The interfacial tension decreases with an increasing surfactant concentration down to the critical micelle concentration.",
+      "conditions": "down to the critical micelle concentration (cmc)",
+      "entity": "surfactant concentration",
+      "process": "decreases",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0011"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0011",
+          "quote": "The interfacial tension decreases with an increasing surfactant concentration down to the critical micelle concentration (cmc)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0021",
+      "claim": "At the cmc, the interfacial tension remains constant, despite an increase in the surfactant concentration and the molecular assembly into micelles.",
+      "conditions": "At the cmc",
+      "entity": "surfactant concentration",
+      "process": "remains constant",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0011"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0011",
+          "quote": "At the cmc, the interfacial tension remains constant, despite an increase in the surfactant concentration and the molecular assembly into micelles."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0022",
+      "claim": "Combinations of surfactants yield lower interfacial tensions than either component alone.",
+      "conditions": "mixed surfactant systems",
+      "entity": "combinations of surfactants",
+      "process": "yield",
+      "source_outcome": "lower interfacial tensions",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "combinations of surfactants yield lower interfacial tensions than either component alone."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0023",
+      "claim": "Simulations of DDAO and SDS systems demonstrate a lower interfacial tension than the corresponding pure surfactants.",
+      "conditions": "simulations",
+      "entity": "DDAO and SDS systems",
+      "process": "demonstrate",
+      "source_outcome": "lower interfacial tension",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "simulations of DDAO and SDS systems demonstrate a lower interfacial tension than the corresponding pure surfactants."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0024",
+      "claim": "The interfacial adsorption capacity of SDBS is higher than that of CTAB.",
+      "conditions": "different temperatures",
+      "entity": "SDBS",
+      "process": "is higher than",
+      "source_outcome": "interfacial adsorption capacity (compared to CTAB)",
+      "evidence_ids": [
+        "R0014"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0014",
+          "quote": "the interfacial adsorption capacity of SDBS is higher than that of CTAB."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0025",
+      "claim": "Both mean surfactant head group densities of CTAB and SDBS are increased with an increase of temperature.",
+      "conditions": "increase of temperature",
+      "entity": "temperature",
+      "process": "increases",
+      "source_outcome": "mean surfactant head group densities",
+      "evidence_ids": [
+        "R0014"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0014",
+          "quote": "both their mean surfactant head group densities are increased with an increase of temperature"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0026",
+      "claim": "The formation of micelles is a spontaneous exothermic process, and the increment in temperature holds up this exothermic process.",
+      "conditions": "increment in temperature",
+      "entity": "temperature",
+      "process": "holds up",
+      "source_outcome": "formation of micelles (spontaneous exothermic process)",
+      "evidence_ids": [
+        "R0014"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0014",
+          "quote": "the formation of micelles is a spontaneous exothermic process, and the increment in temperature holds up this exothermic process."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0027",
+      "claim": "The solubilities of both CTAB and SDBS increase as the temperature rises.",
+      "conditions": "as the temperature rises",
+      "entity": "temperature",
+      "process": "increases",
+      "source_outcome": "solubilities of CTAB and SDBS",
+      "evidence_ids": [
+        "R0014"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0014",
+          "quote": "the solubilities of both CTAB and SDBS increase as the temperature rises."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0028",
+      "claim": "The adsorption capacity of SDBS increases significantly at the temperature from 343 to 358 K.",
+      "conditions": "temperature from 343 to 358 K",
+      "entity": "temperature (343 to 358 K)",
+      "process": "increases significantly",
+      "source_outcome": "adsorption capacity of SDBS",
+      "evidence_ids": [
+        "R0015"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0015",
+          "quote": "S increases signi<sup>fi</sup>cantly at the temperature from 343 to 358 K. It's also a good evidence that SDBS is more resistant to heat.\nRMS end-to-end distance, the statistical average length of su"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0029",
+      "claim": "Interfacial density is a key parameter to measure adsorption capacity.",
+      "conditions": "unknown",
+      "entity": "Interfacial density",
+      "process": "is a key parameter to measure",
+      "source_outcome": "adsorption capacity",
+      "evidence_ids": [
+        "R0016"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0016",
+          "quote": "Interfacial density is a key parameter to measure adsorption capacity."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0030",
+      "claim": "Four kinds of surfactants were used: nonionic CDEA, amphoteric LHSB, anionic SDBS, and cationic DTAB.",
+      "conditions": "Experimental Materials",
+      "entity": "CDEA, LHSB, SDBS, DTAB",
+      "process": "used as surfactants",
+      "source_outcome": "measurement of IFT",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "There were four kinds of surfactants used in this study."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0031",
+      "claim": "Dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than 10 mN/m.",
+      "conditions": "addition of DDA",
+      "entity": "dodecylamine (DDA)",
+      "process": "caused",
+      "source_outcome": "significant decrease in the interfacial tension",
+      "evidence_ids": [
+        "R0019"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0019",
+          "quote": "dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m }"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0032",
+      "claim": "The interfacial tension of the hexadecane/water system was measured to be 49 mN/m.",
+      "conditions": "baseline, natural aqueous phase pH without surfactant",
+      "entity": "hexadecane/water system",
+      "process": "measured to be",
+      "source_outcome": "interfacial tension of 49 mN/m",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "the interfacial tension of the hexade cane/water system was measured to be 49 mN/m"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0033",
+      "claim": "Adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension at natural aqueous phase pH without surfactant.",
+      "conditions": "natural aqueous phase pH without surfactant addition",
+      "entity": "kaolinite (up to 3 wt%)",
+      "process": "did not produce",
+      "source_outcome": "noticeable change in measured interfacial tension",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0034",
+      "claim": "The addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension.",
+      "conditions": "addition of 1 mM PA in organic phase",
+      "entity": "palmitic acid (PA) (1 mM in organic phase)",
+      "process": "caused",
+      "source_outcome": "marginal decrease by 4 mN/m in interfacial tension",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "The addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0035",
+      "claim": "A slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase when 1 mM PA was added.",
+      "conditions": "with 1 mM PA in organic phase",
+      "entity": "kaolinite content",
+      "process": "observed slight increase",
+      "source_outcome": "interfacial tension (with PA present)",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "a slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0036",
+      "claim": "The presence of negatively charged kaolinite particles near the oil/water interface imposes a repulsive force on the anionic surfactant near the interface.",
+      "conditions": "in suspension near oil/water interface",
+      "entity": "negatively charged kaolinite particles",
+      "process": "imposes",
+      "source_outcome": "repulsive force on anionic surfactant",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "the presence of neg atively charged kaolinite particles near the oil/water interface in suspension imposes a repulsive force on the anionic surfactant near the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0037",
+      "claim": "The measured interfacial tension decreased with increasing kaolinite content in the aqueous phase when cationic DDA was added.",
+      "conditions": "with cationic DDA",
+      "entity": "kaolinite content",
+      "process": "decreased",
+      "source_outcome": "measured interfacial tension (with DDA present)",
+      "evidence_ids": [
+        "R0020"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0020",
+          "quote": "the measured interfacial tension decreased with increasing kaolinite content in the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0038",
+      "claim": "Negatively charged kaolinite particles were attracted toward a positively charged interface due to DDA adsorption.",
+      "conditions": "oil/water interface, DDA adsorption",
+      "entity": "negatively charged kaolinite particles, positively charged interface, DDA",
+      "process": "attraction",
+      "source_outcome": "accumulation near interface",
+      "evidence_ids": [
+        "R0022"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0022",
+          "quote": "neg atively charged kaolinite particles were attracted toward a positively charged interface due to the DDA adsorption"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0039",
+      "claim": "Interfacial tension decreased with increasing kaolinite content in the aqueous phase.",
+      "conditions": "aqueous phase, cationic surfactant",
+      "entity": "interfacial tension, kaolinite content",
+      "process": "decrease",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0022"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0022",
+          "quote": "l tension decreased with increasing kaolinite content in the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0040",
+      "claim": "The long-range electric field of negatively charged kaolinite particles attracted positively charged surfactant ions toward the interface, enhancing their adsorption.",
+      "conditions": "aqueous phase, oil-water interface",
+      "entity": "long-range electric field, negatively charged kaolinite particles, positively charged surfactant ions",
+      "process": "attraction",
+      "source_outcome": "surfactant adsorption",
+      "evidence_ids": [
+        "R0025"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0025",
+          "quote": "ong-range electric field of the negatively charged kaolinite particles in the aqueous phase attracted positively charged surfactant ions toward the interface, thereby enhancing their adsorption at the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0041",
+      "claim": "Neutralization of interfacial charge minimizes electrostatic repulsion among adsorbed surfactant head groups, contributing to increased adsorption and further reduction in interfacial tension.",
+      "conditions": "oil-water interface",
+      "entity": "interfacial charge, surfactant head groups",
+      "process": "neutralization, minimization of repulsion",
+      "source_outcome": "surfactant adsorption, interfacial tension",
+      "evidence_ids": [
+        "R0022"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0022",
+          "quote": "resultant neutralization of interfacial charge minimizes electrostatic repulsion among the adsorbed surfactant head groups, contributing to an increased adsorption of surfactant molecules at the interface and hence a further reduction in the interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0042",
+      "claim": "Negatively charged kaolinite particles near the oil/water interface impose a repulsive force on the anionic surfactant, hindering surfactant migration toward the interface.",
+      "conditions": "oil/water interface, organic phase",
+      "entity": "negatively charged kaolinite particles, anionic surfactant",
+      "process": "repulsive force",
+      "source_outcome": "surfactant migration",
+      "evidence_ids": [
+        "R0023"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0023",
+          "quote": "presence of neg atively charged kaolinite particles near the oil/water interface in suspension imposes a repulsive force on the anionic surfactant near the interface in organic phase and therefore hinders surfactant migration toward the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0043",
+      "claim": "The addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than 10 mN/m.",
+      "conditions": "oil-water interface",
+      "entity": "cationic dodecylamine (DDA)",
+      "process": "decrease",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0023"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0023",
+          "quote": "addition of cationic dodecylamine (DDA) caused a significant decrease in the interfacial tension by more than $1 0 \\ \\mathrm { m N / m }"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0044",
+      "claim": "The interfacial tension of the hexadecane/water system was measured to be 49 mN/m.",
+      "conditions": "baseline, natural aqueous phase pH, without surfactant",
+      "entity": "hexadecane/water system",
+      "process": "measurement",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0026"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0026",
+          "quote": "interfacial tension of the hexade cane/water system was measured to be 49 mN/m"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0045",
+      "claim": "Adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension.",
+      "conditions": "natural aqueous phase pH, without surfactant addition",
+      "entity": "kaolinite",
+      "process": "addition",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0026"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0026",
+          "quote": "adding kaolinite up to 3 wt% in the aqueous phase did not produce any noticeable change in the measured interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0046",
+      "claim": "The addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension.",
+      "conditions": "organic phase",
+      "entity": "palmitic acid (PA)",
+      "process": "addition",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0026"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0026",
+          "quote": "addition of 1 mM palmitic acid (PA) in the organic phase caused a marginal decrease by 4 mN/m in the interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0047",
+      "claim": "A slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase.",
+      "conditions": "aqueous phase, palmitic acid in organic phase",
+      "entity": "kaolinite content, interfacial tension",
+      "process": "increase",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0026"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0026",
+          "quote": "slight increase in interfacial tension was observed with increasing kaolinite content in the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0048",
+      "claim": "AES molecules attract DTAC molecules in mixed surfactants, reducing repulsion and improving the arrangement of AES molecules through headgroup interaction.",
+      "conditions": "mixed surfactants",
+      "entity": "AES molecules, DTAC molecules",
+      "process": "attraction, reduction of repulsion",
+      "source_outcome": "molecular arrangement",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "molecules can attract the DTAC molecules in the mixed surfactants, thereby reducing the repulsion between the molecules"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0049",
+      "claim": "SDS and APG-10 have competitive adsorption on the interface.",
+      "conditions": "oil-water interface",
+      "entity": "SDS, APG-10",
+      "process": "competitive adsorption",
+      "source_outcome": "interface concentration",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "SDS and APG-10 have competitive adsorption on the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0050",
+      "claim": "DTAB and APG-10 are coadsorbed on the oil-water interface.",
+      "conditions": "oil-water interface",
+      "entity": "DTAB, APG-10",
+      "process": "coadsorption",
+      "source_outcome": "interface concentration",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "DTAB and APG-10 are coadsorbed on the oil−water interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0051",
+      "claim": "The three surfactants are concentrated at the interface at a molar ratio of 1:1:1 to achieve ultralow interfacial tension.",
+      "conditions": "molar ratio 1:1:1, oil-water interface",
+      "entity": "three surfactants",
+      "process": "concentration",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "three surfactants are concentrated at the interface at a molar ratio of 1:1:1 to achieve ultralow interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0052",
+      "claim": "When the molar ratio was SDBS/SB12-3 = 6:4, the oil-water interfacial tension was the lowest.",
+      "conditions": "molar ratio 6:4",
+      "entity": "SDBS, SB12-3",
+      "process": "molar ratio adjustment",
+      "source_outcome": "interfacial tension",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "when the molar ratio was SDBS/SB12−3 = 6:4, the oil−water interfacial tension was the lowest"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0053",
+      "claim": "The interaction between SDS and APG1214 and coal surface was greater than that between water and coal.",
+      "conditions": "coal surface",
+      "entity": "SDS, APG1214, coal surface",
+      "process": "interaction",
+      "source_outcome": "interaction magnitude",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "interaction between SDS and APG1214 and coal surface was greater than that between water and coal"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0054",
+      "claim": "When the ratio was 1:3 and the total concentration was 0.7%, the combined surfactant had the best wettability on the coal surface.",
+      "conditions": "ratio 1:3, total concentration 0.7%, coal surface",
+      "entity": "combined surfactant",
+      "process": "wettability",
+      "source_outcome": "wettability on coal surface",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "When the ratio was 1:3 and the total concentration was 0.7%, the combined surfactant had the best wettability on the coal surface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0055",
+      "claim": "SPSNP acts as nanocarriers for OADA to reduce surfactant losses and increase oil recovery.",
+      "conditions": "non-ionic surfactant oleic acid diethanolamide (OADA)",
+      "entity": "partially sulfonated polystyrene nanoparticles (SPSNP)",
+      "process": "act as nanocarriers for",
+      "source_outcome": "reduction of surfactant losses and increase of oil recovery",
+      "evidence_ids": [
+        "R0031"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0031",
+          "quote": "evaluation of partially sulfonated polystyrene nanoparticles\n(SPSNP) eﬃciency as nanocarriers for a non-ionic surfactant, oleic acid diethanolamide (OADA),\nin the reduction of the surfactant losses and the increase of oil recovery"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0056",
+      "claim": "Synthesized OADA was characterized by specific surface tension and CMC values.",
+      "conditions": "FTIR, 1H NMR, 13C NMR",
+      "entity": "oleic acid diethanolamide (OADA)",
+      "process": "characterized by",
+      "source_outcome": "surface tension and critical micelle concentration",
+      "evidence_ids": [
+        "R0031"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0031",
+          "quote": "The synthesized oleic acid\ndiethanolamide was characterized by FTIR, 1H NMR, 13C NMR, surface tension (γ = 36.6 mN·m−1,\nCMC = 3.13 × 10−4 M)"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0057",
+      "claim": "Certain chemical surfactants may cause detrimental effects to equipment, health, and the environment.",
+      "conditions": "consist of several toxic compounds",
+      "entity": "Chemical surfactants such as Tween 20, Brij 97, SDS",
+      "process": "might have",
+      "source_outcome": "detrimental effects to equipment used, human health and the environment",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "Chemical \nsurfactants such as Tween 20, Brij 97, SDS and hydrolysed lecithin [9]; Span 20 and Span 80 [10]; \nSDS, DTPB, C10E3 [6]; Span 83 [11]; Cocamide DEA [12]; and A-MeG [13] might have detrimental \neffects to equipment used, human health and the environment"
+        }
+      ],
+      "anchor_status": "whitespace_only_span_recovery",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0058",
+      "claim": "Biosurfactants possess advantages over chemically synthesized surfactants regarding toxicity and biocompatibility.",
+      "conditions": "over chemically synthesized surfactant",
+      "entity": "Biosurfactants",
+      "process": "commonly have",
+      "source_outcome": "advantages of biodegradability, low toxicity, selectivity and biocompatibility",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "novel biosurfactant producing strains such as bacillus licheniformis \nSTK 01, bacillus subtilis STK 02 and pseudomonas aeruginosa STK 03 [14]; Aeribacillus pallidus \nYM-1 [16]; and Pseudomonas aeruginosa RB 28 [17] commonly have the advantages of \nbiodegradability, low toxicity, selectivity and biocompatibility over chemically synthesized \nsurfactant"
+        }
+      ],
+      "anchor_status": "whitespace_only_span_recovery",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0059",
+      "claim": "Nanoparticles of 75 nm size were utilized without any stabilizer.",
+      "conditions": "size of 75 nm",
+      "entity": "nanoparticles with a size of 75 nm",
+      "process": "used",
+      "source_outcome": "no stabilizer was used",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "In the case of using nanoparticles with a size of 75 nm, no stabilizer was used"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0060",
+      "claim": "CTAB was applied as a surfactant at a 1 mM concentration.",
+      "conditions": "magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT",
+      "entity": "CTAB",
+      "process": "used as surfactant",
+      "source_outcome": "concentration of 1 mM",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0061",
+      "claim": "Mobile magnetic clusters below a specific size threshold fail to penetrate the liquid-liquid interface.",
+      "conditions": "using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m",
+      "entity": "mobile magnetic clusters with a size smaller than 900 ± 120 μm",
+      "process": "do not penetrate",
+      "source_outcome": "the interface",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0062",
+      "claim": "Untreated Fe3O4 nanoparticles exhibit hydrophilic properties.",
+      "conditions": "untreated state",
+      "entity": "Untreated nanoparticles Fe3O4",
+      "process": "are",
+      "source_outcome": "hydrophilic",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0063",
+      "claim": "Adsorption of amphiphilic surfactant molecules imparts hydrophobic properties to nanoparticles.",
+      "conditions": "adsorbed on the surface of the nanoparticles",
+      "entity": "amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles",
+      "process": "provide it with",
+      "source_outcome": "hydrophobic properties",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0064",
+      "claim": "Surfactants with an HLB greater than 15.0 induce the formation of a tridecane-in-water emulsion.",
+      "conditions": "HLB > 15.0",
+      "entity": "surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80",
+      "process": "form",
+      "source_outcome": "tridecane-in-water emulsion",
+      "evidence_ids": [
+        "R0036"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0036",
+          "quote": "tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0065",
+      "claim": "Span 60 with an HLB of 4.7 facilitates the formation of a water-in-oil emulsion.",
+      "conditions": "HLB = 4.7",
+      "entity": "surfactant Span 60 with HLB = 4.7",
+      "process": "forms",
+      "source_outcome": "water-in-oil emulsion",
+      "evidence_ids": [
+        "R0036"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0036",
+          "quote": "the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0066",
+      "claim": "The use of specific ionic surfactants results in low Marangoni flow at the interface.",
+      "conditions": "liquid film between the cluster surface and the oil–water interface breaks much more easily",
+      "entity": "ionic surfactants, such as SDS, CTAB or AOT",
+      "process": "cause",
+      "source_outcome": "low Marangoni flow",
+      "evidence_ids": [
+        "R0036"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0036",
+          "quote": "Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AOT (Fig. S11). The low Marangoni flow causes this phenomenon."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0067",
+      "claim": "The total force Fw acts upon a spherical magnetic motor interacting with an oil-water interface.",
+      "conditions": "spherical magnetic motor (a paramagnetic particle or cluster)",
+      "entity": "total force Fw",
+      "process": "acting on",
+      "source_outcome": "a spherical magnetic motor as it interacts with an oil-water interface",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "This equation defines the total force $F_w$ acting on a spherical magnetic motor (a paramagnetic particle or cluster) as it interacts with an oil-water interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0068",
+      "claim": "The magnetic driving force propels the motor through a non-uniform field.",
+      "conditions": "depends on the motor's radius R, magnetization M, and the gradient of the magnetic field strength",
+      "entity": "magnetic driving force",
+      "process": "propels",
+      "source_outcome": "the motor through the non-uniform field",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "This term propels the motor through the non-uniform field."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0069",
+      "claim": "The intensity of Marangoni flow at the interface is primarily governed by the viscoelastic modulus.",
+      "conditions": "induced on the interface during its deformation",
+      "entity": "intensity of the Marangoni flow on the interface",
+      "process": "is largely determined by",
+      "source_outcome": "the viscoelastic modulus",
+      "evidence_ids": [
+        "R0039"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0039",
+          "quote": "The intensity of the Marangoni flow on the interface is largely determined by the viscoelastic modulus and "
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0070",
+      "claim": "The study investigates the movement of Fe3O4 nanoparticles across a water-tridecane interface using various surfactants and a magnetic field.",
+      "conditions": "under the action of a nonuniform magnetic field when using different surfactants",
+      "entity": "motion of nanoparticles Fe3O4",
+      "process": "study",
+      "source_outcome": "through the water-tridecane interface under the action of a nonuniform magnetic field when using different surfactants",
+      "evidence_ids": [
+        "R0040"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0040",
+          "quote": "In this paper we study the motion of nanoparticles $F e _ { 3 } O _ { 4 }$ through the water-tridecane interface under the action of a nonuniform magnetic field when using different surfactants."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0071",
+      "claim": "Magnetic motors below a critical linear size cannot cross the interface due to capillary forces.",
+      "conditions": "due to the action of capillary forces on the interface",
+      "entity": "linear size of the magnetic motor",
+      "process": "is less than a certain critical value",
+      "source_outcome": "it is not able to move between phases due to the action of capillary forces on the interface",
+      "evidence_ids": [
+        "R0040"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0040",
+          "quote": "If the linear size of the magnetic motor turns out to be less than a certain critical value, then it is not able to move between phases due to the action of capillary forces on the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0072",
+      "claim": "Oleic acid stabilizes 9 nm ferrofluid nanoparticles, preventing cluster formation in a magnetic field due to steric repulsion.",
+      "conditions": "magnetic field present",
+      "entity": "9 nm nanoparticles with oleic acid",
+      "process": "stabilize ferrofluid",
+      "source_outcome": "did not form clusters in a magnetic field",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0073",
+      "claim": "Individual 9 nm nanoparticles cannot penetrate the interface because their size is below the critical value.",
+      "conditions": "oil-water interface",
+      "entity": "9 nm nanoparticles",
+      "process": "size less than critical value",
+      "source_outcome": "not able to penetrate through the interface",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0074",
+      "claim": "A motor with a radius greater than the critical value penetrates the interface under magnetic force.",
+      "conditions": "R > R*",
+      "entity": "motor with radius R > R*",
+      "process": "under magnetic force",
+      "source_outcome": "penetrates through the interface",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "f the motor on the interface (Fig. 2b) is determined by the coordinate\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0002\" format=\"latex\">$$\nz _ {*} = (2 / 3) R ^ {3} M \\nabla B - R \\left(\\sigma_ {p o} - \\sigma_ {p w} - \\sigma_ {o w}\\right) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles fo"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0075",
+      "claim": "Mobile Fe3O4 clusters smaller than 900 ± 120 μm do not penetrate the tridecane-water interface when using 1 mM CTAB, 90 T/m gradient, and 70 mT strength.",
+      "conditions": "1 mM CTAB, 90 T/m gradient, 70 mT strength",
+      "entity": "Fe3O4 clusters with CTAB",
+      "process": "motion through tridecane-water interface",
+      "source_outcome": "clusters smaller than 900 ± 120 μm do not penetrate the interface",
+      "evidence_ids": [
+        "R0042"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0042",
+          "quote": "he magnetic force rises according to the law $\\sim R ^ { 3 }$ , and the capillary force $\\sim R ^ { 2 }$ . When the motor size exceeds the critical radius, the magnetic force is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a susceptibility for $F e _ { 3 } O _ { 4 }$ is 70 [72], the interfacial tension is 1.4 mN/m (Fig. 4d), and $\\Theta = 8 5 ^ { \\circ }$ , then in accordance with Eq. (3) the critical radius should be 1170 μm, which corresponds to the experimental data.\n<drawing id=\"im-e03146e89af6698c7c3683f132690612-0007\" format=\"jpg\" caption=\"Fig. 3. Motion of magnetic motors through the liquid liquid interface. (a) Time-elapsed optical photographs showing the process of"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0076",
+      "claim": "Amphiphilic surfactant molecules adsorbed on nanoparticle surfaces provide them with hydrophobic properties.",
+      "conditions": "untreated Fe3O4 is hydrophilic",
+      "entity": "amphiphilic surfactant molecules",
+      "process": "adsorbed on the surface of nanoparticles",
+      "source_outcome": "provide it with hydrophobic properties",
+      "evidence_ids": [
+        "R0042"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0042",
+          "quote": "However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0077",
+      "claim": "The critical radius for penetration depends on the oil-water interface properties, motor surface properties, and magnetic field gradient.",
+      "conditions": "unknown",
+      "entity": "critical radius",
+      "process": "depends on",
+      "source_outcome": "properties of the oil–water interface, properties of the motor surface and the magnetic field gradient",
+      "evidence_ids": [
+        "R0042"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0042",
+          "quote": "The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0078",
+      "claim": "Increasing the magnetic field gradient allows ever smaller clusters to penetrate the interface.",
+      "conditions": "unknown",
+      "entity": "magnetic field gradient",
+      "process": "increasing",
+      "source_outcome": "ever smaller clusters are able to penetrate the interface",
+      "evidence_ids": [
+        "R0042"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0042",
+          "quote": "Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0079",
+      "claim": "If the magnetic force on the motor is less than the elastic force, the motor cannot deform the interface.",
+      "conditions": "unknown",
+      "entity": "magnetic force acting on the motor",
+      "process": "less than the elastic force",
+      "source_outcome": "movable motor cannot deform the interface",
+      "evidence_ids": [
+        "R0043"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0043",
+          "quote": "If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0080",
+      "claim": "Surfactants with denser packing at the interface contribute to emulsion droplet formation when the motor moves through the interface.",
+      "conditions": "motor moves through the interface",
+      "entity": "surfactants with denser packing at the interface",
+      "process": "increase probability of hole formation in a liquid film",
+      "source_outcome": "contribute to the formation of an emulsion droplet",
+      "evidence_ids": [
+        "R0043"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0043",
+          "quote": "Therefore, surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0081",
+      "claim": "Ionic surfactants like SDS and CTAB are exceptions where motors cross the interface rather than just deforming it.",
+      "conditions": "unknown",
+      "entity": "ionic surfactants (SDS, CTAB)",
+      "process": "exceptions to the rule",
+      "source_outcome": "motors cross the interface instead of only deforming it",
+      "evidence_ids": [
+        "R0044"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0044",
+          "quote": "Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig."
+        }
+      ],
+      "anchor_status": "whitespace_only_span_recovery",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0082",
+      "claim": "Motors with HLB > 15.0 surfactants move from tridecane to the aqueous phase without liquid transfer or by forming a tridecane-in-water emulsion.",
+      "conditions": "tridecane to aqueous phase",
+      "entity": "motors with surfactants HLB > 15.0",
+      "process": "move across the oil–water interface from tridecane to aqueous phase",
+      "source_outcome": "move without liquid phase transfer or form a tridecane-in-water emulsion",
+      "evidence_ids": [
+        "R0045"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0045",
+          "quote": "l and has numerous exceptions. As a first step, let us consider the case when $F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase. The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion. This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5). However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d).\nThe opposite situation is observed when the motors are initially dispersed in water and move towards the oil phase (Fig. 6). When the motors move across the interface, a water-in-oil emulsion may be formed. Surfactants with low HLB values are required for the synthesis of water-in-oil emulsion. The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion. However, HLB being greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AOT (Fig. S11). The low Marangoni flow causes this phenomenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants. The inte"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0083",
+      "claim": "Using Span 60 (HLB = 4.7) prevents tridecane-in-water emulsion formation when moving from tridecane to the aqueous phase, causing the motor to only deform the interface.",
+      "conditions": "tridecane to aqueous phase",
+      "entity": "motors with Span 60 (HLB = 4.7)",
+      "process": "move across the interface from tridecane to aqueous phase",
+      "source_outcome": "tridecane-in-water emulsion cannot be formed, motor only deforms the interface",
+      "evidence_ids": [
+        "R0045"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0045",
+          "quote": "However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0084",
+      "claim": "Using Span 60 (HLB = 4.7) forms a water-in-oil emulsion when motors move from water to the oil phase.",
+      "conditions": "water to oil phase",
+      "entity": "motors with Span 60 (HLB = 4.7)",
+      "process": "move across the interface from water to oil phase",
+      "source_outcome": "forms water-in-oil emulsion",
+      "evidence_ids": [
+        "R0045"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0045",
+          "quote": "The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0085",
+      "claim": "Motors with HLB > 10 only deform the interface and do not cross it when moving from water to the oil phase.",
+      "conditions": "water to oil phase",
+      "entity": "motors with HLB > 10",
+      "process": "move across the interface from water to oil phase",
+      "source_outcome": "no longer cross the interface, but only deform it",
+      "evidence_ids": [
+        "R0045"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0045",
+          "quote": "However, HLB being greater than 10, the motors no longer cross the interface, but only deform it"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0086",
+      "claim": "Ionic surfactants cause low Marangoni flow, making the liquid film between the cluster and the interface break more easily.",
+      "conditions": "unknown",
+      "entity": "ionic surfactants",
+      "process": "cause low Marangoni flow",
+      "source_outcome": "liquid film between the cluster surface and the oil–water interface breaks much more easily",
+      "evidence_ids": [
+        "R0045"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0045",
+          "quote": "The low Marangoni flow causes this phenomenon. The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0087",
+      "claim": "The balance of magnetic, capillary, and solid-liquid interfacial forces determines if the motor penetrates the interface or becomes trapped.",
+      "conditions": "unknown",
+      "entity": "balance of forces (magnetic, capillary, solid-liquid interfacial)",
+      "process": "determines",
+      "source_outcome": "whether the motor penetrates the interface or becomes trapped",
+      "evidence_ids": [
+        "R0046"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0046",
+          "quote": "The equation models the balance of forces that determines whether the motor penetrates the interface or becomes trapped"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0088",
+      "claim": "Moving the magnetic motor with SDS from tridecane to the aqueous phase is not accompanied by emulsion drop formation.",
+      "conditions": "SDS concentration",
+      "entity": "magnetic motor with SDS",
+      "process": "moving from tridecane into the aqueous phase",
+      "source_outcome": "not accompanied by the formation of an emulsion drop",
+      "evidence_ids": [
+        "R0047"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0047",
+          "quote": "ng the process of moving the magnetic motor from tridecane into the aqueous phase through the tridecane-water interface, which is not accompanied by the formation of an emulsion drop (SDS concentration "
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0089",
+      "claim": "For given values of the magnetic field, the magnetization is less than the saturation magnetization.",
+      "conditions": "given values of the magnetic field",
+      "entity": "magnetization",
+      "process": "for given values of the magnetic field",
+      "source_outcome": "less than the value of the saturation magnetization",
+      "evidence_ids": [
+        "R0048"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0048",
+          "quote": "For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0090",
+      "claim": "The liquid film between the cluster surface and the oil-water interface breaks much more easily when using ionic surfactants.",
+      "conditions": "using ionic surfactants",
+      "entity": "liquid film between the cluster surface and the oil–water interface",
+      "process": "breaks",
+      "source_outcome": "much more easily when using ionic surfactants",
+      "evidence_ids": [
+        "R0049"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0049",
+          "quote": "The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0091",
+      "claim": "The magnetic force on an individual nanoparticle is 10^12 times less than on a micrometer-range cluster.",
+      "conditions": "unknown",
+      "entity": "individual nanoparticle",
+      "process": "magnetic force acting on it",
+      "source_outcome": "is 10^12 times less than the magnetic force acting on a cluster in the micrometer range",
+      "evidence_ids": [
+        "R0050"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0050",
+          "quote": "s than the critical size. This is due to the fact that the magnetic force acting on an individual nanoparticle is $1 0 ^ { 1 2 }$ times less than the magnetic force acting on a cluster in the micrometer range. If the cluster size reaches a critical value, then it begins to move through the interface. The very fact of the existence of a critical size is clear from simple qualitative considerations. With an increase in the motor size, the magnetic force rises according to the law $\\sim R ^ { 3 }$ , and the capillary force $\\sim R ^ { 2 }$ . When the motor size exceeds the critical radius, the magnetic force is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a "
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0092",
+      "claim": "With an increase in motor size, the magnetic force rises proportionally to R^3 and the capillary force to R^2.",
+      "conditions": "unknown",
+      "entity": "motor size",
+      "process": "increase",
+      "source_outcome": "magnetic force rises ~R^3, and capillary force ~R^2",
+      "evidence_ids": [
+        "R0050"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0050",
+          "quote": "s than the critical size. This is due to the fact that the magnetic force acting on an individual nanoparticle is $1 0 ^ { 1 2 }$ times less than the magnetic force acting on a cluster in the micrometer range. If the cluster size reaches a critical value, then it begins to move through the interface. The very fact of the existence of a critical size is clear from simple qualitative considerations. With an increase in the motor size, the magnetic force rises according to the law $\\sim R ^ { 3 }$ , and the capillary force $\\sim R ^ { 2 }$ . When the motor size exceeds the critical radius, the magnetic force is greater than the capillary force. The critical radius depends on the properties of the oil–water interface, the properties of the motor surface and the magnetic field gradient. Ever smaller clusters are able to penetrate the interface by increasing the magnetic field gradient. As an example, let us consider the case of the motion of a cluster of magnetic nanoparticles $F e _ { 3 } O _ { 4 }$ from tridecane into the aqueous phase through the tridecane-water interface. Experimental results show that when using CTAB with a concentration of 1 mM as a surfactant, with a magnetic field gradient of 90 T/m and a magnetic field strength of 70 mT, mobile magnetic clusters with a size smaller than $9 0 0 \\pm 1 2 0$ μm do not penetrate the interface. Untreated nanoparticles $F e _ { 3 } O _ { 4 }$ are hydrophilic (Fig. S1). However, amphiphilic surfactant molecules adsorbed on the surface of the nanoparticles provide it with hydrophobic properties. For given values of the magnetic field, the magnetization turns out to be less than the value of the saturation magnetization [70,71]. If we assume that a "
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0093",
+      "claim": "Water-soluble surfactants with HLB greater than eight can generally be used to produce an oil-in-water emulsion.",
+      "conditions": "general rule for emulsion type",
+      "entity": "Water-soluble surfactants with HLB greater than eight",
+      "process": "produce",
+      "source_outcome": "oil-in-water emulsion",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "Water-soluble surfactants with HLB greater than eight can generally be used to produce an oil-in-water emulsion"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0094",
+      "claim": "Surfactants with HLB of less than six are used to produce a water-in-oil emulsion.",
+      "conditions": "general rule for emulsion type",
+      "entity": "Surfactants with HLB of less than six",
+      "process": "produce",
+      "source_outcome": "water-in-oil emulsion",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "surfactants with HLB of less than six are used to produce a water-in-oil emulsion"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0095",
+      "claim": "$F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane move across the tridecane-water interface in the direction of the aqueous phase under the action of magnetic force.",
+      "conditions": "under the action of magnetic force",
+      "entity": "$F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane",
+      "process": "move across the tridecane-water interface in the direction of the aqueous phase",
+      "source_outcome": "interface translocation",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "$F e _ { 3 } O _ { 4 }$ particles dispersed in tridecane and under the action of magnetic force move across the tridecane-water interface in the direction of the aqueous phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0096",
+      "claim": "When HLB is greater than 15.0, the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion.",
+      "conditions": "HLB > 15.0, motors moving from oil to water",
+      "entity": "motors",
+      "process": "move across the oil–water interface",
+      "source_outcome": "without liquid phase transfer, or formation of a tridecane in-water emulsion",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0097",
+      "claim": "Tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80.",
+      "conditions": "HLB > 15.0",
+      "entity": "surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80",
+      "process": "form",
+      "source_outcome": "tridecane-in-water emulsion",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0098",
+      "claim": "When using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface.",
+      "conditions": "HLB = 4.7, motor moving from oil to water",
+      "entity": "Span 60 with HLB = 4.7",
+      "process": "prevent emulsion formation and deform the interface",
+      "source_outcome": "tridecane-in-water emulsion cannot be formed",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0099",
+      "claim": "When the motors initially dispersed in water move across the interface towards the oil phase, a water-in-oil emulsion may be formed.",
+      "conditions": "motors initially in water moving to oil",
+      "entity": "motors initially dispersed in water",
+      "process": "move across the interface towards the oil phase",
+      "source_outcome": "water-in-oil emulsion may be formed",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "When the motors move across the interface, a water-in-oil emulsion may be formed."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0100",
+      "claim": "The usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion when motors move from water to oil.",
+      "conditions": "HLB = 4.7, motors moving from water to oil",
+      "entity": "surfactant Span 60 with HLB = 4.7",
+      "process": "form",
+      "source_outcome": "water-in-oil emulsion",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0101",
+      "claim": "When HLB is greater than 10, the motors no longer cross the interface, but only deform it.",
+      "conditions": "HLB > 10, motors moving from water to oil",
+      "entity": "motors",
+      "process": "deform the interface",
+      "source_outcome": "no longer cross the interface",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "HLB being greater than 10, the motors no longer cross the interface, but only deform it"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0102",
+      "claim": "Exceptions to the rule that HLB > 10 prevents interface crossing occur when using ionic surfactants, such as SDS.",
+      "conditions": "ionic surfactants used",
+      "entity": "ionic surfactants, such as SDS",
+      "process": "cause exceptions to the HLB rule",
+      "source_outcome": "exceptions to interface crossing behavior",
+      "evidence_ids": [
+        "R0051"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0051",
+          "quote": "Exceptions occur when using ionic surfactants, such as SDS"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    }
+  ],
+  "branches": {
+    "branches": [
+      {
+        "id": "B1",
+        "label": "Surfactant Adsorption, Packing, and IFT Reduction at the Interface",
+        "fact_ids": [
+          "F0001",
+          "F0002",
+          "F0003",
+          "F0004",
+          "F0005",
+          "F0019",
+          "F0020",
+          "F0021"
+        ],
+        "source_scope": "Water/oil interfaces, bulk surfactant concentration, critical micelle concentration (CMC), hydrophobic chain length matching, and surfactant ionicity (zwitterionic, anionic, cationic, non-ionic).",
+        "potential_connection": "Surfactant adsorption governed by bulk concentration reduces interfacial tension (IFT) until the CMC is reached, where excessive molecules form swollen micelles. IFT reduction is optimized when hydrophobic chain lengths match the oil, and ionic surfactants pack more uniformly than non-ionic ones.",
+        "missing_links": [
+          "Exact quantitative relationship between chain length matching and minimum IFT magnitude.",
+          "Mechanism linking uniform packing of ionic surfactants directly to specific IFT reduction values compared to non-ionic types."
+        ]
+      },
+      {
+        "id": "B2",
+        "label": "Temperature and Salinity Effects on Surfactant Interfacial Behavior",
+        "fact_ids": [
+          "F0006",
+          "F0007",
+          "F0008",
+          "F0009",
+          "F0010",
+          "F0011",
+          "F0024",
+          "F0025",
+          "F0026",
+          "F0027",
+          "F0028"
+        ],
+        "source_scope": "Temperature variations (including 343-358 K), inorganic salt incorporation (Na+, Ca2+), and specific surfactant types (anionic, cationic, non-ionic, SDBS, CTAB).",
+        "potential_connection": "Temperature increases generally decrease IFT and increase surfactant solubility and head group density, but hold up the exothermic micelle formation process. Non-ionic surfactants are less sensitive to temperature than ionic ones, with anionic surfactants being more heat-resistant than cationic. Inorganic salts improve molecular arrangement and decrease IFT up to a point, with Ca2+ having a more significant effect than Na+.",
+        "missing_links": [
+          "Threshold concentration at which incorporating more salt reverses the IFT decrease in ionic systems.",
+          "Exact thermodynamic parameters linking the exothermic micelle formation to the specific temperature-dependent solubility increases of SDBS and CTAB."
+        ]
+      },
+      {
+        "id": "B3",
+        "label": "Oil Polarity, Solubility, and Interfacial Competition",
+        "fact_ids": [
+          "F0012",
+          "F0013",
+          "F0014",
+          "F0015",
+          "F0016",
+          "F0017"
+        ],
+        "source_scope": "Interfaces of polar oils, oil solubility in water, non-ionic (Brij 35) and ionic surfactants, critical micelle concentration (CMC).",
+        "potential_connection": "Increasing oil polarity reduces hydrophobic interactions and lowers interfacial free energy, but polar oil molecules compete with surfactants at the interface, increasing the area per molecule and dropping the number of adsorbed surfactant molecules. The CMC of ionic surfactants decreases with increased oil solubility in water, correlating directly with oil solubility, whereas non-ionic CMC remains constant across interfaces.",
+        "missing_links": [
+          "Quantitative correlation coefficient between oil solubility in water and the CMC decrease for ionic surfactants.",
+          "Specific molecular mechanism by which polar oil molecules displace surfactants to increase the area per molecule."
+        ]
+      },
+      {
+        "id": "B4",
+        "label": "Mixed Surfactant Systems and Synergistic Effects",
+        "fact_ids": [
+          "F0022",
+          "F0023",
+          "F0048",
+          "F0049",
+          "F0050",
+          "F0051",
+          "F0052",
+          "F0053",
+          "F0054"
+        ],
+        "source_scope": "Mixed surfactant systems (e.g., DDAO/SDS, AES/DTAC, SDS/APG-10, DTAB/APG-10, SDBS/SB12-3, SDS/APG1214), specific molar ratios, coal surfaces, and oil-water interfaces.",
+        "potential_connection": "Combinations of surfactants yield lower IFT than pure components due to synergistic interactions, such as AES attracting DTAC to reduce repulsion, or specific coadsorption and competitive adsorption dynamics. Optimal molar ratios (e.g., 1:1:1 or 6:4) achieve ultralow IFT, and specific ratios (1:3 at 0.7%) maximize wettability on coal surfaces due to stronger surfactant-coal interactions compared to water-coal interactions.",
+        "missing_links": [
+          "Thermodynamic driving force quantifying the reduction in electrostatic repulsion when AES attracts DTAC.",
+          "Structural mechanism by which the 1:3 ratio of SDS/APG1214 optimally aligns with the coal surface topology."
+        ]
+      },
+      {
+        "id": "B5",
+        "label": "Solid Particles (Kaolinite) and Surfactant Interfacial Behavior",
+        "fact_ids": [
+          "F0032",
+          "F0033",
+          "F0034",
+          "F0035",
+          "F0036",
+          "F0037",
+          "F0038",
+          "F0039",
+          "F0040",
+          "F0041",
+          "F0042",
+          "F0043",
+          "F0044",
+          "F0045",
+          "F0046",
+          "F0047"
+        ],
+        "source_scope": "Hexadecane/water systems, natural aqueous phase pH, kaolinite particles (up to 3 wt%), palmitic acid (PA) in organic phase, and ionic surfactants (anionic, cationic DDA).",
+        "potential_connection": "Kaolinite alone or with PA does not significantly alter baseline IFT, but its presence interacts strongly with surfactants. Negatively charged kaolinite repels anionic surfactants, hindering migration and slightly increasing IFT when PA is present. Conversely, it attracts cationic surfactants (like DDA) via long-range electric fields, neutralizing interfacial charge, minimizing headgroup repulsion, and significantly decreasing IFT as kaolinite content increases.",
+        "missing_links": [
+          "Exact distance or concentration threshold at which the long-range electric field of kaolinite effectively attracts cationic surfactants.",
+          "Mechanism explaining why kaolinite increases IFT with anionic surfactants and PA, despite PA alone decreasing IFT."
+        ]
+      },
+      {
+        "id": "B6",
+        "label": "Magnetic Motors, Nanoparticles, and Interface Translocation (Size and Force)",
+        "fact_ids": [
+          "F0067",
+          "F0068",
+          "F0070",
+          "F0071",
+          "F0074",
+          "F0075",
+          "F0077",
+          "F0078",
+          "F0079",
+          "F0087",
+          "F0089",
+          "F0091",
+          "F0092"
+        ],
+        "source_scope": "Magnetic nanoparticles (Fe3O4), magnetic field gradients (e.g., 90 T/m), motor radius, capillary forces, and tridecane-water interfaces.",
+        "potential_connection": "The translocation of magnetic motors across an oil-water interface is governed by the balance of magnetic, capillary, and solid-liquid interfacial forces. Magnetic force scales with R^3 and capillary force with R^2. Motors below a critical radius cannot overcome the energy barrier to penetrate the interface, while those above it can. Increasing the magnetic field gradient allows smaller clusters to penetrate.",
+        "missing_links": [
+          "Exact mathematical formulation linking the critical radius to the specific viscoelastic modulus of the surfactant-laden interface.",
+          "Dynamic threshold where magnetic force transitions from deforming the interface to penetrating it under varying field gradients."
+        ]
+      },
+      {
+        "id": "B7",
+        "label": "Surfactant HLB, Emulsion Formation, and Motor Translocation Behavior",
+        "fact_ids": [
+          "F0064",
+          "F0065",
+          "F0066",
+          "F0069",
+          "F0080",
+          "F0081",
+          "F0082",
+          "F0083",
+          "F0084",
+          "F0085",
+          "F0086",
+          "F0088",
+          "F0090",
+          "F0093",
+          "F0094",
+          "F0095",
+          "F0096",
+          "F0097",
+          "F0098",
+          "F0099",
+          "F0100",
+          "F0101",
+          "F0102"
+        ],
+        "source_scope": "Hydrophilic-Lipophilic Balance (HLB) values (e.g., >15.0, 4.7, >10, <6, >8), ionic vs. non-ionic surfactants (SDS, CTAB, Span 60, Tween), viscoelastic modulus, Marangoni flow, and magnetic motor movement between tridecane and aqueous phases.",
+        "potential_connection": "Motor translocation and emulsion formation are strictly dictated by surfactant HLB and ionicity. High HLB (>15.0) promotes oil-in-water emulsions and allows motors to cross or form emulsions, while low HLB (4.7) forms water-in-oil emulsions or prevents crossing, causing mere interface deformation. The intensity of Marangoni flow is governed by the viscoelastic modulus. Ionic surfactants act as exceptions to high-HLB deformation rules due to low Marangoni flow, which causes the liquid film between the cluster and interface to break easily, facilitating crossing without emulsion drop formation.",
+        "missing_links": [
+          "Quantitative relationship between Marangoni flow intensity, viscoelastic modulus, and the exact breaking tension of the liquid film for ionic surfactants.",
+          "Mechanism by which denser surfactant packing at the interface specifically triggers emulsion droplet formation during motor translocation."
+        ]
+      },
+      {
+        "id": "B8",
+        "label": "Nanoparticle Surface Modification and Stabilization",
+        "fact_ids": [
+          "F0055",
+          "F0056",
+          "F0059",
+          "F0060",
+          "F0061",
+          "F0062",
+          "F0063",
+          "F0072",
+          "F0073",
+          "F0076"
+        ],
+        "source_scope": "Fe3O4 nanoparticles (9 nm and 75 nm), amphiphilic surfactants (CTAB, oleic acid), partially sulfonated polystyrene nanoparticles (SPSNP), and oleic acid diethanolamide (OADA).",
+        "potential_connection": "Untreated Fe3O4 nanoparticles are hydrophilic, but adsorption of amphiphilic surfactant molecules imparts hydrophobic properties, enabling interaction with oil phases. Stabilizers like oleic acid prevent cluster formation in magnetic fields via steric repulsion. Nanoparticles can act as nanocarriers for non-ionic surfactants (e.g., OADA) to reduce surfactant losses, though individual small nanoparticles (9 nm) remain unable to penetrate the interface due to their size being below the critical threshold.",
+        "missing_links": [
+          "Exact steric repulsion force magnitude provided by oleic acid on 9 nm nanoparticles in a magnetic field.",
+          "Mechanism by which SPSNP nanocarriers specifically retain OADA at the interface during translocation."
+        ]
+      },
+      {
+        "id": "B9",
+        "label": "Flow, Shear, and Biosurfactants vs Chemical Surfactants",
+        "fact_ids": [
+          "F0018",
+          "F0029",
+          "F0030",
+          "F0031",
+          "F0057",
+          "F0058"
+        ],
+        "source_scope": "Poiseuille flow, immiscible fluids, interfacial density measurements, specific experimental surfactants (CDEA, LHSB, SDBS, DTAB, DDA), and biosurfactants vs. chemical surfactants.",
+        "potential_connection": "Hydrodynamic conditions like Poiseuille flow induce shear that destabilizes the oil-water interface, causing local surfactant concentration spikes, desorption, and micelle production below the CMC. Interfacial density serves as a key parameter to measure adsorption capacity under such conditions. Furthermore, while certain chemical surfactants (like DDA) significantly decrease IFT, they may pose toxicity and environmental risks, highlighting the advantages of biosurfactants which offer biodegradability and low toxicity.",
+        "missing_links": [
+          "Shear rate threshold in Poiseuille flow that triggers the transition from stable adsorption to surfactant desorption and sub-CMC micelle production.",
+          "Quantitative comparison of IFT reduction efficiency between specific biosurfactants and chemical surfactants like DDA under identical flow conditions."
+        ]
+      }
+    ],
+    "background": [],
+    "hypothesis_dispositions": [
+      {
+        "synthesis_id": "S05bf016c0cf96a5bff",
+        "reason": "Generated search synthesis regarding Lauric/Oleic acid diethanolamide, HLB, and packing. Serves as a hypothesis lead for alternative connections in mixed surfactant systems, but does not establish verified measurements or identities from the frozen inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      },
+      {
+        "synthesis_id": "Scaada42f9ed808acad",
+        "reason": "Generated search synthesis regarding alkanolamides, viscoelastic modulus, and Marangoni flow. Serves as a hypothesis lead for interfacial rheology and motor translocation mechanisms, but remains an unverified external synthesis distinct from the source-anchored facts.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      }
+    ]
+  },
+  "condition_task_key": "target_context",
+  "condition_context": {
+    "status": "Source-derived hypotheses; no branch is established as the target cause merely by inclusion."
+  },
+  "hypothesis_lead_ids": [
+    "S05bf016c0cf96a5bff",
+    "Scaada42f9ed808acad"
+  ],
+  "premise_scope": "All registered premises retained; generated synthesis is hypothesis context, not original-source fact.",
+  "reader_opposition_and_limits": [],
+  "researcher_validation_context": [
+    {
+      "scope": "test_input_coverage",
+      "note": "Only supplied observations/context are available. Missing validation input does not establish that measurements were never performed."
+    }
+  ]
+}

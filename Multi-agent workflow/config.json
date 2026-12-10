@@ -1,0 +1,21 @@
+{
+  "models": {
+    "extraction": "gpt-5",
+    "query": "gpt-4o-mini",
+    "writing": "qwen3.7-plus",
+    "judging": "gpt-5",
+    "relevance": "gpt-4o-mini"
+  },
+  "gpt_base_url": "https://api.agicto.cn/v1",
+  "qwen_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "inputs": {
+    "data": "inputs/experiments/observations_192.csv",
+    "oil": "inputs/materials/oil_properties.csv",
+    "images": null,
+    "study": "inputs/study.json",
+    "card": "inputs/materials/materials.json",
+    "corpus": "inputs/literature/corpus_manifest.json"
+  },
+  "shap_pipeline_root": "../SHAP analysis pipeline",
+  "mining_mode": "consensus"
+}

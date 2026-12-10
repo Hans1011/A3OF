@@ -1,0 +1,256 @@
+{
+  "variables": {
+    "ion_concentration_in_water": {
+      "id": "ion_concentration_in_water",
+      "candidate_factors": [
+        "interfacial tension",
+        "contact angle",
+        "particle size",
+        "cluster shape",
+        "surface energy"
+      ],
+      "mediator": "contact angle",
+      "mapping": {
+        "factor": "ion_concentration_in_water",
+        "primary_parameter": "contact angle",
+        "alternative_parameter": null
+      },
+      "plan": {
+        "variable_label": "aqueous-phase ion concentration",
+        "shape": "Inverted-U behavior.",
+        "shape_quote": "Inverted-U behavior.",
+        "mediator": "contact angle",
+        "unknowns": []
+      },
+      "task": {
+        "id": "ion_concentration_in_water",
+        "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+        "observation": "- ion_concentration_in_water (numeric)\n  - Pattern: Inverted-U behavior. Very low ionic strength (0–0.50) reduces performance; moderate levels (0.50–1.50) improve performance; beyond approximately 1.5 the benefit diminishes, and higher concentrations (2.0–3.0) reduce performance substantially.",
+        "mediator": "contact angle",
+        "details": {
+          "reward_definition": null,
+          "association_method": null,
+          "ratio_definition": null,
+          "ion_species_and_units": null,
+          "materials": {}
+        }
+      },
+      "primary_query": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+      "primary_refined_query": "How might ion_concentration_in_water affect contact angle at a water-oil interface, and could this help explain the observed trend in particle crossing performance?",
+      "native_questions": {
+        "Q1": "Why is the association between aqueous-phase ion concentration and MNP cluster-crossing performance characterized by Inverted-U behavior.? Find evidence explaining the observed regimes, crossing and post-crossing morphology.",
+        "Q2": "How does aqueous-phase ion concentration affect contact angle at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+        "Q3": "How does contact angle affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+      },
+      "conceptual_queries": {
+        "primary": {
+          "candidate_identification": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+          "broad_literature_query": "I am researching the phenomenon of particles crossing a liquid-liquid interface (specifically, a water-oil interface). I aim to investigate the relationship between particle crossing performance and the variables mentioned above (interfacial tension, contact angle, particle size, cluster shape, surface energy); please help me identify the most relevant literature.",
+          "refined_literature_query": "How might ion_concentration_in_water affect contact angle at a water-oil interface, and could this help explain the observed trend in particle crossing performance?"
+        },
+        "mechanistic": [
+          "How does aqueous-phase ion concentration affect contact angle at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+          "How does contact angle affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+        ],
+        "relationship": "Why is the association between aqueous-phase ion concentration and MNP cluster-crossing performance characterized by Inverted-U behavior.? Find evidence explaining the observed regimes, crossing and post-crossing morphology."
+      },
+      "number_mapping": {
+        "manuscript_1": "V4 candidate identification, broad query, mapping and six refined questions",
+        "manuscript_2": [
+          "native_Q2",
+          "native_Q3"
+        ],
+        "manuscript_3": "native_Q1"
+      }
+    },
+    "ratio_of_surfactant_in_water": {
+      "id": "ratio_of_surfactant_in_water",
+      "candidate_factors": [
+        "interfacial tension",
+        "contact angle",
+        "particle size",
+        "cluster shape",
+        "surface energy"
+      ],
+      "mediator": "interfacial tension",
+      "mapping": {
+        "factor": "ratio_of_surfactant_in_water",
+        "primary_parameter": "interfacial tension",
+        "alternative_parameter": null
+      },
+      "plan": {
+        "variable_label": "aqueous-phase surfactant concentration",
+        "shape": "Non-monotonic response with a narrow optimum at low levels.",
+        "shape_quote": "Non-monotonic response with a narrow optimum at low levels.",
+        "mediator": "interfacial tension",
+        "unknowns": []
+      },
+      "task": {
+        "id": "ratio_of_surfactant_in_water",
+        "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+        "observation": "- ratio_of_surfactant_in_water (numeric)\n  - Pattern: Non-monotonic response with a narrow optimum at low levels. A slight, non-zero amount (just above 0 up to 0.10) improves performance; zero addition reduces performance; higher levels (0.10–0.50) reduce performance. This indicates a low-dose sweet spot.",
+        "mediator": "interfacial tension",
+        "details": {
+          "reward_definition": null,
+          "association_method": null,
+          "ratio_definition": null,
+          "ion_species_and_units": null,
+          "materials": {}
+        }
+      },
+      "primary_query": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+      "primary_refined_query": "How might ratio_of_surfactant_in_water affect interfacial tension at a water-oil interface, and could this help explain the observed trend in particle crossing performance?",
+      "native_questions": {
+        "Q1": "Why is the association between aqueous-phase surfactant concentration and MNP cluster-crossing performance characterized by Non-monotonic response with a narrow optimum at low levels.? Find evidence explaining the observed regimes, crossing and post-crossing morphology.",
+        "Q2": "How does aqueous-phase surfactant concentration affect interfacial tension at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+        "Q3": "How does interfacial tension affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+      },
+      "conceptual_queries": {
+        "primary": {
+          "candidate_identification": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+          "broad_literature_query": "I am researching the phenomenon of particles crossing a liquid-liquid interface (specifically, a water-oil interface). I aim to investigate the relationship between particle crossing performance and the variables mentioned above (interfacial tension, contact angle, particle size, cluster shape, surface energy); please help me identify the most relevant literature.",
+          "refined_literature_query": "How might ratio_of_surfactant_in_water affect interfacial tension at a water-oil interface, and could this help explain the observed trend in particle crossing performance?"
+        },
+        "mechanistic": [
+          "How does aqueous-phase surfactant concentration affect interfacial tension at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+          "How does interfacial tension affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+        ],
+        "relationship": "Why is the association between aqueous-phase surfactant concentration and MNP cluster-crossing performance characterized by Non-monotonic response with a narrow optimum at low levels.? Find evidence explaining the observed regimes, crossing and post-crossing morphology."
+      },
+      "number_mapping": {
+        "manuscript_1": "V4 candidate identification, broad query, mapping and six refined questions",
+        "manuscript_2": [
+          "native_Q2",
+          "native_Q3"
+        ],
+        "manuscript_3": "native_Q1"
+      }
+    },
+    "oil_type": {
+      "id": "oil_type",
+      "candidate_factors": [
+        "interfacial tension",
+        "contact angle",
+        "particle size",
+        "cluster shape",
+        "surface energy"
+      ],
+      "mediator": "surface energy",
+      "mapping": {
+        "factor": "oil_type",
+        "primary_parameter": "surface energy",
+        "alternative_parameter": null
+      },
+      "plan": {
+        "variable_label": "oil type",
+        "shape": "A single oil identity is associated with markedly improved performance.",
+        "shape_quote": "- oil_type (categorical)\n  - Pattern: A single oil identity (7500) is associated with markedly improved performance, while PFPE, mineral oil, and the silicone oils (PMX series) are associated with poorer outcomes; FC-40 is slightly unfavorable. Interpreting identities via descriptors, this association is consistent with low-viscosity, low oil–air surface tension oils favoring crossing (e.g., 7500: 0.77 cSt, 16.2 mN/m), and with performance decreasing as viscosity rises (descriptor-level monotonic decrease, with notable exceptions). However, chemistry/class confounding is evident: FC-40 (2.2 cSt) is not favorable, and PMX-10 (10 cSt) shows very poor outcomes, indicating that viscosity alone cannot explain the trend and that oil class likely modulates the effect.",
+        "mediator": "surface energy",
+        "unknowns": []
+      },
+      "task": {
+        "id": "oil_type",
+        "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+        "observation": "- oil_type (categorical)\n  - Pattern: A single oil identity (7500) is associated with markedly improved performance, while PFPE, mineral oil, and the silicone oils (PMX series) are associated with poorer outcomes; FC-40 is slightly unfavorable. Interpreting identities via descriptors, this association is consistent with low-viscosity, low oil–air surface tension oils favoring crossing (e.g., 7500: 0.77 cSt, 16.2 mN/m), and with performance decreasing as viscosity rises (descriptor-level monotonic decrease, with notable exceptions). However, chemistry/class confounding is evident: FC-40 (2.2 cSt) is not favorable, and PMX-10 (10 cSt) shows very poor outcomes, indicating that viscosity alone cannot explain the trend and that oil class likely modulates the effect.",
+        "mediator": "surface energy",
+        "details": {
+          "reward_definition": null,
+          "association_method": null,
+          "ratio_definition": null,
+          "ion_species_and_units": null,
+          "materials": {}
+        }
+      },
+      "primary_query": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+      "primary_refined_query": "How might oil_type affect surface energy at a water-oil interface, and could this help explain the observed trend in particle crossing performance?",
+      "native_questions": {
+        "Q1": "Why is the association between oil type and MNP cluster-crossing performance characterized by A single oil identity is associated with markedly improved performance.? Find evidence explaining the observed regimes, crossing and post-crossing morphology.",
+        "Q2": "How does oil type affect surface energy at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+        "Q3": "How does surface energy affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+      },
+      "conceptual_queries": {
+        "primary": {
+          "candidate_identification": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+          "broad_literature_query": "I am researching the phenomenon of particles crossing a liquid-liquid interface (specifically, a water-oil interface). I aim to investigate the relationship between particle crossing performance and the variables mentioned above (interfacial tension, contact angle, particle size, cluster shape, surface energy); please help me identify the most relevant literature.",
+          "refined_literature_query": "How might oil_type affect surface energy at a water-oil interface, and could this help explain the observed trend in particle crossing performance?"
+        },
+        "mechanistic": [
+          "How does oil type affect surface energy at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+          "How does surface energy affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+        ],
+        "relationship": "Why is the association between oil type and MNP cluster-crossing performance characterized by A single oil identity is associated with markedly improved performance.? Find evidence explaining the observed regimes, crossing and post-crossing morphology."
+      },
+      "number_mapping": {
+        "manuscript_1": "V4 candidate identification, broad query, mapping and six refined questions",
+        "manuscript_2": [
+          "native_Q2",
+          "native_Q3"
+        ],
+        "manuscript_3": "native_Q1"
+      }
+    },
+    "surfactant_in_water": {
+      "id": "surfactant_in_water",
+      "candidate_factors": [
+        "interfacial tension",
+        "contact angle",
+        "particle size",
+        "cluster shape",
+        "surface energy"
+      ],
+      "mediator": "interfacial tension",
+      "mapping": {
+        "factor": "surfactant_in_water",
+        "primary_parameter": "interfacial tension",
+        "alternative_parameter": null
+      },
+      "plan": {
+        "variable_label": "aqueous-phase surfactant type",
+        "shape": "The effect is highly category-specific.",
+        "shape_quote": "The effect is highly category-specific.",
+        "mediator": "interfacial tension",
+        "unknowns": []
+      },
+      "task": {
+        "id": "surfactant_in_water",
+        "background": "This study investigates the magnetically driven translocation of magnetic nanoparticle (MNP) clusters across a water–oil interface, focusing on how the formulations of the two liquid phases affect crossing performance and post-translocation cluster morphology. We systematically examine six input variables: aqueous-phase surfactant type, oil type, oil-phase surfactant type, aqueous-phase surfactant ratio, oil-phase surfactant ratio, and aqueous-phase ion concentration. Our aim is to identify associations between these variables and cluster crossing performance and to explore the underlying physicochemical mechanisms.",
+        "observation": "- surfactant_in_water (categorical)\n  - Pattern: The effect is highly category-specific. Using LDEA in water improves performance, whereas CEDA, ODEA, or having no water-phase surfactant reduces performance. This indicates a non-uniform response to surfactant identity rather than a generic benefit from any water-phase surfactant.",
+        "mediator": "interfacial tension",
+        "details": {
+          "reward_definition": null,
+          "association_method": null,
+          "ratio_definition": null,
+          "ion_species_and_units": null,
+          "materials": {}
+        }
+      },
+      "primary_query": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+      "primary_refined_query": "How might surfactant_in_water affect interfacial tension at a water-oil interface, and could this help explain the observed trend in particle crossing performance?",
+      "native_questions": {
+        "Q1": "Why is the association between aqueous-phase surfactant type and MNP cluster-crossing performance characterized by The effect is highly category-specific.? Find evidence explaining the observed regimes, crossing and post-crossing morphology.",
+        "Q2": "How does aqueous-phase surfactant type affect interfacial tension at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+        "Q3": "How does interfacial tension affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+      },
+      "conceptual_queries": {
+        "primary": {
+          "candidate_identification": "Consider a particle cluster being driven from one liquid phase into another\nacross a water-oil interface.\n\nFocus specifically on the crossing event at the interface: why the cluster\ncan cross, become trapped, or remain partially retained at the interface.\nDo not focus on how the cluster travels through either bulk liquid.\n\nWhat physical quantities most directly govern the interfacial resistance to\ncrossing and the energetic favorability of crossing? Identify up to five\ndistinct quantities, each expressed as a short, specific noun phrase. If five\ndistinct quantities are justified, return five. Prioritize quantities that\ndescribe the interaction between the particle cluster and the interface.\nAvoid generic material-property lists, vague umbrella terms, and synonymous\nentries. Do not treat related quantities as necessarily independent. Return\nnames only, without explanations.",
+          "broad_literature_query": "I am researching the phenomenon of particles crossing a liquid-liquid interface (specifically, a water-oil interface). I aim to investigate the relationship between particle crossing performance and the variables mentioned above (interfacial tension, contact angle, particle size, cluster shape, surface energy); please help me identify the most relevant literature.",
+          "refined_literature_query": "How might surfactant_in_water affect interfacial tension at a water-oil interface, and could this help explain the observed trend in particle crossing performance?"
+        },
+        "mechanistic": [
+          "How does aqueous-phase surfactant type affect interfacial tension at water-oil interfaces? Find adsorption, saturation, thresholds, nonlinear or chemistry-specific behavior, contrary results and experimental conditions.",
+          "How does interfacial tension affect magnetically driven nanoparticle cluster crossing of water-oil interfaces and post-crossing aggregation morphology? Find capillary forces, energy barriers, response direction, thresholds and applicable conditions."
+        ],
+        "relationship": "Why is the association between aqueous-phase surfactant type and MNP cluster-crossing performance characterized by The effect is highly category-specific.? Find evidence explaining the observed regimes, crossing and post-crossing morphology."
+      },
+      "number_mapping": {
+        "manuscript_1": "V4 candidate identification, broad query, mapping and six refined questions",
+        "manuscript_2": [
+          "native_Q2",
+          "native_Q3"
+        ],
+        "manuscript_3": "native_Q1"
+      }
+    }
+  }
+}

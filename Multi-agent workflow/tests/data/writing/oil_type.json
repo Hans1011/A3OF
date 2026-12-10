@@ -1,0 +1,1551 @@
+{
+  "facts": [
+    {
+      "id": "F0001",
+      "claim": "The highest recorded maximum interfacial excess concentration is 3.9 μmol/m² for SDS at the air interface.",
+      "conditions": "air interface",
+      "entity": "SDS",
+      "process": "measurement of maximum interfacial excess concentration",
+      "source_outcome": "3.9 μmol/m²",
+      "evidence_ids": [
+        "R0001"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0001",
+          "quote": "The highest recorded $\\Gamma_{\\infty}$ is 3.9 $\\mu \\text{mol}/\\text{m}^{2}$ for SDS at the air interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0002",
+      "claim": "Initial interfacial tension decreases significantly as the oil phase becomes more polar, dropping from 72 mN/m at the air/water interface to 8.5 mN/m at the 1-octanol/water interface.",
+      "conditions": "air/water to 1-octanol/water interfaces",
+      "entity": "oil phase polarity, initial interfacial tension",
+      "process": "correlation",
+      "source_outcome": "decreases from 72 mN/m to 8.5 mN/m",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "Initial interfacial tension decreases significantly as the oil phase becomes more polar, dropping from 72 mN/m at the air/water interface to just 8.5 mN/m at the 1-octanol/water interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0003",
+      "claim": "The maximum interfacial excess concentration generally declines with increasing oil polarity.",
+      "conditions": "increasing oil polarity",
+      "entity": "oil polarity, maximum interfacial excess concentration",
+      "process": "correlation",
+      "source_outcome": "declines with increasing oil polarity",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "the maximum interfacial excess concentration ($\\Gamma_{\\infty}$) generally declines with increasing oil polarity"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0004",
+      "claim": "At the n-hexadecane interface, SDS and DTAB both achieve a maximum interfacial excess concentration of 3.1 μmol/m².",
+      "conditions": "n-hexadecane interface",
+      "entity": "SDS, DTAB, n-hexadecane interface",
+      "process": "adsorption",
+      "source_outcome": "3.1 μmol/m²",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "at the n-hexadecane interface, both achieve a $\\Gamma_{\\infty}$ of 3.1 $\\mu \\text{mol}/\\text{m}^{2}$"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0005",
+      "claim": "At the air interface, SDS and DTAB achieve maximum interfacial excess concentrations of 3.9 and 3.6 μmol/m² respectively.",
+      "conditions": "air interface",
+      "entity": "SDS, DTAB, air interface",
+      "process": "adsorption",
+      "source_outcome": "3.9 and 3.6 μmol/m² respectively",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "compared to 3.9 and 3.6 respectively at the air interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0006",
+      "claim": "Brij 35 consistently shows lower maximum interfacial excess concentration values than the ionic surfactants at nonpolar interfaces.",
+      "conditions": "nonpolar interfaces",
+      "entity": "Brij 35, ionic surfactants, nonpolar interfaces",
+      "process": "adsorption comparison",
+      "source_outcome": "lower maximum interfacial excess concentration for Brij 35",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "Brij 35 consistently shows lower $\\Gamma_{\\infty}$ values than the ionic surfactants at nonpolar interfaces"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0007",
+      "claim": "No stable droplet could be formed for measurement of DTAB at the 1-octanol interface.",
+      "conditions": "1-octanol interface",
+      "entity": "DTAB, 1-octanol interface",
+      "process": "droplet formation",
+      "source_outcome": "no stable droplet could be formed",
+      "evidence_ids": [
+        "R0002"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0002",
+          "quote": "no stable droplet could be formed for measurement in this specific condition"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0008",
+      "claim": "Higher interfacial competition of surfactant and polar oil molecules caused the number of adsorbed molecules at the interface to drop.",
+      "conditions": "fluid interfaces",
+      "entity": "surfactant, polar oil molecules",
+      "process": "interfacial competition",
+      "source_outcome": "drop in number of adsorbed molecules",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "xperimental results of over 30 studies from the literature. The higher interfacial competition of surfactant and polar\nArticle Recommendations\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0004\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/45f643a75c462056c5594622d0ba9f7c2be98bfbd8af4a1b26a442fde32a36cc.jpg\" src=\"\" />\n\\*sı Supporting Information\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0005\" format=\"jpg\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/4c0e031312193ffb581abcb7a11bce01fcf0785736ff9abcfde282106a72e991.jpg\" src=\"\" />\n<drawing id=\"im-80e29f3f408b68c1dd642842549142b2-0006\" format=\"jpg\" caption=\"oil molecules caused the number of adsorbed molecules at the interface to drop. Further, we found that the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water. Hence, the nature of the oil afects the adsorption behavior and equilibrium state of the surfactant at fluid interfaces. These results broaden our understanding and enable better predictability of the interactions of surfactants with hydrophobic phases, which is essential for emulsion, foam, and capsule formation, pharmaceutical commodities, cosmetics, and many food products.\" path=\"008_10.1021_acs.langmuir.1c00668.blocks.assets/0893205931c11f88e0ac0eee9227822ad40e75843e6cd175424f20fec4f4f218.jpg\" src=\"\" />"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0009",
+      "claim": "The critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water.",
+      "conditions": "in water",
+      "entity": "critical micelle concentration, oil molecule solubility",
+      "process": "correlation",
+      "source_outcome": "correlates in water",
+      "evidence_ids": [
+        "R0005"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0005",
+          "quote": "the critical micelle concentration of surfactants in water correlates to the solubility of the oil molecules in water"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0010",
+      "claim": "Agen oil-water interfacial tensions are reduced with increasing temperature.",
+      "conditions": "increasing temperature",
+      "entity": "Agen oil-water interfacial tension, temperature",
+      "process": "dependence",
+      "source_outcome": "reduced with increasing temperature",
+      "evidence_ids": [
+        "R0006"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0006",
+          "quote": "the Agen oil−water IFTs are reduced with increasing temperature"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0011",
+      "claim": "The interfacial tension of the Agen oil-water system passes through a minimum value after initial reduction and rises to a long-term equilibrium value below the initial interfacial tension.",
+      "conditions": "T = 393.15 K, pressures of 0.5 and 5 MPa",
+      "entity": "Agen oil-water system, interfacial tension",
+      "process": "temporal behavior",
+      "source_outcome": "passes through a minimum then rises to equilibrium below initial",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "the IFT passes through a minimum value after initial reduction and gradually rises to a long-term equilibrium value which is nevertheless below the initial IFT"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0012",
+      "claim": "At the lowest temperature, oil-brine interfacial tension was slightly lower than oil-water interfacial tension, but at high temperatures they were similar.",
+      "conditions": "lowest vs high temperatures",
+      "entity": "oil-brine interfacial tension, oil-water interfacial tension",
+      "process": "comparison",
+      "source_outcome": "oil-brine slightly lower at low temperature, similar at high temperature",
+      "evidence_ids": [
+        "R0007"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0007",
+          "quote": "At the lowest temperature investigated, it was generally found that the oil-brine IFT was slightly lower than the oil-water IFT at the same pressure; however, at high temperatures the oil-water and oil-brine IFTs were similar"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0013",
+      "claim": "The addition of resins drastically lowers the interfacial tension, placing it an order of magnitude below the high values resulting from wax and asphaltene.",
+      "conditions": "time up to 8000 seconds",
+      "entity": "5 wt% wax, 0.5 wt% asphaltene, 5 wt% resins",
+      "process": "interfacial tension reduction",
+      "source_outcome": "resins drastically lower interfacial tension compared to wax and asphaltene",
+      "evidence_ids": [
+        "R0008"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0008",
+          "quote": "while wax and asphaltene result in high interfacial tension values similar to each other, the addition of resins drastically lowers the interfacial tension"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0014",
+      "claim": "Maize oil, cottonseed oil and rice bran oil were designated as medium interfacial tension vegetable oils with values of 29.64, 24, 19 and 22.71 mN/N.",
+      "conditions": "vegetable oils",
+      "entity": "Maize oil, cottonseed oil and rice bran oil",
+      "process": "designated to medium interfacial tension vegetable oil",
+      "source_outcome": "interfacial tension of 29.64, 24, 19 and 22.71 mN/N",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "Maize oil, cottonseed oil and rice bran oil with interfacial tension of 29.64, 24, 19 and 22.71 mN/N were designated to medium interfacial tension vegetable oil."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0015",
+      "claim": "Sesame oil spread on the oil-water interface more easily due to having the lowest interfacial tension of 3.34 mN/N.",
+      "conditions": "among all vegetable oils",
+      "entity": "sesame oil",
+      "process": "spread on oilwater interface more easily",
+      "source_outcome": "lowest interfacial tension of 3.34 mN/N",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "sesame oil with the lowest interfacial tension of 3.34 mN/N spread on oilwater interface more easily"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0016",
+      "claim": "7D rapeseed oil, pepper oil and peanut oil exhibited interfacial tensions of 7.74, 9.89 and 10 mN/N, respectively.",
+      "conditions": "vegetable oils",
+      "entity": "7D rapeseed oil, pepper oil and peanut oil",
+      "process": "exhibited interfacial tension",
+      "source_outcome": "7.74, 9.89 and 10 mN/N, respectively",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "7D rapeseed oil, pepper oil and peanut oil with interfacial tension of7.74, 9.89 and 10 mN/N, respectively."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0017",
+      "claim": "Physical refined oil untreated with neutralization containing abundant minor compositions showed lower interfacial tension than chemical refined oil.",
+      "conditions": "untreated with neutralization containing abundant minor compositions",
+      "entity": "physical refined oil",
+      "process": "showed lower IFT than chemical refined oil",
+      "source_outcome": "lower IFT",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "physical refined oil (extra olive oil, blend olive oil, peanut oil, sesame oil, 7D rapeseed oil and pepper oil) untreated with neutralization containing abundant minor compositions showed lower IFT than chemical refined oil."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0018",
+      "claim": "Minor compositions in chemical refined oil were removed during the refining process, particularly neutralization.",
+      "conditions": "particularly neutralization",
+      "entity": "minor compositions in chemical refined oil",
+      "process": "removed during refining process",
+      "source_outcome": "removal of minor compositions",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "the minor compositions in chemical refined oil were removed during refining process, particularly neutralization."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0019",
+      "claim": "Purified vegetable oil possessed absolutely higher interfacial tension than corresponding commercial oils.",
+      "conditions": "compared to commercial oils",
+      "entity": "purified vegetable oil",
+      "process": "possessed absolutely higher interfacial tension",
+      "source_outcome": "higher interfacial tension than corresponding commercial oils",
+      "evidence_ids": [
+        "R0012"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0012",
+          "quote": "purified vegetable oil possessed absolutely higher interfacial tension than corresponding commercial oils"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0020",
+      "claim": "SFO and RSO maintained high tensions, fluctuating between 30 and 45 mN/N even after 3000 seconds.",
+      "conditions": "after 3000 seconds",
+      "entity": "SFO and RSO",
+      "process": "maintain high tensions",
+      "source_outcome": "fluctuating between 30 and 45 mN/N even after 3000 seconds",
+      "evidence_ids": [
+        "R0013"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0013",
+          "quote": "SFO and RSO maintain high tensions, fluctuating between 30 and 45 mN/N even after 3000 seconds."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0021",
+      "claim": "Oils like MZO, SBO, CNO, and LNO stabilized between roughly 20 and 30 mN/N.",
+      "conditions": "middle range",
+      "entity": "MZO, SBO, CNO, and LNO",
+      "process": "stabilize",
+      "source_outcome": "between roughly 20 and 30 mN/N",
+      "evidence_ids": [
+        "R0013"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0013",
+          "quote": "oils like MZO, SBO, CNO, and LNO stabilize between roughly 20 and 30 mN/N."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0022",
+      "claim": "SSO dropped precipitously to below 10 mN/N within the first few hundred seconds and continued to decline toward 3-4 mN/N.",
+      "conditions": "within the first few hundred seconds",
+      "entity": "SSO",
+      "process": "drops precipitously and continues to decline",
+      "source_outcome": "below 10 mN/N within the first few hundred seconds and toward 3-4 mN/N",
+      "evidence_ids": [
+        "R0013"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0013",
+          "quote": "SSO drops precipitously to below 10 mN/N within the first few hundred seconds and continues to decline toward 3-4 mN/N."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0023",
+      "claim": "7DRSO and PPO showed sharp initial drops to settle around 8-10 mN/N.",
+      "conditions": "initial drops",
+      "entity": "7DRSO and PPO",
+      "process": "show sharp initial drops to settle",
+      "source_outcome": "around 8-10 mN/N",
+      "evidence_ids": [
+        "R0013"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0013",
+          "quote": "7DRSO and PPO show sharp initial drops to settle around 8-10 mN/N."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0024",
+      "claim": "The system minimizes F(z_p) to decide whether the particle adsorbs to the interface and how it distorts the surrounding fluid boundary.",
+      "conditions": "equilibrium position of the particle",
+      "entity": "system",
+      "process": "minimizes F(z_p)",
+      "source_outcome": "decide whether the particle adsorbs to the interface and how it distorts the surrounding fluid boundary",
+      "evidence_ids": [
+        "R0014"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0014",
+          "quote": " as the sum of interfacial contributions and an interaction term. Specifically, $\\gamma_{\\mathrm{ow}}$, $\\gamma_{\\mathrm{wp}}$, and $\\gamma_{\\mathrm{po}}$ represent the interfacial tension (energy densities) for the oil-water, water-particle, and particle-oil interfaces, respectively. Correspondingly, $A_{\\mathrm{ow}}$, $A_{\\mathrm{wp}}$, and $A_{\\mathrm{po}}$ denote the areas of these three distinct interfaces. The final term, $U_{\\mathrm{int}}$, accounts for the direct interaction energy between the interface and the particle, which may include van der Waals or electrostatic forces not captured by surface tension alone. This formulation is central to determining the equilibrium position of the particle; the system minimizes $F(z_{\\mathrm{p}})$ to decide whether the particle adsorbs to the interface and how it distorts the surrounding fluid boundary. It applies to colloidal science and soft matter physics, specifically addressing capillary interactions in systems where thermal fluctuations are negligible compared to macroscopic surface forces."
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0025",
+      "claim": "The equation defines the total free energy F of a spherical particle positioned at height z_p relative to a liquid-liquid interface.",
+      "conditions": "spherical particle at liquid-liquid interface",
+      "entity": "total free energy F",
+      "process": "defines",
+      "source_outcome": "of a spherical particle positioned at height z_p relative to a liquid-liquid interface",
+      "evidence_ids": [
+        "R0016"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0016",
+          "quote": "F (z _ {\\mathrm{p}}) = \\gamma_ {\\mathrm{ow}} A _ {\\mathrm{ow}} + \\gamma_ {\\mathrm{wp}} A _ {\\mathrm{wp}} + \\gamma_ {\\mathrm{po}} A _ {\\mathrm{po}} + U _ {\\mathrm{int}}\n[Equation Name]particle_interface_free_energy\n\nThis equation defines the total free energy $F$ of a spherical particle positioned at height $z_{\\mathrm{p}}$ relative to a liquid-liquid interface. The model considers the system's energetics as the sum of interfacial contributions and an interaction term. Specifically, $\\gamma_{\\mathrm{ow}}$, $\\gamma_{\\mathrm{wp}}$, and $\\gamma_{\\mathrm{po}}$ represent the interfacial tension (energy densities) for the oil-water, water-particle, and particle-oil interfaces, respectively. Correspondingly, $A_{\\mathrm{ow}}$, $A_{\\mathrm{wp}}$, and $A_{\\mathrm{po}}$ denote the areas of these three distinct interfaces. The final term, $U_{\\mathrm{int}}$, accounts for the direct interaction energy between the interface and the particle, which may include van der Waals or electrostatic forces not captured by surface tension alone. This formulation is central to determining the equilibrium position of the particle; the system minimizes $F(z_{\\mathrm{p}})$ to decide whether the particle adsorbs to the interface and how it distorts the surrounding flui"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0026",
+      "claim": "The adsorbed particle must overcome an energy barrier due to interface deformation in order to cross-over to the other liquid.",
+      "conditions": "particle is adsorbed",
+      "entity": "particle",
+      "process": "must overcome an energy barrier due to the interface deformation",
+      "source_outcome": "cross-over to the other liquid",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "the particle is adsorbed and must overcome an energy barrier due to the interface deformation in order to cross-over to the other liquid."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0027",
+      "claim": "If the energy barrier is overcome, the interface suffers a snap-out instability, following which the particle is released by the capillary force and the interface resumes its flat shape.",
+      "conditions": "barrier is overcome",
+      "entity": "interface",
+      "process": "suffers another instability (snap-out)",
+      "source_outcome": "particle is released by the capillary force and the interface resumes its flat shape",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "the interface suffers another instability (snap-out), following which the particle is released by the capillary force and the interface resumes its flat shape."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0028",
+      "claim": "For contact angle values typical to oil-silica-water systems, a particle can protrude through the interface over a distance 6 to 7 times its radius before the snap-out occurs.",
+      "conditions": "contact angle values typical to oil–silica–water systems",
+      "entity": "particle",
+      "process": "protrude through the interface",
+      "source_outcome": "over a distance 6 to 7 times its radius before the snap-out occurs",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "For contact angle values typical to oil–silica–water systems, a particle can protrude through the interface over a distance 6 to 7 times its radius before the snap-out occurs."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0029",
+      "claim": "Capillary forces dominate over surface forces and dictate how the snap-in occurs for particles in the micrometer range and larger.",
+      "conditions": "particles in the micrometer range and larger",
+      "entity": "Capillary forces",
+      "process": "dominate over surface forces and dictate how the snap-in occurs",
+      "source_outcome": "capillary domination",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "Capillary forces dominate over surface forces and dictate how the snap-in occurs."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0030",
+      "claim": "For particle sizes smaller than about 100 nm, the presence of surface forces modifies the interface configuration and the free energy jump at the snap-in instability.",
+      "conditions": "particle sizes smaller than about 100 nm",
+      "entity": "surface forces",
+      "process": "modifies the interface configuration and the free energy jump at the snap-in instability",
+      "source_outcome": "modification of interface configuration and free energy jump",
+      "evidence_ids": [
+        "R0018"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0018",
+          "quote": "The presence of surface forces modifies the interface configuration and the free energy jump at the snap-in instability."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0031",
+      "claim": "The equation represents the global force balance for a cluster of particles floating at a fluid interface.",
+      "conditions": "derived by integrating local Young-Laplace pressure condition",
+      "entity": "cluster of particles",
+      "process": "floating at fluid interface",
+      "source_outcome": "global force balance",
+      "evidence_ids": [
+        "R0021"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0021",
+          "quote": "This equation represents the global force balance for a cluster of particles floating at a fluid interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0032",
+      "claim": "The left-hand side denotes the net capillary force acting on the cluster boundary.",
+      "conditions": "calculated as line integral of surface tension multiplied by sine of local interface tilt angle",
+      "entity": "cluster boundary",
+      "process": "net capillary force acting on",
+      "source_outcome": "line integral of surface tension",
+      "evidence_ids": [
+        "R0022"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0022",
+          "quote": "The left-hand side denotes the net capillary force acting on the cluster boundary"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0033",
+      "claim": "The equation defines the approximate critical non-dimensional external force required to trigger the collective detachment of a cluster of N particles from a fluid interface.",
+      "conditions": "assumes axial symmetry, models interface deformation as spherical cap, valid when cluster radius is much smaller than capillary length",
+      "entity": "cluster of N particles",
+      "process": "collective detachment from fluid interface",
+      "source_outcome": "critical non-dimensional external force",
+      "evidence_ids": [
+        "R0023"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0023",
+          "quote": "This equation defines the approximate critical non-dimensional external force $f_{crit}^*$ required to trigger the collective detachment of a cluster of $N$ particles from a fluid interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0034",
+      "claim": "Larger or denser clusters require relatively less force per particle area to detach due to surface tension effects.",
+      "conditions": "scaling with packing fraction and particle number",
+      "entity": "larger or denser clusters",
+      "process": "detach due to surface tension effects",
+      "source_outcome": "require relatively less force per particle area",
+      "evidence_ids": [
+        "R0024"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0024",
+          "quote": "indicating that larger or denser clusters require relatively less force per particle area to detach due to surface tension effects."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0035",
+      "claim": "Surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface.",
+      "conditions": "motor moves through the interface",
+      "entity": "surfactants with denser packing at the interface",
+      "process": "contribute to formation of emulsion droplet",
+      "source_outcome": "emulsion droplet formation",
+      "evidence_ids": [
+        "R0025"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0025",
+          "quote": "surfactants with denser packing at the interface contribute to the formation of an emulsion droplet when the motor moves through the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0036",
+      "claim": "Nanoparticles with a size of 75 nm and no stabilizer are not able to penetrate through the interface.",
+      "conditions": "no stabilizer was used",
+      "entity": "nanoparticles with a size of 75 nm",
+      "process": "penetrate through the interface",
+      "source_outcome": "not able to penetrate",
+      "evidence_ids": [
+        "R0026"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0026",
+          "quote": "they are not able to penetrate through the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0037",
+      "claim": "Individual nanoparticles are not able to cross the interface because their size is less than a certain threshold.",
+      "conditions": "size is less than threshold",
+      "entity": "Individual nanoparticles",
+      "process": "cross the interface",
+      "source_outcome": "not able to cross",
+      "evidence_ids": [
+        "R0027"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0027",
+          "quote": " stop at the interface and agglomerate with each other for a certain period of time."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0038",
+      "claim": "If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface.",
+      "conditions": "magnetic force less than elastic force",
+      "entity": "movable motor",
+      "process": "deform the interface",
+      "source_outcome": "cannot deform",
+      "evidence_ids": [
+        "R0028"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0028",
+          "quote": "If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0039",
+      "claim": "If the condition is met, the motor is either unable to penetrate the interface or it penetrates through it but the liquid phase is not transferred along with the motor.",
+      "conditions": "condition (4) is met",
+      "entity": "motor",
+      "process": "penetrate the interface",
+      "source_outcome": "unable to penetrate or liquid phase not transferred",
+      "evidence_ids": [
+        "R0028"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0028",
+          "quote": "If condition (4) is met, then the motor is either unable to penetrate the interface or it penetrates through it but the liquid phase is not transferred along with the motor"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0040",
+      "claim": "The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations.",
+      "conditions": "action of thermal fluctuations",
+      "entity": "liquid film",
+      "process": "rupture",
+      "source_outcome": "formation of a hole under thermal fluctuations",
+      "evidence_ids": [
+        "R0028"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0028",
+          "quote": "The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0041",
+      "claim": "The probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface.",
+      "conditions": "increase in packing density of surfactant molecules at the interface",
+      "entity": "probability of hole formation in a liquid film",
+      "process": "increases",
+      "source_outcome": "increase in packing density of surfactant molecules",
+      "evidence_ids": [
+        "R0028"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0028",
+          "quote": "the probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0042",
+      "claim": "Moving motors deform the oil–water interface and penetrate into the adjacent phase along with the liquid in which they were originally dispersed.",
+      "conditions": "originally dispersed in liquid",
+      "entity": "Moving motors",
+      "process": "deform the oil–water interface and penetrate into the adjacent phase",
+      "source_outcome": "penetrate along with liquid",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "Moving motors deform the oil–water interface and penetrate into the adjacent phase along with the liquid in which they were originally dispersed."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0043",
+      "claim": "In the rear region of the movable motor, a liquid film is formed, the thickness of which decreases with time and, upon reaching a certain critical value, it breaks.",
+      "conditions": "decreases with time",
+      "entity": "liquid film in the rear region of the movable motor",
+      "process": "thickness decreases with time and breaks",
+      "source_outcome": "reaches a certain critical value",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "In the rear region of the movable motor, a liquid film is formed, the thickness of which decreases with time and, upon reaching a certain critical value, it breaks"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0044",
+      "claim": "As a result, an emulsion drop containing magnetic particles is formed in the adjacent phase.",
+      "conditions": "liquid film breaks",
+      "entity": "emulsion drop containing magnetic particles",
+      "process": "formed in the adjacent phase",
+      "source_outcome": "formation of emulsion drop",
+      "evidence_ids": [
+        "R0029"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0029",
+          "quote": "As a result, an emulsion drop containing magnetic particles is formed in the adjacent phase"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0045",
+      "claim": "A magnetic motor fails to penetrate an oil-water interface or penetrates without transferring liquid when its radius is below a critical threshold.",
+      "conditions": "motor radius R < (3 sigma_ow / 2 M grad B)^1/2",
+      "entity": "magnetic motor",
+      "process": "fails to penetrate an oil-water interface or penetrates without transferring liquid",
+      "source_outcome": "elastic restoring force of the interface exceeds the magnetic force",
+      "evidence_ids": [
+        "R0031"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0031",
+          "quote": "This inequality defines the critical condition under which a magnetic motor fails to penetrate an oil-water interface or penetrates without transferring liquid."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0046",
+      "claim": "The liquid film forming behind the moving motor is cylindrical, increasing the interface area and surface energy.",
+      "conditions": "motor is displaced by a distance Delta z",
+      "entity": "liquid film behind moving motor",
+      "process": "forms as cylindrical shape",
+      "source_outcome": "surface energy increases by 2 pi sigma_ow R Delta z",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "The liquid film that forms behind the moving motor is supposed to be cylindrical (Fig. 3f). The motion of the motor is accompanied by an increase in the area of the interface. If the motor is displaced by a distance Δz, then the surface energy increases by $\\Delta W = ~ 2 \\pi \\sigma _ { o w } R \\Delta z .$"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0047",
+      "claim": "A movable motor cannot deform the interface if the magnetic force is less than the elastic force.",
+      "conditions": "magnetic force acting on the motor is less than the elastic force",
+      "entity": "movable motor",
+      "process": "cannot deform the interface",
+      "source_outcome": "unable to penetrate the interface or penetrates without liquid phase transfer",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "If the magnetic force acting on the motor is less than the elastic force, then the movable motor cannot deform the interface (Fig. 3d)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0048",
+      "claim": "The liquid film behind the motor must break for an emulsion drop to form, occurring via hole formation from thermal fluctuations.",
+      "conditions": "formation of a hole under the action of thermal fluctuations",
+      "entity": "liquid film behind the motor",
+      "process": "breaks",
+      "source_outcome": "emulsion drop forms",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "In order for the emulsion drop to form, the liquid film behind the motor needs to break (stage III, Fig. 3c). The rupture of the liquid film occurs as a result of the formation of a hole under the action of thermal fluctuations."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0049",
+      "claim": "The probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface.",
+      "conditions": "increase in the packing density of surfactant molecules at the interface",
+      "entity": "probability of hole formation in a liquid film",
+      "process": "increases",
+      "source_outcome": "increase in the packing density of surfactant molecules at the interface",
+      "evidence_ids": [
+        "R0032"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0032",
+          "quote": "It is known that the probability of hole formation in a liquid film increases with an increase in the packing density of surfactant molecules at the interface [74]."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0050",
+      "claim": "The motor is adsorbed on the interface if the coordinate condition is satisfied.",
+      "conditions": "0 <= z* <= 2R",
+      "entity": "motor",
+      "process": "is adsorbed on the interface",
+      "source_outcome": "adsorbed on the interface",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "The motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0051",
+      "claim": "The motor penetrates through the interface under magnetic force if its radius is greater than the critical value.",
+      "conditions": "R > R*",
+      "entity": "motor",
+      "process": "penetrates through the interface",
+      "source_outcome": "penetrates through the interface",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0052",
+      "claim": "Small magnetic motors cannot move through the oil-water interface because the magnetic force is insufficient to overcome the energy barrier.",
+      "conditions": "magnetic force affecting them is less than the value that is necessary to overcome the energy barrier",
+      "entity": "small magnetic motors",
+      "process": "are not able to move through the oil–water interface",
+      "source_outcome": "not able to move through the oil–water interface",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0053",
+      "claim": "9 nm nanoparticles stabilized by oleic acid do not form clusters in a magnetic field due to steric repulsion.",
+      "conditions": "Oleic acid was used to stabilize ferrofluid",
+      "entity": "individual nanoparticles with a size of 9 nm",
+      "process": "did not form clusters in a magnetic field",
+      "source_outcome": "did not form clusters",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0054",
+      "claim": "9 nm nanoparticles cannot penetrate through the interface because their size is less than the critical value.",
+      "conditions": "size is less than the critical value",
+      "entity": "individual nanoparticles with a size of 9 nm",
+      "process": "are not able to penetrate through the interface",
+      "source_outcome": "not able to penetrate through the interface",
+      "evidence_ids": [
+        "R0034"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0034",
+          "quote": "Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0055",
+      "claim": "75 nm nanoparticles form clusters in a magnetic field when no stabilizer is used.",
+      "conditions": "no stabilizer was used",
+      "entity": "nanoparticles with a size of 75 nm",
+      "process": "formed clusters in a magnetic field",
+      "source_outcome": "formed clusters",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0056",
+      "claim": "Subcritical clusters stop at the interface and agglomerate with each other for a period of time.",
+      "conditions": "for a certain period of time",
+      "entity": "Subcritical clusters",
+      "process": "stop at the interface and agglomerate with each other",
+      "source_outcome": "stop at the interface and agglomerate",
+      "evidence_ids": [
+        "R0035"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0035",
+          "quote": "Subcritical clusters stop at the interface and agglomerate with each other for a certain period of time."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0057",
+      "claim": "Fe3O4 particles in tridecane moving to the aqueous phase cross the interface without liquid transfer or form a tridecane-in-water emulsion if HLB > 15.0.",
+      "conditions": "HLB > 15.0",
+      "entity": "Fe3O4 particles dispersed in tridecane",
+      "process": "move across the oil–water interface",
+      "source_outcome": "without liquid phase transfer, or formation of a tridecane in-water emulsion",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "The data in Fig. 5 indicate that $\\mathrm { i f \\ H L B } > 1 5 . 0 ,$ then the motors move across the oil–water interface either without liquid phase transfer, or their motion is accompanied by the formation of a tridecane in-water emulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0058",
+      "claim": "A tridecane-in-water emulsion forms when using surfactants with HLB > 15.0 such as SDS, Tween 20, and Tween 80.",
+      "conditions": "using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80",
+      "entity": "tridecane-in-water emulsion",
+      "process": "is formed",
+      "source_outcome": "formation of a tridecane-in-water emulsion",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "This relates to the fact that tridecane-in-water emulsion is formed when using surfactants with HLB > 15.0 such as SDS, Tween 20 and Tween 80 (Fig. 5)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0059",
+      "claim": "The movable motor only deforms the interface and cannot form a tridecane-in-water emulsion when using Span 60 with HLB = 4.7.",
+      "conditions": "using Span 60 with HLB = 4.7",
+      "entity": "movable motor",
+      "process": "only deforms the interface",
+      "source_outcome": "tridecane-in-water emulsion cannot be formed",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "However, when using Span 60 with HLB = 4.7, the tridecane-in-water emulsion cannot be formed, so the movable motor only deforms the interface (Fig. 5d)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0060",
+      "claim": "A water-in-oil emulsion forms when using surfactant Span 60 with HLB = 4.7.",
+      "conditions": "usage of surfactant Span 60 with HLB = 4.7",
+      "entity": "water-in-oil emulsion",
+      "process": "is formed",
+      "source_outcome": "synthesis of water-in-oil emulsion",
+      "evidence_ids": [
+        "R0037"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0037",
+          "quote": "The data in Fig. 5d indicates that the usage of surfactant Span 60 with HLB = 4.7 forms water-in-oil emulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0061",
+      "claim": "Motors no longer cross the interface but only deform it when HLB is greater than 10.",
+      "conditions": "HLB being greater than 10",
+      "entity": "motors",
+      "process": "no longer cross the interface, but only deform it",
+      "source_outcome": "no longer cross the interface",
+      "evidence_ids": [
+        "R0036"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0036",
+          "quote": "ing greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AO"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0062",
+      "claim": "Motors cross the interface despite high HLB when using ionic surfactants like SDS, CTAB, or AOT.",
+      "conditions": "using ionic surfactants, such as SDS, CTAB or AOT",
+      "entity": "motors",
+      "process": "cross the interface",
+      "source_outcome": "exception to HLB > 10 rule",
+      "evidence_ids": [
+        "R0036"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0036",
+          "quote": "ing greater than 10, the motors no longer cross the interface, but only deform it (Fig. 6d, Video S5, Supplementary material). With but few exceptions, this rule is always followed. Exceptions occur when using ionic surfactants, such as SDS (Fig. 6a),\nCTAB (Fig. 4g) or AO"
+        }
+      ],
+      "anchor_status": "full_declared_source_window_short_quote_unlocated",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0063",
+      "claim": "The liquid film between the cluster surface and the oil-water interface breaks much more easily when using ionic surfactants.",
+      "conditions": "using ionic surfactants",
+      "entity": "liquid film between the cluster surface and the oil–water interface",
+      "process": "breaks much more easily",
+      "source_outcome": "easier film rupture",
+      "evidence_ids": [
+        "R0039"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0039",
+          "quote": "The liquid film between the cluster surface and the oil–water interface breaks much more easily when using ionic surfactants."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0064",
+      "claim": "Marangoni flow arises during the stretching of the oil-water interface, directed from low to high surface tension.",
+      "conditions": "stretching of the oil–water interface",
+      "entity": "Marangoni flow",
+      "process": "arises",
+      "source_outcome": "directed from the region of low surface tension in the direction of its increase",
+      "evidence_ids": [
+        "R0038"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0038",
+          "quote": "At the first stage, on account of stretching of the oil–water interface, a Marangoni flow arises, which is directed from the region of low surface tension in the direction of its increase (stage II, Fig. 3b)."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0065",
+      "claim": "Marangoni flow prevents the liquid film between the motor surface and the interface from decreasing in thickness.",
+      "conditions": "Marangoni flow occurs",
+      "entity": "Marangoni flow",
+      "process": "prevents a decrease in the thickness of the liquid film",
+      "source_outcome": "prevents decrease in thickness of the liquid film between motor surface and interface",
+      "evidence_ids": [
+        "R0038"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0038",
+          "quote": "The Marangoni flow prevents a decrease in the thickness of the liquid film between motor surface and interface."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0066",
+      "claim": "If the intensity of the Marangoni flow is small, the liquid film breaks and the motor enters the neighboring phase without transferring the liquid phase.",
+      "conditions": "intensity of the Marangoni flow is small",
+      "entity": "liquid film",
+      "process": "breaks",
+      "source_outcome": "motor occurs in the neighboring phase without liquid phase transfer",
+      "evidence_ids": [
+        "R0038"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0038",
+          "quote": "If the intensity of the Marangoni flow is small, then the liquid film breaks and the motor occurs in the neighboring phase. A distinctive feature of this case is that the liquid phase is not transferred along with the motor"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0067",
+      "claim": "The motor stops at the interface when the condition F_w = 0 is met.",
+      "conditions": "F_w = 0",
+      "entity": "motor, interface",
+      "process": "stop",
+      "source_outcome": "stopping condition met",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "The motor will stop at the interface if the condition $F _ { w } = 0$ is met."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0068",
+      "claim": "The motor is adsorbed on the interface if the condition 0 <= z* <= 2R is satisfied.",
+      "conditions": "0 <= z* <= 2R",
+      "entity": "motor, interface",
+      "process": "adsorbed",
+      "source_outcome": "adsorption condition satisfied",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "The motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0069",
+      "claim": "The motor penetrates through the interface under the magnetic force if its radius is greater than the critical value.",
+      "conditions": "R > R*",
+      "entity": "motor, interface, magnetic force",
+      "process": "penetrates",
+      "source_outcome": "penetration through interface",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0070",
+      "claim": "Small magnetic motors cannot move through the oil-water interface because the magnetic force is less than the value necessary to overcome the energy barrier.",
+      "conditions": "magnetic force < energy barrier",
+      "entity": "small magnetic motors, oil-water interface, magnetic force, energy barrier",
+      "process": "not able to move",
+      "source_outcome": "inability to cross interface",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0071",
+      "claim": "Oleic acid was used to stabilize a ferrofluid based on 9 nm nanoparticles.",
+      "conditions": "nanoparticle size = 9 nm",
+      "entity": "Oleic acid, ferrofluid, 9 nm nanoparticles",
+      "process": "stabilize",
+      "source_outcome": "stabilization of ferrofluid",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0072",
+      "claim": "The 9 nm nanoparticles did not form clusters in a magnetic field due to steric repulsion.",
+      "conditions": "presence of magnetic field, steric repulsion",
+      "entity": "9 nm nanoparticles, magnetic field",
+      "process": "did not form clusters",
+      "source_outcome": "lack of clustering",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "such nanoparticles did not form clusters in a magnetic field due to steric repulsion."
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    },
+    {
+      "id": "F0073",
+      "claim": "The size of the individual 9 nm nanoparticles is less than the critical value.",
+      "conditions": "nanoparticle size = 9 nm",
+      "entity": "9 nm nanoparticles, critical value",
+      "process": "is less than",
+      "source_outcome": "size relation to critical value",
+      "evidence_ids": [
+        "R0041"
+      ],
+      "literal_anchors": [
+        {
+          "source_id": "R0041",
+          "quote": "the size of individual nanoparticles with a size of 9 nm is less than the critical value"
+        }
+      ],
+      "anchor_status": "exact",
+      "status": "source_anchored_candidate_not_independent_verification"
+    }
+  ],
+  "branches": {
+    "branches": [
+      {
+        "id": "B1",
+        "label": "Oil phase polarity, composition, temperature, and minor components effects on interfacial tension",
+        "fact_ids": [
+          "F0002",
+          "F0003",
+          "F0008",
+          "F0009",
+          "F0010",
+          "F0011",
+          "F0012",
+          "F0013",
+          "F0014",
+          "F0015",
+          "F0016",
+          "F0017",
+          "F0018",
+          "F0019",
+          "F0020",
+          "F0021",
+          "F0022",
+          "F0023"
+        ],
+        "source_scope": "Vegetable oils, refined oils, Agen oil, and varying oil polarities; conditions include temperature variations and the presence of minor compositions, resins, wax, and asphaltenes.",
+        "potential_connection": "Oil phase polarity and minor composition presence dictate baseline interfacial tension and competitive adsorption, which may modulate the energy barrier for motor crossing or the stability of the liquid film.",
+        "missing_links": [
+          "Direct link between specific vegetable oil minor compositions and magnetic motor film rupture probability",
+          "Quantitative connection between oil polarity-induced interfacial tension drops and the critical magnetic force threshold for motor penetration"
+        ]
+      },
+      {
+        "id": "B2",
+        "label": "Surfactant properties, HLB, interfacial packing, and emulsion formation mechanisms",
+        "fact_ids": [
+          "F0001",
+          "F0004",
+          "F0005",
+          "F0006",
+          "F0007",
+          "F0035",
+          "F0041",
+          "F0049",
+          "F0057",
+          "F0058",
+          "F0059",
+          "F0060",
+          "F0061",
+          "F0062",
+          "F0063"
+        ],
+        "source_scope": "Ionic and nonionic surfactants (SDS, DTAB, Brij 35, Tween, Span), varying HLB values, and different fluid interfaces (air, n-hexadecane, 1-octanol, tridecane).",
+        "potential_connection": "Surfactant HLB and ionic character determine interfacial packing density and liquid film stability, directly controlling whether a motor crosses with liquid transfer, forms an emulsion, or merely deforms the interface.",
+        "missing_links": [
+          "Mechanistic bridge between specific surfactant HLB values and the exact elastic restoring force of the interface",
+          "Connection between ionic surfactant film rupture ease and the subsequent Marangoni flow intensity"
+        ]
+      },
+      {
+        "id": "B3",
+        "label": "Particle/motor size, magnetic force, capillary/elastic energy barriers, and Marangoni flow in interface crossing",
+        "fact_ids": [
+          "F0024",
+          "F0025",
+          "F0026",
+          "F0027",
+          "F0028",
+          "F0029",
+          "F0030",
+          "F0031",
+          "F0032",
+          "F0033",
+          "F0034",
+          "F0036",
+          "F0037",
+          "F0038",
+          "F0039",
+          "F0040",
+          "F0042",
+          "F0043",
+          "F0044",
+          "F0045",
+          "F0046",
+          "F0047",
+          "F0048",
+          "F0050",
+          "F0051",
+          "F0052",
+          "F0053",
+          "F0054",
+          "F0055",
+          "F0056",
+          "F0064",
+          "F0065",
+          "F0066",
+          "F0067",
+          "F0068",
+          "F0069",
+          "F0070",
+          "F0071",
+          "F0072",
+          "F0073"
+        ],
+        "source_scope": "Magnetic motors, Fe3O4 nanoparticles, and clusters (ranging from 9 nm to micrometer scale); conditions include magnetic field application, steric repulsion, and interface deformation.",
+        "potential_connection": "The balance between magnetic actuation, capillary pinning, and surface forces dictates whether particles penetrate, trap, or deform the interface, while Marangoni flows and thermal fluctuations govern the rupture of the trailing liquid film.",
+        "missing_links": [
+          "Unestablished link between nanoparticle steric stabilization (e.g., oleic acid) and the specific modification of the snap-in free energy jump",
+          "Missing connection between the critical cluster size for detachment and the intensity threshold of Marangoni flow required to prevent film thinning"
+        ]
+      }
+    ],
+    "background": [],
+    "hypothesis_dispositions": [
+      {
+        "synthesis_id": "Sa31ec9c131c4131550",
+        "reason": "Generated search synthesis providing external hypothesis leads on viscosity and Marangoni flows; not a frozen fact from the primary inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      },
+      {
+        "synthesis_id": "S3093dd47c04f3e3f9a",
+        "reason": "Generated search synthesis offering external physical mechanisms regarding MNP modulation and viscous drag; not a frozen fact from the primary inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      },
+      {
+        "synthesis_id": "S8c0d72b299bd158fa7",
+        "reason": "Generated search synthesis suggesting external dynamics on thin-film and droplet control; not a frozen fact from the primary inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      },
+      {
+        "synthesis_id": "S1a268a863aabde8aad",
+        "reason": "Generated search synthesis detailing external baseline properties of hydrofluoroethers and fluorosurfactants; not a frozen fact from the primary inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      },
+      {
+        "synthesis_id": "S40b93831c2d2cdb60c",
+        "reason": "Generated search synthesis proposing external governing parameters and viscous asymmetry models; not a frozen fact from the primary inventory.",
+        "role": "Model-assigned hypothesis context; not a publication fact."
+      }
+    ]
+  },
+  "condition_task_key": "task",
+  "condition_context": {
+    "status": "Candidate hypotheses, not established target causes."
+  },
+  "hypothesis_lead_ids": [
+    "Sa31ec9c131c4131550",
+    "S3093dd47c04f3e3f9a",
+    "S8c0d72b299bd158fa7",
+    "S1a268a863aabde8aad",
+    "S40b93831c2d2cdb60c"
+  ],
+  "premise_scope": "Original-source facts and unverified generated hypotheses kept separate.",
+  "reader_opposition_and_limits": [],
+  "researcher_validation_context": [
+    {
+      "scope": "test_input_coverage",
+      "note": "Only supplied observations/context are available. Missing validation input does not establish that measurements were never performed."
+    }
+  ]
+}
