@@ -1,0 +1,16 @@
+{
+  "README.md": "a484f8ebbda40604a97ebb67f50d3e60da0fae68027badc00b5f77a0cc2fdd54",
+  "requirements.txt": "d2c06a3cd431435126d874cc03277ae95e306a05c6f7b62999c88c9becaf6b21",
+  "run.ps1": "b05e80601f5e7981c1236cc95c6439add8a6193928540a74cc366235466b25c1",
+  "config/association_refit.json": "7ecd679129be10426f09a9df6db6fcf512113534f3dfde6c4367ebdc8cc7d44c",
+  "config/model_selection.json": "de2291ceba7bd00039ab034fccf8a1450e002d4535e75a5cf93e7419e2d0890d",
+  "inputs/observations_192.csv": "6c6bafc356f10fae8bb9f87dbfaeef724ee121aba1e21e4fa889c4cc74ef03ed",
+  "inputs/oil_properties.csv": "1d6cd360f4ac6cc5322b841ff5ee164d9e0689a098ba924d338df4a9b40e9b7c",
+  "shap_analysis/association_summary.py": "3034ab09fb75588cb1b139e8b550317a7a266d1d3670cfa1256fdea99a8e1bfa",
+  "shap_analysis/fit_shap.py": "4875f98723fcc205e338e144451781be646a52eda76fb3222252354fbd3c4289",
+  "shap_analysis/heldout_shap.py": "82a0ff6b9b8b7c4b2f6a7b80b629a6a66cdf4fc735e49a54d93b361937c50894",
+  "shap_analysis/model_selection.py": "71c10206d2ab005aa5030ab4ed9dc0b0684c0decc49cdd36b840b69d4d70e0dd",
+  "shap_analysis/oil_context.py": "6ebecc6e039081bc1fc9bb0ece9fe1f5a6b9a66698d3a0af31d410c5789a20cf",
+  "shap_analysis/pipeline.py": "7599bce101e407f5d465558109cf3f1ffffd00a9ac410329a2aef0b371acaa51",
+  "shap_analysis/__init__.py": "b51d2ef6a899bb25f0b9ec69d9a1eaac4c63aa5750a27370c70b3d8f6b3020e3"
+}

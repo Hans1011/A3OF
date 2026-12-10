@@ -1,0 +1,15 @@
+oil_type,viscosity_cSt,viscosity_temperature_C,relative_permittivity,permittivity_temperature_C,oil_air_surface_tension_mN_m,surface_tension_temperature_C,source_reference,notes
+PFPE,20,,2,,18,,,Confirm exact PFPE product/grade
+PMX-1000,1000,,2.74,,20.9,,,Confirm manufacturer and grade
+7500,0.77,,5.8,,16.2,,,Confirm exact product identity and grade
+PMX-60000,60000,,2.76,,20.9,,,Confirm manufacturer and grade
+mineral,500,,2.1,,32,,,Confirm mineral-oil grade/composition
+PMX-200,200,,2.73,,20.9,,,Confirm manufacturer and grade
+FC-40,2.2,,1.9,,16,,,Confirm exact product identity
+PMX-20,20,,2.68,,20.9,,,Confirm manufacturer and grade
+PMX-350,350,,2.73,,20.9,,,Confirm manufacturer and grade
+PMX-10,10,,2.63,,20.1,,,
+PMX-100,100,,2.73,,20.9,,,
+PMX-30000,30000,,2.76,,21.5,,,
+PMX-50,50,,2.71,,20.8,,,
+PMX-500,500,,2.74,,21.2,,,

@@ -1,0 +1,90 @@
+{
+  "seed": 20260916,
+  "folds": 5,
+  "repeats": 5,
+  "inner_folds": 4,
+  "jobs": 1,
+  "extra_trees_estimators": 300,
+  "expected_explanation_model": "ExtraTrees",
+  "models": {
+    "ExtraTrees": {
+      "model__max_depth": [
+        4,
+        null
+      ],
+      "model__min_samples_leaf": [
+        1,
+        3
+      ],
+      "model__max_features": [
+        0.7,
+        1.0
+      ]
+    },
+    "XGBoost": {
+      "model__n_estimators": [
+        100,
+        200
+      ],
+      "model__max_depth": [
+        1,
+        2
+      ],
+      "model__learning_rate": [
+        0.03,
+        0.08
+      ],
+      "model__min_child_weight": [
+        1,
+        3
+      ],
+      "model__reg_lambda": [
+        5.0,
+        20.0
+      ],
+      "model__subsample": [
+        0.8
+      ],
+      "model__colsample_bytree": [
+        0.8
+      ]
+    },
+    "RBF_SVR": {
+      "model__C": [
+        1.0,
+        10.0,
+        100.0
+      ],
+      "model__gamma": [
+        "scale",
+        0.03,
+        0.1
+      ],
+      "model__epsilon": [
+        0.5,
+        1.5
+      ]
+    },
+    "ElasticNet": {
+      "model__alpha": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "model__l1_ratio": [
+        0.1,
+        0.5,
+        0.9
+      ]
+    },
+    "Ridge": {
+      "model__alpha": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    }
+  }
+}
