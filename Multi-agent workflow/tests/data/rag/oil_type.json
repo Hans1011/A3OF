@@ -458,7 +458,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/oil_type/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "c3a60c25f3944b8f",
+      "historical_response_sha256": "3f2d41c46542ed660ea117a129f0bf3ddb7fdda58f311ff3d83e1f88e5a3d160",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "S3093dd47c04f3e3f9a": {
       "id": "S3093dd47c04f3e3f9a",
@@ -489,7 +492,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/oil_type/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "471341286c4544df",
+      "historical_response_sha256": "9d4cbed6cfcb1b31b44931ce8de0aca6e57d3b1f9e6ca72eaf60cec79f6aed5a",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "S8c0d72b299bd158fa7": {
       "id": "S8c0d72b299bd158fa7",
@@ -515,7 +521,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/oil_type/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "635bf7c87e124766",
+      "historical_response_sha256": "3d753aa42cd06330c386a94b60fda963bd4b9252419991fe604cd714feb221a6",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "Wbb1bfc38bd7f17ba17": {
       "id": "Wbb1bfc38bd7f17ba17",
@@ -565,7 +574,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/oil_type/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "71d31ae9c7b44ab9",
+      "historical_response_sha256": "791679068fd74fc3011b9a686a0f21a796d409711c2018b2329b68982f83556d",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "S40b93831c2d2cdb60c": {
       "id": "S40b93831c2d2cdb60c",
@@ -591,7 +603,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/oil_type/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "873914cd0e4e43df",
+      "historical_response_sha256": "5064f6e99a17914cf51dfd39d236c20cf6d7d878798307a5e9a2da38cdf397ab",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "OBS": {
       "id": "OBS",

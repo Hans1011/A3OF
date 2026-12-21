@@ -639,7 +639,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/surfactant_in_water/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "2e9cc797dc4745e5",
+      "historical_response_sha256": "93273d6d3d81bdc88c86b575a0b3bdb9bd838b8ba72fe437feb9b8a5cd7d575e",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "Scaada42f9ed808acad": {
       "id": "Scaada42f9ed808acad",
@@ -680,7 +683,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/surfactant_in_water/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "ced6cfa35bf24eda",
+      "historical_response_sha256": "c22872d2ae553296ce5ca4f8d018633d71bfc841e4a081b6692cf4bcbad1e0fd",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     }
   }
 }

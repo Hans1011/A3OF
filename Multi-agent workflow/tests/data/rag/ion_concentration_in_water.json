@@ -510,7 +510,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/ion_concentration_in_water/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "34a7aad275904498",
+      "historical_response_sha256": "ea42f9956e9a5d32b762e73853126282d8393a5f79ec7f3010dcc271ceafde07",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "W96dfc8f78514cc1496": {
       "id": "W96dfc8f78514cc1496",

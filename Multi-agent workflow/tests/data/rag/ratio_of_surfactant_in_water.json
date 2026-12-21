@@ -598,7 +598,10 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "archived/ratio_of_surfactant_in_water/response-1.json"
+      "raw_response": null,
+      "historical_request_id": "13d93f95e50048f0",
+      "historical_response_sha256": "8418b697005b4ca3c3da9b8035830cd5aa3a350cdbe0606e16a45c25040e37bd",
+      "response_availability": "Historical SerpApi response archived locally and not included in this repository."
     },
     "OBS": {
       "id": "OBS",
