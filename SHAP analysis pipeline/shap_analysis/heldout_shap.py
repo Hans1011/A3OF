@@ -11,9 +11,9 @@ def compute(raw,plan_path,out,seed=20260916):
     import pandas as pd,numpy as np,shap,joblib
     from sklearn.model_selection import GroupKFold
     from sklearn.compose import ColumnTransformer
-    from sklearn.preprocessing import OneHotEncoder,StandardScaler
+    from sklearn.preprocessing import StandardScaler
     from sklearn.ensemble import ExtraTreesRegressor
-    from shap_analysis.fit_shap import CAT,NUM,FEATURES,ALIASES
+    from shap_analysis.fit_shap import RecipeEncoder,CAT,NUM,FEATURES,ALIASES
     original=raw.copy();data=raw.rename(columns=ALIASES).copy()
     for c in NUM+['reward']:data[c]=pd.to_numeric(data[c],errors='raise')
     data.loc[np.isclose(data[NUM[0]],0),CAT[0]]='__NONE__';data.loc[np.isclose(data[NUM[1]],0),CAT[2]]='__NONE__'
@@ -32,7 +32,7 @@ def compute(raw,plan_path,out,seed=20260916):
             row=match.iloc[0]
             if int(row.train_rows)!=len(train) or int(row.test_rows)!=len(test):raise ValueError('Recorded fold/data dimensions differ')
             params={k.removeprefix('model__'):v for k,v in json.loads(row.selected_parameters).items()}
-            pre=ColumnTransformer([('cat',OneHotEncoder(handle_unknown='ignore',sparse_output=False),CAT),('num',StandardScaler(),NUM)])
+            pre=ColumnTransformer([('cat',RecipeEncoder(handle_unknown='ignore',sparse_output=False),CAT),('num',StandardScaler(),NUM)])
             xt=pre.fit_transform(X.iloc[train]);xe=pre.transform(X.iloc[test])
             model=ExtraTreesRegressor(n_estimators=300,random_state=seed,n_jobs=1,**params);model.fit(xt,y[train])
             ex=shap.TreeExplainer(model);sv=np.asarray(ex.shap_values(xe));base=float(np.asarray(ex.expected_value).reshape(-1)[0])

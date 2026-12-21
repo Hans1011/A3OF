@@ -145,12 +145,12 @@ def one_hot_df_raw(df_raw: pd.DataFrame) -> pd.DataFrame:
 
 def encode_df_like_shap_json(df_raw: pd.DataFrame, shap_feature_names: List[str]) -> pd.DataFrame:
     """
-    按照 shap_results_water_oil.json 里的 onehot_detail["feature_names_onehot"] 编码。
+    Encode using onehot_detail["feature_names_onehot"] in shap_results_water_oil.json.
 
-    注意：
-    - Rwater / ROil / Ion 保持为数值列
-    - SW / Oil / SO 才使用 one-hot
-    - 只生成 JSON 中存在的列
+    Encoding rules
+    - Rwater / ROil / Ion remain numeric
+    - SW / Oil / SO use one-hot encoding
+    - Generate only columns present in the JSON file
     """
     df_raw = clean_candidate_df(df_raw)
     out = pd.DataFrame(index=df_raw.index)

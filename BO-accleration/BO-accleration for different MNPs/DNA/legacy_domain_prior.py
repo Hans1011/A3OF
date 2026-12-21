@@ -120,8 +120,8 @@ def one_hot_df_raw(df_raw: pd.DataFrame) -> pd.DataFrame:
 
 def encode_df_like_shap_json(df_raw: pd.DataFrame, shap_feature_names: List[str]) -> pd.DataFrame:
     """
-    只按照当前保留的变量 ROil / Oil / SO 编码。
-    忽略 JSON 里的 SW / Rwater / Ion 相关特征。
+    Encode only ROil, Oil and SO.
+    Ignore SW, Rwater and Ion in the JSON input.
     """
     df_raw = clean_candidate_df(df_raw)
     out = pd.DataFrame(index=df_raw.index)

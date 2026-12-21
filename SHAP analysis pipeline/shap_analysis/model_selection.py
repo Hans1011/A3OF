@@ -55,10 +55,10 @@ def run(data_path,settings_path,output):
     import numpy as np,pandas as pd,joblib,sklearn,xgboost
     from sklearn.model_selection import GroupKFold,GridSearchCV
     from sklearn.compose import ColumnTransformer
-    from sklearn.preprocessing import OneHotEncoder,StandardScaler
+    from sklearn.preprocessing import StandardScaler
     from sklearn.pipeline import Pipeline
     from sklearn.base import clone
-    from shap_analysis.fit_shap import CAT,NUM,FEATURES
+    from shap_analysis.fit_shap import RecipeEncoder,CAT,NUM,FEATURES
     data_path,settings_path,output=map(Path,[data_path,settings_path,output]);output.mkdir(parents=True,exist_ok=True)
     settings=json.loads(settings_path.read_text(encoding='utf-8-sig'));data,groups=prepare_data(data_path)
     contract={'data_sha256':hashlib.sha256(data_path.read_bytes()).hexdigest(),'settings':settings,
@@ -83,7 +83,7 @@ def run(data_path,settings_path,output):
                         if hashlib.sha256((stage/relative).read_bytes()).hexdigest()!=h:raise ValueError('Cached fold output changed')
                     fold_rows.append(saved['metrics']);prediction_rows.extend(saved['predictions'])
                     print(f'CV {name} repeat={repeat+1} fold={fold}: saved completed fit',flush=True);continue
-                pre=ColumnTransformer([('cat',OneHotEncoder(handle_unknown='ignore',sparse_output=False),CAT),('num',StandardScaler(),NUM)])
+                pre=ColumnTransformer([('cat',RecipeEncoder(handle_unknown='ignore',sparse_output=False),CAT),('num',StandardScaler(),NUM)])
                 pipeline=Pipeline([('preprocessor',pre),('model',clone(estimator))])
                 inner=GroupKFold(n_splits=settings['inner_folds'],shuffle=True,random_state=seed+1000*repeat+fold)
                 inner_splits=[]

@@ -235,7 +235,7 @@ def load_key():
         return read(private)["api_key"]
     # Reuse the key already configured by the user for the V4 benchmark, without importing it.
     provenance = read(ROOT / "provenance.json")
-    path = Path(provenance[0]["source"]).with_name("AnswerRelevance_同模型对照_v2.py")
+    path = Path(provenance[0]["source"]).with_name("AnswerRelevance_\u540c\u6a21\u578b\u5bf9\u7167_v2.py")
     for n in ast.parse(path.read_text("utf-8-sig")).body:
         if isinstance(n, ast.Assign) and any(isinstance(t, ast.Name) and t.id == "AGICTO_API_KEY" for t in n.targets):
             key = ast.literal_eval(n.value)

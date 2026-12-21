@@ -247,22 +247,22 @@ def validate_answer(answer: dict, readings: dict) -> list[str]:
 def render_report(answer, task, qs, readings, evidence, used, libraries):
     from pathlib import Path
     numbers = {identity: i + 1 for i, identity in enumerate(used)}
-    labels = {'observation': '实验观察', 'literature': '文献发现', 'inference': '跨体系推导', 'conditional': '条件性解释'}
-    parts = ['# ' + answer['title'], '**原始 association：** ' + task['observation'],
-             '**中间变量：** ' + task['mediator'],
-             '路径：' + ('Q1 → 综合回答' if list(readings) == ['Q1'] else 'Q1 → Q2（A库）＋Q3（B库）→ 综合回答')]
+    labels = {'observation': 'Experimental observation', 'literature': 'Literature finding', 'inference': 'Cross-system inference', 'conditional': 'Conditional explanation'}
+    parts = ['# ' + answer['title'], '**Original association:** ' + task['observation'],
+             '**Mediator:** ' + task['mediator'],
+             'Route: ' + ('Q1 → Integrated answer' if list(readings) == ['Q1'] else 'Q1 → Q2 (A library) + Q3 (B library) → Integrated answer')]
     for p in answer['paragraphs']:
         refs = ''.join(f'[{numbers[i]}]' for i in p['evidence_ids'])
-        parts.append('**' + labels[p['kind']] + '：** ' + p['text'] + refs)
-    parts.extend(['## 尚未确定的连接', '\n'.join('- ' + x for x in answer.get('unresolved', [])),
-                  '## 检索与路由记录'])
+        parts.append('**' + labels[p['kind']] + ':** ' + p['text'] + refs)
+    parts.extend(['## Unresolved links', '\n'.join('- ' + x for x in answer.get('unresolved', [])),
+                  '## Retrieval and routing log'])
     for qid, reading in readings.items():
         parts.append(f"**{qid}** {qs[qid]}\n\n{reading['status']}: {reading['reason']}")
-    parts.append('## 原文证据与来源')
+    parts.append('## Source passages and references')
     for identity in used:
         row = evidence[identity]
         matches = list(Path(libraries[row['library']]['papers_dir']).rglob(Path(row['file_path']).name))
         source = f"[{row['file_path']}](<{matches[0].as_posix()}>)" if len(matches) == 1 else row['file_path']
-        parts.append(f"### [{numbers[identity]}] {source}（{row['library']}库）\n\n```text\n{row['content']}\n```")
-    parts.append('引用编号与原文摘录经程序校验；机制和适用性判断由模型完成，非逐篇系统综述或实验因果验证。')
+        parts.append(f"### [{numbers[identity]}] {source} ({row['library']} library)\n\n```text\n{row['content']}\n```")
+    parts.append('The software checks citation numbers and excerpts. The model assesses mechanisms and applicability. These assessments do not establish causality or constitute a systematic review.')
     return '\n\n'.join(parts)

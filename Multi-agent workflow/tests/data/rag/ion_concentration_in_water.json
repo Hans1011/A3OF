@@ -319,7 +319,7 @@
       "id": "Rcd6b5e66889005c65c",
       "text": "R _ {*} \\approx 1.2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\n[Equation Name]critical_radius_magnetic_motor\n\nThis equation estimates the critical radius ($R_*$) for magnetic motors (paramagnetic particles or clusters) to penetrate a liquid-liquid interface, such as oil-water. Derived from balancing the magnetic driving force against capillary and interfacial energy barriers, it determines the minimum size required for a motor to overcome the potential well at the interface. The variables include $\\sigma_{ow}$ (interfacial tension between oil and water), $\\theta$ (contact angle/wettability of the particle surface), $M$ (magnetization of the material), and $\\nabla B$ (magnetic field gradient). The term $(1 \\pm \\cos \\theta)$ accounts for the direction of motion: the upper sign applies when moving from water to oil, while the lower sign applies for movement from oil to water. If the actual radius of the magnetic cluster exceeds this calculated $R_*$, the magnetic force dominates over the capillary resistance, allowing penetration; otherwise, the clu",
       "source_id": "E983a1983cca4156d",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -328,7 +328,7 @@
       "id": "R5d53a9b219e3d85b9d",
       "text": "n estimates the critical radius ($R_*$) for magnetic motors (paramagnetic particles or clusters) to penetrate a liquid-liquid interface, such as oil-water. Derived from balancing the magnetic driving force against capillary and interfacial energy barriers, it determines the minimum size required for a motor to overcome the potential well at the interface. The variables include $\\sigma_{ow}$ (interfacial tension between oil and water), $\\theta$ (contact angle/wettability of the particle surface), $M$ (magnetization of the material), and $\\nabla B$ (magnetic field gradient). The term $(1 \\pm \\cos \\theta)$ accounts for the direction of motion: the upper sign applies when moving from water to oil, while the lower sign applies for movement from oil to water. If the actual radius of the magnetic cluster exceeds this calculated $R_*$, the magnetic force dominates over the capillary resistance, allowing penetration; otherwise, the cluster is trapped at the interface. This formula is central to understanding the threshold behavior of ferrofluid-based micromotors in heterogeneous fields.",
       "source_id": "E983a1983cca4156d",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -337,7 +337,7 @@
       "id": "Rd073cc56d7782b59c8",
       "text": "3683f132690612-0002\" format=\"latex\">$$\nz _ {*} = (2 / 3) R ^ {3} M \\nabla B - R \\left(\\sigma_ {p o} - \\sigma_ {p w} - \\sigma_ {o w}\\right) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field. Subcritical clusters stop at the interface and agglomerate with each o",
       "source_id": "Edba0e360b99b2933",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -346,7 +346,7 @@
       "id": "R3e82396bb820019310",
       "text": "with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field. Subcritical clusters stop at the interface and agglomerate with each o",
       "source_id": "Edba0e360b99b2933",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -355,7 +355,7 @@
       "id": "R6c4a180e99434e0612",
       "text": " $\\gamma _ { \\mathrm { o w } }$ . The reason for the latter is that the variation of the deformed interface area $A _ { \\mathrm { o w } }$ appearing in Eq. (3) is much greater (by at least two orders of magnitude) than either of the other surface areas $A _ { \\mathrm { p o } }$ and $A _ { \\mathrm { w p } } .$ , while the interfacial tensions are all of the same order of magnitude. Accordingly, the curves in Fig. 4 are virtually independent of the size of the particle.\nThe position of the three-phase contact line varies almost linearly with the protrusion depth for most of the range of particle penetration, with a slope of approximately 1/10. Both the protrusion range and the energy barrier for cross-over increase with increasing contact angle. Eventually, for a certain protrusion depth the solution of the Laplace equation will cease to exist, which physically corresponds to an instability of the interface. At that point the interface will snap back into a flat shape and the particle will have completely crossed over into the second liquid.\nThe barrier height and the maximum protrusion depth increase monotonically with the increase of the contact angle $\\theta _ { \\mathrm { c n t } }$ as seen in Figs. 4c and 4d. Our results on the barrier height are consistent with experimental findings on adsorption isotherms for clay particles at the oil–water interface [33]. For the quantities in Figs. 4c and 4d we found the dependence on cos $\\theta _ { \\mathrm { c n t } }$ to be well described as a quadratic form\n<equation id=\"eq-5bb12266c0f80b0989957066a180c201-0014\" format=\"latex\">$$\nf (\\theta_ {\\mathrm{cnt}}) = a _ {0} + a _ {1} \\cos \\theta_ {\\mathrm{cnt}} + a _ {2} (\\cos \\theta_ {\\mathrm{cnt}}) ^ {2}\\tag{14}\n$$</equation>\nwith the c",
       "source_id": "E52a95021eded95bd",
-      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "title": "P1_75pts_Livadaru2006_Role.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -364,7 +364,7 @@
       "id": "Rf7239a71b25f93ad40",
       "text": "6c0f80b0989957066a180c201-0014\" format=\"latex\">$$\nf (\\theta_ {\\mathrm{cnt}}) = a _ {0} + a _ {1} \\cos \\theta_ {\\mathrm{cnt}} + a _ {2} (\\cos \\theta_ {\\mathrm{cnt}}) ^ {2}\\tag{14}\n$$</equation>\nwith the c",
       "source_id": "E52a95021eded95bd",
-      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "title": "P1_75pts_Livadaru2006_Role.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -373,7 +373,7 @@
       "id": "R7f6d3654d0e0b08c31",
       "text": "s in Fig. 4 are virtually independent of the size of the particle.\nThe position of the three-phase contact line varies almost linearly with the protrusion depth for most of the range of particle penetration, with a slope of approximately 1/10. Both the protrusion range and the energy barrier for cross-over increase with increasing contact angle. Eventually, for a certain protrusion depth the solution of the Laplace equation will cease to exist, which physically corresponds to an instability of the interface. At that point the interface will snap back into a flat shape and the particle will have completely crossed over into the second liquid.\nThe barrier height and the maximum protrusion depth increase monotonically with the increase of the contact angle $\\theta _ { \\mathrm { c n t } }$ as seen in Figs. 4c and 4d. Our results on the barrier height are consistent with experimental findings on adsorption isotherms for clay particles at the oil–water interface [33]. For the quantities in Figs. 4c and 4d we found the dependence on cos $\\theta _ { \\mathrm { c n t } }$ to be well described as a quadratic form\n<equation id=\"eq-5bb12266c0f80b0989957066a180c201-0014\" format=\"latex\">$$\nf (\\theta_ {\\mathrm{cnt}}) = a _ {0} + a _ {1} \\cos \\theta_ {\\mathrm{cnt}} + a _ {2} (\\cos \\theta_ {\\mathrm{cnt}}) ^ {2}\\tag{14}\n$$</equation>\nwith the coefficients $a _ { 0 } = 3 . 1 1 1 , a _ { 1 } = - 3 . 9 5 9 , a _ { 2 } = 2 . 2 7 9$ for the free energy height and $a _ { 0 } = 4 . 4 7 8$ ), $a _ { 1 } = - 3 . 3 1 4$ $a _ { 2 } =$ $- 0 . 0 5 7$ for the maximum protrusion depth. Note that aside a proportionality constant the latter set of coefficients also describes the previously defined function $Z _ { 0 } ( \\theta _ { \\mathrm { c n t } } )$",
       "source_id": "E52a95021eded95bd",
-      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "title": "P1_75pts_Livadaru2006_Role.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -382,7 +382,7 @@
       "id": "Ra3e223dcb428bfd886",
       "text": "he maximum protrusion depth. Note that aside a proportionality constant the latter set of coefficients also describes the previously defined function $Z _ { 0 } ( \\theta _ { \\mathrm { c n t } } )$",
       "source_id": "E52a95021eded95bd",
-      "title": "P1_75分_Livadaru2006_Role.pdf",
+      "title": "P1_75pts_Livadaru2006_Role.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -391,7 +391,7 @@
       "id": "R35a6c94e153ce882db",
       "text": "surfactants on the motion of magnetic nanoparticles across an oil-water interface. The layout consists of four horizontal rows labeled (a) through (d), with a vertical gradient arrow on the far left labeled \"Decreasing HLB,\" indicating that the Hydrophilic-Lipophilic Balance decreases from top to bottom.\n\nEach row contains three sequential snapshots showing the interaction between the aqueous phase ($H_2O$, light blue background) and the oil phase (tridecane, $C_{13}H_{28}$, dark region). A red vector symbol $\\vec{\\nabla}B$ in the upper-left corner of each panel indicates the direction of the magnetic field gradient.\n\n- **Row (a):** Labeled \"SDS, HLB = 40.0.\" At t=6.1s, a cluster of black particles approaches the interface, causing a sharp indentation. By t=6.6s, the particles have crossed into the water phase without carrying a visible droplet of oil.\n- **Row (b):** Labeled \"Tween 20, HLB = 16.7.\" At t=14.3s, the particle cluster creates a large deformation at the interface. At t=14.7s, the particles appear to move through the oil phase, dragging a significant amount of fluid.\n- **Row (c):** Labeled \"Tween 80, HLB = 15.0.\" At t=9.8s, the particles deform the interface. At t=10.2s, they cross into the water phase, appearing as a blurry dark spot.\n- **Row (d):** Labeled \"Span 60, HLB = 4.7.\" This row shows a distinct behavior where the particles do not cross the interface. Instead, at t=7s, the particle cluster causes a massive protrusion of the oil phase into the water phase. At t=34s, this deformation persists as a large, stable oil droplet connected to the bulk oil, demonstrating that the motor only deforms the interface rather than pen",
       "source_id": "Ed863bee7c10ed7b6",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -400,7 +400,7 @@
       "id": "Rd5a5fe8332b348308f",
       "text": "table oil droplet connected to the bulk oil, demonstrating that the motor only deforms the interface rather than pen",
       "source_id": "Ed863bee7c10ed7b6",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -409,7 +409,7 @@
       "id": "Ra18da069b9ca5d624e",
       "text": "abeled (a) through (d), with a vertical gradient arrow on the far left labeled \"Decreasing HLB,\" indicating that the Hydrophilic-Lipophilic Balance decreases from top to bottom.\n\nEach row contains three sequential snapshots showing the interaction between the aqueous phase ($H_2O$, light blue background) and the oil phase (tridecane, $C_{13}H_{28}$, dark region). A red vector symbol $\\vec{\\nabla}B$ in the upper-left corner of each panel indicates the direction of the magnetic field gradient.\n\n- **Row (a):** Labeled \"SDS, HLB = 40.0.\" At t=6.1s, a cluster of black particles approaches the interface, causing a sharp indentation. By t=6.6s, the particles have crossed into the water phase without carrying a visible droplet of oil.\n- **Row (b):** Labeled \"Tween 20, HLB = 16.7.\" At t=14.3s, the particle cluster creates a large deformation at the interface. At t=14.7s, the particles appear to move through the oil phase, dragging a significant amount of fluid.\n- **Row (c):** Labeled \"Tween 80, HLB = 15.0.\" At t=9.8s, the particles deform the interface. At t=10.2s, they cross into the water phase, appearing as a blurry dark spot.\n- **Row (d):** Labeled \"Span 60, HLB = 4.7.\" This row shows a distinct behavior where the particles do not cross the interface. Instead, at t=7s, the particle cluster causes a massive protrusion of the oil phase into the water phase. At t=34s, this deformation persists as a large, stable oil droplet connected to the bulk oil, demonstrating that the motor only deforms the interface rather than penetrating it.\n\nWhite scale bars are present in the top-right corner of each individual snapshot.",
       "source_id": "Ed863bee7c10ed7b6",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -418,7 +418,7 @@
       "id": "R986e89a3c57712b994",
       "text": "\n\nWhite scale bars are present in the top-right corner of each individual snapshot.",
       "source_id": "Ed863bee7c10ed7b6",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -427,7 +427,7 @@
       "id": "Rc5f865c4f668391f6f",
       "text": "Labeled \"SDS, HLB = 40.0.\" At t=6.1s, a cluster of black particles approaches the interface, causing a sharp indentation. By t=6.6s, the particles have crossed into the water phase without carrying a visible droplet of oil.\n- **Row (b):** Labeled \"Tween 20, HLB = 16.7.\" At t=14.3s, the particle cluster creates a large deformation at the interface. At t=14.7s, the particles appear to move through the oil phase, dragging a significant amount of fluid.\n- **Row (c):** Labeled \"Tween 80, HLB = 15.0.\" At t=9.8s, the particles deform the interface. At t=10.2s, they cross into the water phase, appearing as a blurry dark spot.\n- **Row (d):** Labeled \"Span 60, HLB = 4.7.\" This row shows a distinct behavior where the particles do not cross the interface. Instead, at t=7s, the particle cluster causes a massive protrusion of the oil phase into the water phase. At t=34s, this deformation persists as a large, stable oil droplet connected to the bulk oil, demonstrating that the motor only deforms the interface rather than penetrating it.\n\nWhite scale bars are present in the top-right corner of each individual snapshot.",
       "source_id": "Ed863bee7c10ed7b6",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -436,7 +436,7 @@
       "id": "Rce8d3714dbef8af3b5",
       "text": "ight) / \\sigma_ {o w}\\tag{2}\n$$</equation>\nThe motor is adsorbed on the interface if the condition $0 \\leq z * \\leq 2 R$ is satisfied. Based on the condition $z _ { * } = 2 R$ and taking into account the equality $\\sigma _ { p o } = \\sigma _ { o w } c o s \\theta { + \\sigma _ { p w } }$ from Eq. (2) the critical radius can be estimated\n<equation id=\"eq-e03146e89af6698c7c3683f132690612-0003\" format=\"latex\">$$\nR _ {*} \\approx 1. 2 [ \\sigma_ {o w} (1 \\pm c o s \\theta) / (M \\nabla B) ] ^ {1 / 2}\\tag{3}\n$$</equation>\nThe upper sign in Eq. (3) refers to the case when the motor moves from water to oil, and the lower sign refers to the opposite case. If the radius of the motor turns out to be greater than the critical value $R > R *$ then under the magnetic force it penetrates through the interface (Fig. 2c). The fact that small magnetic motors are not able to move through the oil–water interface is due to the fact that the magnetic force affecting them is less than the value that is necessary to overcome the energy barrier. Oleic acid was used to stabilize ferrofluid based on nanoparticles with a size of 9 nm; therefore, such nanoparticles did not form clusters in a magnetic field due to steric repulsion. Due to the fact that the size of individual nanoparticles with a size of 9 nm is less than the critical value, they are not able to penetrate through the interface. In the case of using nanoparticles with a size of 75 nm, no stabilizer was used; therefore, such nanoparticles formed clusters in a magnetic field. Subcritical clusters stop at the interface and agglomerate with each other for a certain period of time. Individual nanoparticles are not able to cross the interface because their size is less th",
       "source_id": "Edba0e360b99b2933",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -445,7 +445,7 @@
       "id": "Ra8b8a170f0fe05daba",
       "text": " stop at the interface and agglomerate with each other for a certain period of time. Individual nanoparticles are not able to cross the interface because their size is less th",
       "source_id": "Edba0e360b99b2933",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -454,7 +454,7 @@
       "id": "R74e9b872ffb621944e",
       "text": "rc=\"\" />\n\n## 3. Results and discussion\n\n## 3.1. Critical radiu\nIn an inhomogeneous magnetic field, paramagnetic particles $F e _ { 3 } O _ { 4 }$ are affected by a magnetic force, under the action of which they move from one liquid phase to another. By changing the magnetic field gradient, it is possible to change the speed of motion of individual magnetic nanoparticles or nanoparticle clusters; therefore, such moving objects will be referred to as magnetic motors in the future [1]. When colliding with the oil–water interface, movable motors, under certain circumstances, may not get through it, but only lead to its deformation. For example, mobile paramagnetic particles $F e _ { 3 } O _ { 4 }$ with a diameter of 9 nm, stabilized in an aqueous suspension with oleic acid, do not penetrate through the water-tridecane interface at a magnetic field gradient of 10 T/m, but only deform it (Fig. 2a, Video S1, Supplementary material). For a more detailed study of this problem, we also considered the motion of hydrophilic nanoparticles $F e _ { 3 } O _ { 4 }$ with an average diameter of 75 nm through the tridecane-water interface. Due to the dipole–dipole interaction, the particles formed agglomerates in the form of filaments with a characteristic length of about $1 2 0 \\pm 2 0 ~ \\mu m .$ Mobile agglomerates do not immediately penetrate through the tridecane-water interface but stop at it (Fig. 2d). Further, the agglom erates coalesce with each other during a certain period of time, and only when the linear size of the magnetic cluster reaches a certain critical value, it penetrates into the neighboring phase (Video S2, Supplementary material). Such experimenta",
       "source_id": "Ea8c4ac347906c3de",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -463,7 +463,7 @@
       "id": "R53bf5a65334641c5bb",
       "text": "r reaches a certain critical value, it penetrates into the neighboring phase (Video S2, Supplementary material). Such experimenta",
       "source_id": "Ea8c4ac347906c3de",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -472,7 +472,7 @@
       "id": "R49012faf773aaa1219",
       "text": "3 } O _ { 4 }$ are affected by a magnetic force, under the action of which they move from one liquid phase to another. By changing the magnetic field gradient, it is possible to change the speed of motion of individual magnetic nanoparticles or nanoparticle clusters; therefore, such moving objects will be referred to as magnetic motors in the future [1]. When colliding with the oil–water interface, movable motors, under certain circumstances, may not get through it, but only lead to its deformation. For example, mobile paramagnetic particles $F e _ { 3 } O _ { 4 }$ with a diameter of 9 nm, stabilized in an aqueous suspension with oleic acid, do not penetrate through the water-tridecane interface at a magnetic field gradient of 10 T/m, but only deform it (Fig. 2a, Video S1, Supplementary material). For a more detailed study of this problem, we also considered the motion of hydrophilic nanoparticles $F e _ { 3 } O _ { 4 }$ with an average diameter of 75 nm through the tridecane-water interface. Due to the dipole–dipole interaction, the particles formed agglomerates in the form of filaments with a characteristic length of about $1 2 0 \\pm 2 0 ~ \\mu m .$ Mobile agglomerates do not immediately penetrate through the tridecane-water interface but stop at it (Fig. 2d). Further, the agglom erates coalesce with each other during a certain period of time, and only when the linear size of the magnetic cluster reaches a certain critical value, it penetrates into the neighboring phase (Video S2, Supplementary material). Such experimental facts indicate that the process of motion of magnetic motors through the water–oil interface is associated with overcoming some energy barrier.\nLet us con",
       "source_id": "Ea8c4ac347906c3de",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 0
@@ -481,7 +481,7 @@
       "id": "R24dccf7a412dc7fd23",
       "text": "facts indicate that the process of motion of magnetic motors through the water–oil interface is associated with overcoming some energy barrier.\nLet us con",
       "source_id": "Ea8c4ac347906c3de",
-      "title": "P6_72分_Motion_of_magnetic_motors.pdf",
+      "title": "P6_72pts_Motion_of_magnetic_motors.pdf",
       "scope": "local_rag_literal_passage",
       "library": "B",
       "offset_in_quote": 1550
@@ -510,7 +510,7 @@
         }
       ],
       "reference_scope": "Provider references for the whole answer; individual claim entailment is not verified.",
-      "raw_response": "D:\\final-修订稿\\Multiagent统一工作流与中间文件串联_20261208\\04_192起点_接口修复后串联运行\\04_supplement\\ion_concentration_in_water\\v4_controller\\web\\search\\requests\\serpapi-ai-mode-b627ddf697b278c1e21a4da7\\34a7aad275904498\\response-1.json"
+      "raw_response": "archived/ion_concentration_in_water/response-1.json"
     },
     "W96dfc8f78514cc1496": {
       "id": "W96dfc8f78514cc1496",

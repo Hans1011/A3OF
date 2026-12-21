@@ -1,5 +1,5 @@
 {
-  "task": "抗体",
+  "task": "Antibody",
   "keys": [
     "SW",
     "Rwater",
@@ -84,7 +84,7 @@
   "budget": 30,
   "n_physical": 12740,
   "score_chunk_size": 512,
-  "tie_policy": "精确同分按冻结候选顺序，不指定目标油",
+  "tie_policy": "Break exact ties in frozen candidate order without targeting an oil",
   "prior_spec": {
     "file": "shap_192_real_group_values.json",
     "measurements": 192,

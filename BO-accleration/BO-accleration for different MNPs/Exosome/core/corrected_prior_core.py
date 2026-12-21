@@ -6,7 +6,7 @@ VERSION = 'named_raw_scaled_logadd_beta_over_actual_bo_iteration_squared_v1'
 
 def iteration(n_observed, n_initial=3):
     if n_observed < n_initial:
-        raise ValueError('尚未完成初始化，不能构建BO采集函数')
+        raise ValueError('BO acquisition requires completed initialization')
     return n_observed - n_initial + 1
 
 def layout(columns, levels, categorical):
@@ -14,21 +14,21 @@ def layout(columns, levels, categorical):
     expected = [f'{key}_{v}' for key in categorical for v in levels[key]]
     expected += [key for key in levels if key not in categorical]
     if len(columns) != len(set(columns)) or set(columns) != set(expected):
-        raise RuntimeError('先验列名与实际模型输入不一致：'+repr(columns))
+        raise RuntimeError('Prior columns differ from model input: '+repr(columns))
     return {key: ([columns.index(f'{key}_{v}') for v in values] if key in categorical else columns.index(key)) for key,values in levels.items()}
 
 def prior_values(X, weights, levels, categorical, columns, tau, token):
     indices = layout(columns, levels, categorical)
     if X.shape[-1] != len(columns):
-        raise RuntimeError('先验输入维度不一致')
+        raise RuntimeError('Prior input dimension mismatch')
     if not math.isfinite(tau) or tau <= 0:
-        raise ValueError('tau必须为正有限数')
+        raise ValueError('tau must be positive and finite')
     flat = X.reshape(-1, X.shape[-1])
     answer = flat.new_ones(len(flat))
     for key, values in levels.items():
         w = flat.new_tensor([float(weights[key][token(v)]) for v in values])
         if not torch.isfinite(w).all() or (w < 0).any() or w.sum() <= 0:
-            raise RuntimeError('无效先验权重：'+key)
+            raise RuntimeError('Invalid prior weight: '+key)
         w = w/(w.sum()+1e-12)
         if key in categorical:
             logits = flat[:, indices[key]] / tau
@@ -46,16 +46,16 @@ def prior_values(X, weights, levels, categorical, columns, tau, token):
         answer = answer*component
     answer = answer.clamp_min(1e-12)
     if not torch.isfinite(answer).all():
-        raise RuntimeError('先验出现非有限值')
+        raise RuntimeError('Nonfinite prior value')
     return answer.reshape(*X.shape[:-1])
 
 def combine(log_ei, prior, beta, t):
     if t < 1 or not math.isfinite(beta) or beta < 0:
-        raise ValueError('无效beta或BO轮次')
+        raise ValueError('Invalid beta or BO iteration')
     if beta == 0:
         return log_ei
     if prior.shape != log_ei.shape or not torch.isfinite(prior).all() or (prior <= 0).any():
-        raise RuntimeError('先验形状或数值无效')
+        raise RuntimeError('Invalid prior shape or values')
     return log_ei + (beta/(t*t))*prior.log()
 
 def install(ns, levels, categorical, n_observed, beta=2.0, n_initial=3):
@@ -71,11 +71,11 @@ def install(ns, levels, categorical, n_observed, beta=2.0, n_initial=3):
         base = base_class.forward(self, X)
         audit['forward_calls'] += 1
         if self.current_iter != t or self.beta != beta:
-            raise RuntimeError('运行时先验轮次或强度不一致')
+            raise RuntimeError('Runtime prior iteration or strength mismatch')
         if beta == 0:return base
         pi = self._reduce_pi(self.pi_fn(X), base).to(base).clamp_min(1e-12)
         value = combine(base, pi, beta, t)
-        if not torch.isfinite(value).all():raise RuntimeError('采集评分不是有限值')
+        if not torch.isfinite(value).all():raise RuntimeError('Nonfinite acquisition score')
         for field,v in [('prior_range',pi),('base_range',base),('combined_range',value)]:
             span=[float(v.detach().min().cpu()),float(v.detach().max().cpu())]
             old=audit[field];audit[field]=span if old is None else [min(old[0],span[0]),max(old[1],span[1])]
@@ -86,13 +86,13 @@ def install(ns, levels, categorical, n_observed, beta=2.0, n_initial=3):
     def get_acqfs(self, n):
         if not isinstance(self.acquisition_function, custom_type):return old_get(self,n)
         if len(self.experiments) != n_observed:
-            raise RuntimeError('实际拟合条数与本轮记录数不一致')
+            raise RuntimeError('Fit size differs from observed count for this run')
         if float(self.acquisition_function.beta) != beta:
-            raise RuntimeError('源采集函数beta与统一配置不一致')
+            raise RuntimeError('Acquisition beta differs from shared configuration')
         columns=list(self.domain.inputs.transform(self.experiments[ns['X_COLS_RAW']].iloc[:1],self.input_preprocessing_specs).columns)
         audit['columns']=columns;audit['layout']=layout(columns,levels,categorical)
         pack=ns['GLOBAL_PIBO_REGISTRY'].get(id(self.acquisition_function))
-        if pack is None:raise RuntimeError('没有找到已注册先验')
+        if pack is None:raise RuntimeError('No registered prior found')
         weights,tau,_obsolete_layout=pack
         def pi_fn(X):
             audit['pi_calls']+=1

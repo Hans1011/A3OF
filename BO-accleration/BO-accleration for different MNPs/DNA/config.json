@@ -58,7 +58,7 @@
   "n_initial": 3,
   "formula": "qLogEI + (beta / (n_observed - n_initial + 1)^2) * log(G)",
   "algorithm_version": "three_input_DNA_real192_groupSHAP_logadd_t_squared_v1",
-  "tie_policy": "精确相同最高分时，按冻结候选顺序选择第一个；不按目标油选择",
+  "tie_policy": "Select the first maximum in frozen candidate order without targeting an oil",
   "mc_seed": 1,
   "mc_samples": 512,
   "tau": 0.05,

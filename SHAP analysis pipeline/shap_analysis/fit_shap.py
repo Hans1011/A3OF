@@ -9,12 +9,35 @@ CAT=['surfactant_in_water','oil_type','surfactant_in_oil']
 NUM=['ratio_of_surfactant_in_water','ratio_of_surfactant_in_oil','ion_concentration_in_water']
 FEATURES=CAT+NUM
 
+from sklearn.preprocessing import OneHotEncoder
+
+class RecipeEncoder(OneHotEncoder):
+    def fit(self, X, y=None):
+        if not isinstance(self.categories,str) or self.categories!='auto':
+            return super().fit(X,y)
+        # Compute categories from this training fold only. The original oil
+        # surfactant token sorted as SR. A plain rename would reorder tree inputs.
+        levels=[]
+        for col in X.columns:
+            labels=set(X[col])
+            if col=='surfactant_in_oil':
+                if {'AEO-5','SR'} <= labels:
+                    raise ValueError("Mixed historical and public oil surfactant labels")
+                levels.append(sorted(labels,key=lambda x:'SR' if x=='AEO-5' else x))
+            else:
+                levels.append(sorted(labels))
+        self.categories=levels
+        try:
+            return super().fit(X,y)
+        finally:
+            self.categories='auto'
+
 def fit_shap(data_path, output, oil_path=None, images_path=None, expected_rows=192, heldout_plan=None, analysis_settings=None, refit_settings=None):
     import numpy as np
     import pandas as pd
     import sklearn,shap,joblib
     from sklearn.compose import ColumnTransformer
-    from sklearn.preprocessing import OneHotEncoder,StandardScaler
+    from sklearn.preprocessing import StandardScaler
     from sklearn.ensemble import ExtraTreesRegressor
     from shap_analysis.oil_context import _build_oil_property_evidence,_load_oil_descriptor_context
     out=Path(output);out.mkdir(parents=True,exist_ok=True)
@@ -40,7 +63,7 @@ def fit_shap(data_path, output, oil_path=None, images_path=None, expected_rows=1
             raise ValueError('Selected model is not ExtraTrees; this SHAP worker supports ExtraTrees.')
         heldout_plan=Path(selection['selected_fold_parameters'])
     X=df[FEATURES].copy();y=df.reward
-    pre=ColumnTransformer([('categorical',OneHotEncoder(handle_unknown='ignore',sparse_output=False),CAT),
+    pre=ColumnTransformer([('categorical',RecipeEncoder(handle_unknown='ignore',sparse_output=False),CAT),
                            ('numeric',StandardScaler(),NUM)],remainder='drop',verbose_feature_names_out=False)
     encoded=np.asarray(pre.fit_transform(X),dtype=float)
     full_parameters={'n_estimators':300,'random_state':20260916,'n_jobs':1,
@@ -124,7 +147,7 @@ def fit_shap(data_path, output, oil_path=None, images_path=None, expected_rows=1
     summary={'rows':len(df),'zero_rewards_retained':int((y==0).sum()),'features':FEATURES,'variables':variables,
              'base_value':base.tolist() if hasattr(base,'tolist') else base,'max_additivity_error':error,'seed':20260916,'shap_method':method,
              'image_descriptions':{'provided':bool(images_path),'count':len(image_records),'join':'explicit trial_id only'},
-             'categorical_alias_note':'CEDA is the stored historical spelling of CDEA; SR is retained as stored; no ordinal model encoding',
+             'categorical_alias_note':'CEDA is the stored historical spelling of CDEA; AEO-5 is the public label for historical SR, preserving the training column order; no ordinal model encoding',
              'scope':'SHAP describes the ExtraTrees model refitted on all192 measurements. Oil descriptors provide explanatory context.',
              'versions':{'python':platform.python_version(),'sklearn':sklearn.__version__,'shap':shap.__version__,'numpy':np.__version__},
              'association_model_parameters':model.get_params(),

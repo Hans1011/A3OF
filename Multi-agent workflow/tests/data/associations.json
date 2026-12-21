@@ -1,10 +1,10 @@
 {
   "source_inputs": {
-    "data": "6c6bafc356f10fae8bb9f87dbfaeef724ee121aba1e21e4fa889c4cc74ef03ed",
+    "data": "7eb51cddbfacb79eb0734767616fc0687e2d3c1321cdad22a9ce397731adae8e",
     "oil": "1d6cd360f4ac6cc5322b841ff5ee164d9e0689a098ba924d338df4a9b40e9b7c",
     "card": "59fcb7c653aefc4adeb84a8be8cf150571c7ec22818f0f70a38606d37bbdd674",
-    "study": "945e28235241d9d0a0cbcd621f2a4fd11e7c0211bc0e1f1a469236283aa3d912",
-    "corpus": "0949c70c9ed2f978f107036395efb4f4e6c866d7b4fccd82ad21ecaed914840b",
+    "study": "fe6665b0d2a3b61a63c20bca2893e379986b870bf37f38a7204f2d3a5a8ef65b",
+    "corpus": "d736561c23f9d4dddd2628d0672eab677944b5d8c8dbc934739d4904e7984574",
     "refit_settings": "7ecd679129be10426f09a9df6db6fcf512113534f3dfde6c4367ebdc8cc7d44c",
     "analysis_settings": "de2291ceba7bd00039ab034fccf8a1450e002d4535e75a5cf93e7419e2d0890d"
   },
@@ -26,7 +26,7 @@
     },
     {
       "id": "surfactant_in_oil",
-      "observation": "- surfactant_in_oil (categorical)\n  - Pattern: The response depends strongly on surfactant identity in the oil. Pico-surf in oil improves performance, whereas Perfluoro, SR, TEGO-410, or no oil-phase surfactant reduce performance. This suggests a specific beneficial compatibility rather than a general benefit from any oil-phase surfactant.",
+      "observation": "- surfactant_in_oil (categorical)\n  - Pattern: The response depends strongly on surfactant identity in the oil. Pico-surf in oil improves performance, whereas Perfluoro, AEO-5, TEGO-410, or no oil-phase surfactant reduce performance. This suggests a specific beneficial compatibility rather than a general benefit from any oil-phase surfactant.",
       "evidence_ids": [
         "STAT_surfactant_in_oil"
       ]

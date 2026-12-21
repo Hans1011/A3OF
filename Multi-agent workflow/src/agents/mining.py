@@ -13,9 +13,28 @@ def consensus_search(query,key,size=100):
     if not isinstance(value.get('results'),list):raise ValueError('Invalid Consensus results')
     return value
 
+def resolve_corpus(ctx):
+    """Use relative English paths while accepting legacy PDF score suffixes."""
+    import os
+    manifest = Path(ctx.inputs['corpus'])
+    source = read(manifest)
+    root = Path(os.environ.get('A3OF_CORPUS_ROOT') or manifest.parent).resolve()
+    for lib in source['libraries'].values():
+        for key in ('papers_dir','input_dir'):
+            lib[key] = str(root / lib[key])
+    for paper in source['papers']:
+        path = root / paper['source_path']
+        if not path.exists() and 'pts_' in path.name:
+            legacy = path.with_name(path.name.replace('pts_', '\u5206_'))
+            if legacy.is_file():
+                path = legacy
+                paper['name'] = path.name
+        paper['source_path'] = str(path)
+    return source
+
 def run(ctx,queries):
     if ctx.config['mining_mode']=='consensus':return discover_and_acquire(ctx,queries)
-    folder=ctx.out/'03_mining';plans=queries.data()['variables'];source=read(ctx.inputs['corpus'])
+    folder=ctx.out/'03_mining';plans=queries.data()['variables'];source=resolve_corpus(ctx)
     libraries=source['libraries']
     papers=source['papers']
     for p in papers:
@@ -31,7 +50,7 @@ def run(ctx,queries):
 
 def discover_and_acquire(ctx,queries):
     from components.mining.acquisition import deduplicate,acquire
-    folder=ctx.out/'03_mining';plans=queries.data()['variables'];source=read(ctx.inputs['corpus'])
+    folder=ctx.out/'03_mining';plans=queries.data()['variables'];source=resolve_corpus(ctx)
     key=ctx.env.get('CONSENSUS_API_KEY')
     if not key:raise ValueError('CONSENSUS_API_KEY required for discovery; configure a private .env')
     responses=[];audit=[]

@@ -23,7 +23,7 @@ WHITE_THRESHOLD = 60
 
 def preprocess_image(frame):
     """
-    灰度化、Gaussian blur、二值化、形态学闭运算和开运算
+    Grayscale conversion, Gaussian blur, thresholding, closing and opening.
     """
     gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
     blurred = cv2.GaussianBlur(gray, GAUSSIAN_KERNEL, 0)
@@ -35,14 +35,14 @@ def preprocess_image(frame):
         cv2.THRESH_BINARY_INV
     )
 
-    # 轻微闭运算：填小洞，不强行连接相邻残留
+    # Apply mild closing to fill small holes without joining nearby residues.
     kernel_close = cv2.getStructuringElement(
         cv2.MORPH_ELLIPSE,
         CLOSE_KERNEL_SIZE
     )
     binary = cv2.morphologyEx(binary, cv2.MORPH_CLOSE, kernel_close)
 
-    # 轻微开运算：去掉细小连接桥
+    # Mild opening removes narrow bridges.
     kernel_open = cv2.getStructuringElement(
         cv2.MORPH_ELLIPSE,
         OPEN_KERNEL_SIZE
@@ -53,7 +53,7 @@ def preprocess_image(frame):
 
 def apply_roi_mask(binary, gray_shape, roi):
     """
-    根据手动选择的 ROI 生成 mask，只保留 ROI 内二值区域
+    Restrict the binary mask to the manually selected ROI.
     """
     x, y, w, h = roi
 
@@ -73,13 +73,13 @@ def apply_roi_mask(binary, gray_shape, roi):
 
 def generate_filled_mask(mask_patch):
     """
-    生成填满内部孔洞的 mask。
+    Fill holes within the mask.
 
-    输入：
-        mask_patch: 当前 connected component 的局部 mask，取值为 0 或 1
+    Input
+        mask_patch: binary local mask for the current component
 
-    输出：
-        filled_mask_patch: 填满内部孔洞后的 mask，取值为 0 或 1
+    Output
+        filled_mask_patch: binary mask after filling holes
     """
     mask_patch_255 = (mask_patch * 255).astype(np.uint8)
 
@@ -105,26 +105,26 @@ def generate_filled_mask(mask_patch):
 
 def correct_white_region_old_logic(roi_gray, mask_patch):
     """
-    旧版白色修补逻辑。
+    Legacy correction for bright regions.
 
-    逻辑：
-    1. 先把 connected component 内部孔洞填满，得到 filled_mask_patch；
-    2. 在 filled_mask_patch 内检测白色亮斑/白洞；
-    3. 用 filled_mask_patch 内部暗像素的平均灰度填补白色区域；
-    4. 返回修补后的 roi_gray，以及 filled_mask_patch。
+    Procedure
+    1. Fill holes inside the component to obtain filled_mask_patch.
+    2. Identify bright patches inside the filled mask.
+    3. Replace them with the mean intensity of dark pixels in the filled mask.
+    4. Return the corrected roi_gray and filled_mask_patch.
     """
     corrected_roi = roi_gray.copy()
 
-    # 生成填满内部孔洞后的 mask
+    # Fill internal holes.
     filled_mask_patch = generate_filled_mask(mask_patch)
 
-    # 在 filled_mask_patch 内寻找白色亮斑/白洞
+    # Locate bright spots in the filled mask.
     white_mask = (
         (roi_gray > WHITE_THRESHOLD) &
         (filled_mask_patch > 0)
     ).astype(np.uint8)
 
-    # 用 filled_mask_patch 内部的暗像素均值填补白色区域
+    # Use the mean intensity of dark pixels to replace bright regions.
     non_white_pixels = roi_gray[
         (roi_gray <= WHITE_THRESHOLD) &
         (filled_mask_patch > 0)
@@ -149,10 +149,10 @@ def analyze_single_region(
     filled_white_mask_global
 ):
     """
-    对单个 connected component 计算：
-    - 面积 area
-    - 灰度方差 gray_variance
-    - 平均反灰度 mean_inverted_gray
+    Measure the following quantities for one connected component.
+    - area
+    - gray_variance
+    - mean_inverted_gray
     - solidity / convex hull area ratio
     - reward
     """
@@ -163,15 +163,15 @@ def analyze_single_region(
 
     x, y, w, h = stats[label, cv2.CC_STAT_LEFT:cv2.CC_STAT_HEIGHT + 1]
 
-    # 当前 component 的全局 mask
+    # Global component mask
     mask_single = (labels == label).astype(np.uint8)
 
-    # 当前 component 的局部 mask 和局部灰度图
+    # Local component mask and grayscale patch
     mask_patch = mask_single[y:y + h, x:x + w]
     roi_gray = gray[y:y + h, x:x + w].copy()
 
     # =========================
-    # 旧版白色修补逻辑
+    # Legacy bright-region correction
     # =========================
 
     roi_gray_corrected, white_mask, filled_mask_patch, is_corrected = \
@@ -185,11 +185,11 @@ def analyze_single_region(
         corrected_gray_patch[white_mask > 0] = roi_gray_corrected[white_mask > 0]
         corrected_gray[y:y + h, x:x + w] = corrected_gray_patch
 
-    # 记录被填补的白色区域，用于可视化
+    # Track replaced regions for visualization.
     filled_white_mask_global[y:y + h, x:x + w][white_mask > 0] = 255
 
     # =========================
-    # 重新模糊，仅对当前局部区域
+    # Blur the local patch again.
     # =========================
 
     roi_patch = cv2.GaussianBlur(
@@ -199,9 +199,9 @@ def analyze_single_region(
     )
 
     # =========================
-    # 注意：
-    # 这里改回旧逻辑，后续统计都使用 filled_mask_patch
-    # 而不是原始 mask_patch
+    # Use the legacy convention below.
+    # Compute subsequent statistics on filled_mask_patch.
+    # The original mask_patch may contain holes.
     # =========================
 
     kernel_erode = cv2.getStructuringElement(
@@ -215,7 +215,7 @@ def analyze_single_region(
         iterations=1
     )
 
-    # 计算真实区域像素和平均灰度
+    # Compute pixel count and mean intensity for the interior.
     true_pixels = roi_patch[eroded_mask_patch > 0]
 
     if true_pixels.size == 0:
@@ -223,7 +223,7 @@ def analyze_single_region(
 
     true_mean_gray = np.mean(true_pixels)
 
-    # 用真实区域平均灰度替换边缘区域
+    # Replace edge values with the interior mean.
     roi_patch_modified = roi_patch.copy()
 
     edge_mask = (
@@ -233,7 +233,7 @@ def analyze_single_region(
 
     roi_patch_modified[edge_mask] = true_mean_gray
 
-    # 使用 filled_mask_patch 区域内像素计算统计量
+    # Compute statistics over filled_mask_patch.
     masked_pixels = roi_patch_modified[filled_mask_patch > 0]
 
     region_gray_variance = np.var(masked_pixels)
@@ -241,7 +241,7 @@ def analyze_single_region(
     mean_inverted_gray = 255 - mean_gray
 
     # =========================
-    # 轮廓和凸包
+    # Contour and convex hull
     # =========================
 
     contours, _ = cv2.findContours(
@@ -265,7 +265,7 @@ def analyze_single_region(
         area_ratio = 0
 
     # =========================
-    # Reward 计算
+    # Calculate reward
     # =========================
 
     if region_gray_variance > 0:
@@ -291,7 +291,7 @@ def analyze_single_region(
 
 def analyze_regions(binary_roi, gray):
     """
-    对 ROI 内所有 connected components 进行分析
+    Analyze all connected components in the ROI.
     """
     num_labels, labels, stats, centroids = cv2.connectedComponentsWithStats(
         binary_roi,
@@ -301,7 +301,7 @@ def analyze_regions(binary_roi, gray):
     region_info = []
     corrected_gray = gray.copy()
 
-    # 记录哪些像素被白区填补过，用于可视化
+    # Track filled pixels for visualization.
     filled_white_mask_global = np.zeros_like(gray, dtype=np.uint8)
 
     for label in range(1, num_labels):
